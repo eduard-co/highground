@@ -2,7 +2,7 @@
 
 - id: 001
 - title: Show every repo file and folder in Xcode's navigator
-- status: todo
+- status: done
 - depends_on: []
 - touches: [Highground.xcodeproj/project.xcproj, scripts/, README.md (one line on the convention)]
 - created: 2026-12-13
@@ -75,3 +75,10 @@ there appear by themselves.
 - iCloud has created `" 2"` duplicates before (seen under `HighgroundCore/.build/`,
   which is gitignored and hidden). If any appear in the newly shown folders,
   delete the duplicates rather than referencing them.
+- Done 2026-12-13. `docs/`, `scripts/`, `tasks/` are synchronized folders with
+  no target; `README.md`, `README-ELI5.md`, `PLAN.md` are plain file refs at
+  the root. iOS Simulator build passes and the built app has no `.md`/`.sh`.
+  `scripts/check-xcode-navigator.sh` passes, and fails with a probe folder.
+  `HighgroundCore` stays as the local package only (no duplicate folder ref);
+  the check script counts its `packages` path as shown. Checking the navigator
+  in the Xcode window is left to Eduard. No `" 2"` duplicates found.

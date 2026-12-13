@@ -27,6 +27,12 @@
       ],
     },
     { "kind": "folder", "path": "HighgroundTests", "target-membership": [ "HighgroundTests" ] },
+    { "kind": "folder", "path": "docs" },
+    { "kind": "folder", "path": "scripts" },
+    { "kind": "folder", "path": "tasks" },
+    { "path": "README.md" },
+    { "path": "README-ELI5.md" },
+    { "path": "PLAN.md" },
   ],
   "targets": [
     {

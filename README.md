@@ -21,6 +21,12 @@ Not affiliated with or endorsed by Valve Corporation.
   plan, coach spec
 - `scripts/`: `update-game-data.sh`, run by hand each Dota patch
 
+Xcode's navigator shows every top-level file and folder (non-code folders are
+synchronized with no target, so they never ship in the app). New files inside a
+folder appear by themselves; a new top-level folder needs
+`xcodeproj group add <name> --filesystem-path <name>`, and
+`scripts/check-xcode-navigator.sh` lists anything missing.
+
 Tabs: Matches (tap a match for its scoreboard), Heroes (portrait grid grouped
 by attribute, searchable and filterable; tap a hero for its page), Trends,
 Coach, Settings.
