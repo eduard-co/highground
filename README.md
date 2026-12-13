@@ -2,6 +2,8 @@
 
 A native iOS app that tracks Dota 2 performance and gives AI coaching on your
 matches. See [PLAN.md](PLAN.md) for the plan and [docs/](docs) for specs.
+New here? [README-ELI5.md](README-ELI5.md) explains the app and the plan in
+plain language.
 
 Not affiliated with or endorsed by Valve Corporation.
 

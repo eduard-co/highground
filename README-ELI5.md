@@ -1,0 +1,105 @@
+# Highground, explained simply
+
+The plain-language version of this project. For the full details, see
+[README.md](README.md), [PLAN.md](PLAN.md) and the [docs](docs) folder.
+Last updated 13 December 2026.
+
+## What is it?
+
+Highground is an app for iPhone, iPad and Mac that looks at the Dota 2
+games you've played and helps you get better.
+
+Sites like Dotabuff already show you lots of numbers. Highground's idea is
+different: it's meant to be a **coach**. Instead of only saying "your GPM was
+480", it should say "you farm slower than most players on this hero; here are
+three things to fix".
+
+It's a personal tool first (built for one player, account `47868590`).
+Whether it becomes a real App Store product is decided later.
+
+## How does it work?
+
+Think of it as four pieces:
+
+1. **Getting your games.** Dota doesn't hand out match data directly, but a
+   free website called **OpenDota** collects it. The app asks OpenDota for
+   your recent matches and the full details of any match you tap. (Your Dota
+   profile needs "Expose Public Match Data" turned on.)
+
+2. **Knowing the game.** To show "Black King Bar" instead of "item 116", the
+   app needs a dictionary of every hero and item, with their pictures. That
+   dictionary (the **game data**) is packed inside the app, so it works with
+   no internet. When Valve releases a new patch, we run one script that
+   downloads everything again (all the data and all the pictures together),
+   then build a new version of the app.
+
+3. **Doing the maths.** Plain code (not AI) works out the numbers: how your
+   farm, deaths, items and so on compare with what's normal for that hero.
+   Ranked and Turbo games are kept apart, because Turbo numbers are much
+   higher.
+
+4. **Explaining it (the AI coach).** Apple's built-in AI (Apple
+   Intelligence) turns those numbers into advice in plain words: what went
+   well, what went wrong and three things to try. The AI never does the
+   maths itself; it only explains numbers the code already worked out. On
+   devices without Apple Intelligence, the AI parts are simply hidden and
+   everything else still works.
+
+## What's in the app?
+
+Five sections:
+
+- **Matches:** your last 20 games, each with hero, mode, length and K/D/A.
+  Tap one to see the whole scoreboard: who won, the score, both teams, every
+  player's hero, kills/deaths/assists, gold, experience, last hits and
+  items. Your own row is highlighted in gold.
+- **Heroes:** every hero, grouped by strength (red), agility (green),
+  intelligence (blue) and universal (purple). Those colours are used for
+  heroes everywhere in the app.
+- **Trends, Coach, Settings:** placeholders for now.
+
+On iPhone the sections are a tab bar at the bottom; on iPad and Mac they're
+a sidebar.
+
+## How is it built? (the short version)
+
+- It's written in **Swift** with Apple's **SwiftUI**, as one app that runs
+  on iPhone, iPad and Mac (a real Mac app, not a stretched iPad one).
+- The "brain" (talking to OpenDota, the game data, the maths) lives in a
+  separate box called **HighgroundCore** that doesn't depend on anything
+  Apple-only. That's on purpose: an **Android** version is planned much
+  later, and that box is the part that gets translated.
+- The AI sits behind one simple "coach" plug, so Apple's AI could be swapped
+  for another one (like Claude) if Apple's advice isn't good enough.
+- There are two builds: a **Dev** build (shows your account automatically,
+  for testing) and the **real** build (for TestFlight and the App Store).
+  They can sit side by side on the same phone.
+
+## The plan, step by step
+
+| Step | What | Status |
+|---|---|---|
+| 1. AI test | Check that Apple's AI gives useful Dota advice, compared with Claude | Not started |
+| 2. Data | Get your matches, the game data and the match screens working | **In progress**: match list, match scoreboard, heroes, offline game data done; saving matches on the device and asking OpenDota to analyse new games still to do |
+| 3. Stats engine | The real value: compare your games with what's normal, per hero and role, over time | Not started |
+| 4. AI coach | A short summary after each game and a weekly review | Not started |
+| 5. Polish | Notifications, a home screen widget, TestFlight | Not started |
+| Decision | Keep it personal, or turn it into a product? | Later |
+| Android | A separate app built from the same core | Much later |
+
+## Decisions already made
+
+- **Platforms:** iPhone, iPad and Mac, using one shared app.
+- **No Apple Intelligence on a device?** Hide the AI features, keep the rest.
+- **Game data:** packed into the app (data and pictures), updated by hand
+  each patch with one script that refreshes everything at once.
+
+## Still open
+
+- **What to compare your games against** ("benchmarks"): OpenDota's numbers,
+  your own past games, or both.
+- **Old matches after a patch:** they'll show today's item names and prices;
+  the plan is to accept that and split stats by patch.
+- **Valve's rules on using their art** (hero and item pictures) must be
+  checked before the app goes public. The name can't include "Dota" or other
+  Valve names, and the app will say it isn't affiliated with Valve.
