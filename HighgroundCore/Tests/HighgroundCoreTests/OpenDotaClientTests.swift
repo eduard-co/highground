@@ -1,0 +1,78 @@
+import Foundation
+import Testing
+@testable import HighgroundCore
+
+/// Decodes real OpenDota responses saved in Fixtures/.
+@Suite struct OpenDotaClientTests {
+    private func fixture(_ name: String) throws -> Data {
+        let url = try #require(Bundle.module.url(forResource: name, withExtension: "json", subdirectory: "Fixtures"))
+        return try Data(contentsOf: url)
+    }
+
+    /// A client that answers every request from one fixture file and records the URL.
+    private func client(serving name: String, record: RequestLog? = nil) throws -> OpenDotaClient {
+        let data = try fixture(name)
+        return OpenDotaClient { request in
+            await record?.append(request.url)
+            let response = HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!
+            return (data, response)
+        }
+    }
+
+    @Test func decodesPlayer() async throws {
+        let log = RequestLog()
+        let player = try await client(serving: "player", record: log).player(accountID: 47868590)
+        #expect(player.id == 47868590)
+        #expect(player.personaName == "Mr. Weenus")
+        #expect(player.rankTier == 21)
+        #expect(player.avatarURL != nil)
+        #expect(await log.urls.map(\.?.path) == ["/api/players/47868590"])
+    }
+
+    @Test func decodesRecentMatches() async throws {
+        let matches = try await client(serving: "recentMatches").recentMatches(accountID: 47868590)
+        #expect(matches.count == 3)
+
+        let first = try #require(matches.first)
+        #expect(first.id == 9141245212)
+        #expect(first.heroID == 4)
+        #expect(first.gameMode == .turbo)
+        #expect(first.didWin == false) // Radiant slot, Dire won
+        #expect(first.kills == 0 && first.deaths == 3 && first.assists == 3)
+        #expect(first.duration == 873)
+        #expect(first.goldPerMinute == 675)
+
+        let dire = matches[2]
+        #expect(dire.id == 9140301473)
+        #expect(dire.didWin == false) // Dire slot, Radiant won
+    }
+
+    @Test func decodesHeroes() async throws {
+        let heroes = try await client(serving: "heroes").heroes()
+        #expect(heroes[4]?.localizedName == "Bloodseeker")
+        #expect(heroes[1]?.primaryAttribute == .agility)
+    }
+
+    @Test func throwsOnHTTPError() async {
+        let client = OpenDotaClient { request in
+            (Data(), HTTPURLResponse(url: request.url!, statusCode: 429, httpVersion: nil, headerFields: nil)!)
+        }
+        await #expect(throws: OpenDotaError.httpStatus(429)) {
+            try await client.recentMatches(accountID: 1)
+        }
+    }
+
+    @Test(arguments: [
+        (23, 0, GameMode.turbo),
+        (22, 7, GameMode.ranked),
+        (22, 0, GameMode.other),
+    ])
+    func mapsGameMode(gameMode: Int, lobbyType: Int, expected: GameMode) {
+        #expect(GameMode(openDotaGameMode: gameMode, lobbyType: lobbyType) == expected)
+    }
+}
+
+actor RequestLog {
+    private(set) var urls: [URL?] = []
+    func append(_ url: URL?) { urls.append(url) }
+}

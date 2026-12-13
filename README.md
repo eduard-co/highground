@@ -30,6 +30,13 @@ Not affiliated with or endorsed by Valve Corporation.
 The two bundle IDs let the dev build and the TestFlight/App Store build sit on
 the same phone side by side. Use `#if DEBUG` for debug-only code.
 
+### Debug account
+
+Debug builds are pinned to OpenDota account `47868590` (set in
+`Highground/App/AppConfig.swift`), so the Matches tab always loads real data
+with no setup. Release builds have no account until account entry is built,
+and show an "add your account" placeholder.
+
 ## Build and test
 
 Open `Highground.xcodeproj` and run the `Highground` scheme, or:

@@ -4,8 +4,14 @@ import HighgroundCore
 struct SettingsView: View {
     var body: some View {
         Form {
-            Section("Account") {
-                LabeledContent("OpenDota account ID", value: "Not set")
+            Section {
+                LabeledContent("OpenDota account ID", value: AppConfig.pinnedAccountID.map { String($0) } ?? "Not set")
+            } header: {
+                Text("Account")
+            } footer: {
+                #if DEBUG
+                Text("Debug build: pinned to the developer's account.")
+                #endif
             }
             Section {
                 LabeledContent("Version", value: Bundle.main.appVersion)

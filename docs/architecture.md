@@ -22,6 +22,14 @@ Highground (app target)            SwiftUI views, theming, SwiftData, Foundation
 - Every StatsEngine calculation gets a golden fixture in
   `HighgroundCore/Tests/HighgroundCoreTests/Fixtures`.
 
+## Data flow (current)
+
+`MatchesModel` (app) asks `OpenDotaClient` (core) for the player profile,
+the last 20 matches and the hero constants, and the Matches tab lists them.
+The client takes an injectable transport, so core tests decode saved OpenDota
+responses from `Fixtures/` instead of hitting the network. Nothing is stored
+yet; SwiftData caching comes with the data phase.
+
 ## Folders
 
 | Path | What |

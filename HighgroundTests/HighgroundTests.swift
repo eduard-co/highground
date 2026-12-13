@@ -12,3 +12,23 @@ struct HighgroundTests {
         #expect(!HighgroundCore.version.isEmpty)
     }
 }
+
+@MainActor
+struct DebugAccountTests {
+    @Test func debugBuildIsPinnedToDevAccount() {
+        #if DEBUG
+        #expect(AppConfig.pinnedAccountID == 47868590)
+        #else
+        #expect(AppConfig.pinnedAccountID == nil)
+        #endif
+    }
+
+    @Test func noAccountMeansNoLoad() async {
+        let model = MatchesModel(accountID: nil)
+        await model.load()
+        guard case .noAccount = model.state else {
+            Issue.record("Expected .noAccount, got \(model.state)")
+            return
+        }
+    }
+}

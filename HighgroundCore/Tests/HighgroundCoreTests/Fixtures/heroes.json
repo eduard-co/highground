@@ -1,0 +1,26 @@
+{
+  "1": {
+    "id": 1,
+    "name": "npc_dota_hero_antimage",
+    "localized_name": "Anti-Mage",
+    "primary_attr": "agi"
+  },
+  "4": {
+    "id": 4,
+    "name": "npc_dota_hero_bloodseeker",
+    "localized_name": "Bloodseeker",
+    "primary_attr": "agi"
+  },
+  "8": {
+    "id": 8,
+    "name": "npc_dota_hero_juggernaut",
+    "localized_name": "Juggernaut",
+    "primary_attr": "agi"
+  },
+  "40": {
+    "id": 40,
+    "name": "npc_dota_hero_venomancer",
+    "localized_name": "Venomancer",
+    "primary_attr": "all"
+  }
+}
