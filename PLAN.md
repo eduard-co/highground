@@ -1,6 +1,6 @@
 # Highground — Project Plan
 
-A native iOS app that tracks Dota 2 performance and gives AI coaching on matches.
+A native Apple app (iPhone, iPad, Mac) that tracks Dota 2 performance and gives AI coaching on matches.
 Personal tool first; product decision later. Android is a separate, later port.
 
 ---
@@ -9,7 +9,9 @@ Personal tool first; product decision later. Android is a separate, later port.
 
 - **Name:** Highground (plain name on the App Store and under the icon)
 - **Subtitle idea:** "Dota 2 match coach & stats" (30-char subtitle field)
-- **Platform:** iOS 27+, native SwiftUI
+- **Platforms:** iPhone and iPad (iOS/iPadOS 27+) and Mac (native macOS 27+,
+  not Catalyst), one SwiftUI multiplatform target. Tab bar on iPhone, sidebar
+  on iPad and Mac (`.sidebarAdaptable`). Decided 2026-12-13.
 - **Core value:** not raw stats (Dotabuff/STRATZ already do that) — a personal
   coaching layer that explains *what to fix*, based on your own matches
   compared with benchmarks.
@@ -67,7 +69,9 @@ Personal tool first; product decision later. Android is a separate, later port.
 
 ### Devices without Apple Intelligence (decided 2026-12-13, not built yet)
 
-AI features are simply hidden on iPhones that can't run Apple Intelligence.
+AI features are simply hidden on devices that can't run Apple Intelligence
+(iPhone, iPad or Mac; the same check covers all three, and Intel Macs are
+never eligible).
 - Gate on `SystemLanguageModel.default.availability`, in one place.
 - **Device not eligible** → hide the AI features entirely (Coach tab, match
   summaries, "Analyse match" button). No error, no upsell.

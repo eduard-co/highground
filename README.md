@@ -35,6 +35,13 @@ scripts/update-game-data.sh
 The script rewrites the files and `manifest.json` (patch, dotaconstants
 version, date). `gameModeNames.json` there is hand-edited and left alone.
 
+## Platforms
+
+One multiplatform target runs on iPhone, iPad and Mac (native macOS, not
+Catalyst), all at version 27.0 or later. iPhone shows a tab bar; iPad and Mac
+show a sidebar. Guard iOS-only SwiftUI modifiers with `#if os(iOS)`. The Mac
+app is sandboxed with outgoing network access only.
+
 ## Build configurations
 
 | | Debug | Release |
@@ -60,11 +67,11 @@ and show an "add your account" placeholder.
 Open `Highground.xcodeproj` and run the `Highground` scheme, or:
 
 ```bash
-xcodebuild test -project Highground.xcodeproj -scheme Highground -destination 'platform=iOS Simulator,name=iPhone 15 Pro Max'
+xcodebuild build -project Highground.xcodeproj -scheme Highground -destination 'generic/platform=iOS Simulator'
+xcodebuild build -project Highground.xcodeproj -scheme Highground -destination 'generic/platform=macOS'
 ```
 
-The iPhone 15 Pro Max simulator is set up with Apple Intelligence; use it
-for builds, runs and tests.
+The iPhone 15 Pro Max simulator is set up with Apple Intelligence.
 
 Core package tests run on the Mac, no simulator needed:
 

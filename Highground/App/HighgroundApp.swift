@@ -16,8 +16,13 @@ struct HighgroundApp: App {
             RootView()
                 .environment(heroCatalog)
                 .task { await heroCatalog.refresh() }
+                // Dark on every platform (the Info.plist key only covers iOS).
+                .preferredColorScheme(.dark)
         }
         .modelContainer(container)
+        #if os(macOS)
+        .defaultSize(width: 1100, height: 760)
+        #endif
     }
 
     /// Opens the app database. Everything stored today is downloaded data

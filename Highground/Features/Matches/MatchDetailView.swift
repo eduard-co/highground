@@ -16,7 +16,9 @@ struct MatchDetailView: View {
         content
             .background(Theme.stone.ignoresSafeArea())
             .navigationTitle("Match")
+            #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)
+            #endif
             .task { await model.load() }
     }
 

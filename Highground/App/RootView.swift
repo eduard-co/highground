@@ -41,6 +41,8 @@ struct RootView: View {
                 }
             }
         }
+        // Tab bar on iPhone; a sidebar on iPad (and Mac) where there's room.
+        .tabViewStyle(.sidebarAdaptable)
         .tint(Theme.gold)
     }
 
