@@ -53,38 +53,46 @@ those matches back to October 2025.
 - Needs task 002's models. If the OpenDota pacing (caching-plan C4) isn't built,
   the backfill can be its own follow-up task.
 
-### Done 2026-12-13 (commit 75f8591)
+### Done 2026-12-13, reworked the same day
 
-- **Core** (`HighgroundCore/Sources/HighgroundCore/TrackerImport/`, all
-  `#if DEBUG`): `CSV` reader (quotes, commas, line breaks), `TrackerImport`
-  (finds each table by its header row, so the title rows Google exports above
-  it don't matter; reads Review Notes, MMR + reference values, Conduct Hub,
-  Seasons; Turbo/Ranked from the file name), `TrackerImporter` (idempotent:
-  annotations by account × match, MMR by date + label, conduct by window end
-  + date; `.manual` records never overwritten), `TrackerBackfill` (one
-  `/players/{id}/matches` call for summaries, then details one at a time every
-  1.5 s, back-off 60/120/300 s on HTTP 429, resumable from the store),
-  `TrackerParity` (games/wins per tracker and season vs the sheet rows and
-  Seasons tab, plus per-match result/hero differences).
-  `OpenDotaClient.playerMatches(accountID:days:)` added (not Debug-only;
-  C2's gap fill can use it).
-- **App:** `Highground/Features/Settings/TrackerImportView.swift`
-  (`#if DEBUG`), linked from Settings → Debug. Picks the CSVs, imports,
-  keeps a copy of the parsed files in Application Support/TrackerImport so
-  the backfill and parity survive relaunches.
-- **Sheet layout checked** read-only via the Sheets connector: Turbo Review
-  Notes has 782 rows; 178 carry a personal rating, 480 + 122 are rule-rated
-  backfills, 171 parsed rows have generated text, 10 "Prior parsed review"
-  rows have written text. All 43 Ranked rows have written text.
-- **Tests:** 13 new on anonymised fixtures (`Fixtures/tracker/`); 53 pass.
-  Built Debug (iOS Simulator, macOS) and Release; the Release app has no
-  TrackerImport/TrackerBackfill/TrackerParity symbols or strings.
-- **Not run:** the real import and backfill (needs Eduard's CSV exports and a
-  Debug run, which threads don't do). Season parity is therefore only proven
-  on fixtures until Eduard runs it.
-- **To run it:** in each tracker, File → Download → Comma-separated values
-  for Review Notes, Conduct Hub and Seasons (plus MMR in Ranked); keep the
-  file names Google gives. Settings → Debug → Import tracker history →
-  choose all files → Fetch match list → Fetch match details (~20 min).
-- Highlights tab (pinned matches, "why it stood out") is not imported; the
-  design lists it as computed + optional manual pins.
+First version (commit 75f8591) put an "Import tracker history" screen in
+Debug Settings that read CSVs you picked. Eduard didn't want a button: the
+data should be files in the project folder, compiled into Debug builds only.
+Reworked:
+
+- **Data files:** `Highground/DebugData/TrackerHistory/tracker-*.json`
+  (tracked matches, reviews, MMR, conduct, seasons, OpenDota match list,
+  manifest). Visible in Xcode under Highground/. Release excludes them
+  (`EXCLUDED_SOURCE_FILE_NAMES` = `DebugData tracker-*.json` for Release on
+  the Highground target; checked: the Release app has no tracker files or
+  symbols, the Debug iOS and macOS apps have all seven files).
+- **Regenerate:** `scripts/update-tracker-data.py <folder of CSV exports>`
+  (Google's "Dota 2 Turbo Tracker - Review Notes.csv" names). It applies the
+  keep rules (personal ratings only; no generated text: "Won/Lost N–M"
+  summaries, "Item review:" tips, the backfill placeholder, and any text on
+  rule-rated rows; Ranked season from the Seasons dates) and makes one
+  OpenDota `/players/{id}/matches` call, keeping tracked All Pick/Ranked/Turbo
+  rows. The 2026-12-13 bundle was built from the sheets read through the
+  Google Sheets connector (read-only).
+- **App:** `Highground/Data/DebugTrackerSeed.swift` (`#if DEBUG`) runs at
+  launch: applies the bundle when its `generatedAt` changed (idempotent, app
+  edits kept), stores the 825 match rows, then fetches missing full details
+  in the background (1 every 1.5 s, back-off on 429, resumes next launch).
+  No UI. The import screen and the Swift CSV reader are gone.
+- **Core** (`TrackerImport/`, `#if DEBUG`): `TrackerHistory` (reads the
+  JSON, stable record ids), `TrackerImporter`, `TrackerBackfill`,
+  `TrackerParity`. `OpenDotaClient.playerMatches(accountID:days:)` stays.
+- **Data (2026-12-13):** 825 tracked (782 Turbo, 43 Ranked), 220 reviews
+  (206 personal ratings), 24 MMR rows (2 reference values), 77 conduct
+  summaries, 12 season rows. OpenDota listed all 825; all are Turbo (23/0)
+  or Ranked (22/7).
+- **Parity proven** in `swift test` on the real bundle: games and wins per
+  tracker and season equal the sheet rows and both Seasons tabs, and every
+  match's result and hero agree with OpenDota. 48 tests pass. Debug (iOS,
+  macOS) and Release compile.
+- **Full match details are not bundled:** 345 of the 825 are parsed (about
+  250 KB each, 47 KB gzipped), the rest about 19 KB: roughly 95 MB raw or
+  18 MB gzipped, too much for plain files in the repo. The app fetches them
+  in the background instead (~20 minutes the first time). Bundling them
+  compressed is possible if Eduard wants details offline from the first
+  launch.

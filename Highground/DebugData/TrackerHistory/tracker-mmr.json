@@ -1,0 +1,242 @@
+[
+ {
+  "date": "2026-08-17",
+  "label": "Tilt low",
+  "mmr": 505,
+  "medalRankTier": null,
+  "triggerMatchID": null,
+  "confidence": "exact",
+  "note": "Starting point for this tracked recovery\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": "2026-08-26",
+  "label": "Two-win recovery",
+  "mmr": 604,
+  "medalRankTier": 15,
+  "triggerMatchID": 8967346017,
+  "confidence": "reported",
+  "note": "Witch Doctor 11/3/12 + Shadow Shaman 5/1/27\nEvidence: User-reported after two wins",
+  "isReference": false
+ },
+ {
+  "date": "2026-08-28",
+  "label": "Positioning streak peak",
+  "mmr": 644,
+  "medalRankTier": 15,
+  "triggerMatchID": 8970598812,
+  "confidence": "exact",
+  "note": "Third support win: Witch Doctor 4/4/27\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-03",
+  "label": "After Bloodseeker collapse",
+  "mmr": 619,
+  "medalRankTier": 15,
+  "triggerMatchID": 8980390541,
+  "confidence": "exact",
+  "note": "Personal 2/4/8; carry finished 0/13\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-03",
+  "label": "After second loss",
+  "mmr": 589,
+  "medalRankTier": 15,
+  "triggerMatchID": 8980452428,
+  "confidence": "exact",
+  "note": "Personal 10/14/10; ended ranked session\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": null,
+  "label": "Pre-streak baseline",
+  "mmr": 604,
+  "medalRankTier": 15,
+  "triggerMatchID": null,
+  "confidence": "exact",
+  "note": "Exact preceding match and date were not recovered\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-07",
+  "label": "Sustain win",
+  "mmr": 629,
+  "medalRankTier": 15,
+  "triggerMatchID": 8987734221,
+  "confidence": "reported",
+  "note": "Witch Doctor 5/9/26; 27,600 healing\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-08",
+  "label": "Severe loss",
+  "mmr": 601,
+  "medalRankTier": 15,
+  "triggerMatchID": 8989197166,
+  "confidence": "reported",
+  "note": "Witch Doctor 1/13/8\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-08",
+  "label": "Fun recovery win",
+  "mmr": 641,
+  "medalRankTier": 15,
+  "triggerMatchID": 8989353543,
+  "confidence": "reported",
+  "note": "Witch Doctor 9/8/22\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-10",
+  "label": "Clean Warlock win",
+  "mmr": 681,
+  "medalRankTier": 15,
+  "triggerMatchID": 8992222117,
+  "confidence": "reported",
+  "note": "Warlock 5/1/20; only one death\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-09-12",
+  "label": "Warlock loss",
+  "mmr": 651,
+  "medalRankTier": 15,
+  "triggerMatchID": 8995503574,
+  "confidence": "exact",
+  "note": "Warlock 2/7/12; fell from 681\nEvidence: User-reported exact value",
+  "isReference": false
+ },
+ {
+  "date": "2026-10-21",
+  "label": "Witch Doctor loss",
+  "mmr": 611,
+  "medalRankTier": 15,
+  "triggerMatchID": 9055500272,
+  "confidence": "reported",
+  "note": "Witch Doctor 3/7/12; 33–51 loss\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-11-03",
+  "label": "Witch Doctor win",
+  "mmr": 651,
+  "medalRankTier": 15,
+  "triggerMatchID": 9074936414,
+  "confidence": "reported",
+  "note": "Witch Doctor 10/5/24; 43–26 win\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-11-07",
+  "label": "Witch Doctor win",
+  "mmr": 691,
+  "medalRankTier": 15,
+  "triggerMatchID": 9079965134,
+  "confidence": "reported",
+  "note": "Witch Doctor 13/6/28; 60–22 win; new tracked peak\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-11-09",
+  "label": "Warlock win",
+  "mmr": 731,
+  "medalRankTier": 15,
+  "triggerMatchID": 9083475313,
+  "confidence": "reported",
+  "note": "Warlock 4/5/15; 42–21 win; new tracked peak\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-11-14",
+  "label": "Shadow Shaman win, promoted",
+  "mmr": 771,
+  "medalRankTier": 21,
+  "triggerMatchID": 9089674367,
+  "confidence": "reported",
+  "note": "Shadow Shaman 5/6/13; 42–22 win; first Guardian medal\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-11-14",
+  "label": "Sniper support win",
+  "mmr": 811,
+  "medalRankTier": null,
+  "triggerMatchID": 9090018496,
+  "confidence": "reported",
+  "note": "Sniper 4/6/18 (picked as support, built as core); 38–22 win; medal not reported\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-12-02",
+  "label": "Witch Doctor win",
+  "mmr": 851,
+  "medalRankTier": null,
+  "triggerMatchID": 9114694241,
+  "confidence": "approximate",
+  "note": "Witch Doctor 10/6/24; 61–41 win. Net change since 811 covers three games (loss 21 Nov, wins 28 Nov and 2 Dec); in-between values and medal not reported\nEvidence: User-reported in conversation (\"I think\")",
+  "isReference": false
+ },
+ {
+  "date": "2026-12-06",
+  "label": "Warlock loss",
+  "mmr": 731,
+  "medalRankTier": null,
+  "triggerMatchID": 9124110748,
+  "confidence": "reported",
+  "note": "Warlock 9/8/20; 39–60 loss. Net change since 851 covers five games (5 Dec: Witch Doctor loss, Lich win, Witch Doctor loss; 6 Dec: two Warlock losses); in-between values and medal not reported\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-12-07",
+  "label": "Warlock loss",
+  "mmr": 653,
+  "medalRankTier": null,
+  "triggerMatchID": 9126725457,
+  "confidence": "approximate",
+  "note": "Warlock 5/13/28; 45–58 loss. Net change since 731 covers two losses on 7 Dec (Witch Doctor, Warlock); in-between value and medal not reported\nEvidence: User-reported in conversation (\"I think\")",
+  "isReference": false
+ },
+ {
+  "date": "2026-12-07",
+  "label": "Witch Doctor win",
+  "mmr": 693,
+  "medalRankTier": null,
+  "triggerMatchID": 9126960400,
+  "confidence": "reported",
+  "note": "Witch Doctor 2/5/20; 53–24 win. Ends a 6-game losing streak; medal not reported\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Witch Doctor win",
+  "mmr": 733,
+  "medalRankTier": null,
+  "triggerMatchID": 9130672293,
+  "confidence": "reported",
+  "note": "Witch Doctor 5/4/20; 59–20 win. Second win in a row; medal not reported\nEvidence: User-reported in conversation",
+  "isReference": false
+ },
+ {
+  "date": null,
+  "label": "Prior reference",
+  "mmr": 560,
+  "medalRankTier": null,
+  "triggerMatchID": null,
+  "confidence": "approximate",
+  "note": null,
+  "isReference": true
+ },
+ {
+  "date": null,
+  "label": "Historical max",
+  "mmr": 650,
+  "medalRankTier": null,
+  "triggerMatchID": null,
+  "confidence": "approximate",
+  "note": null,
+  "isReference": true
+ }
+]

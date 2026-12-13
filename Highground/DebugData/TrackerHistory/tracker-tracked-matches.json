@@ -1,0 +1,6602 @@
+[
+ {
+  "matchID": 8500561993,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Necrophos",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8500580677,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Leshrac",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8501661731,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8501706797,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8502012169,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8502047681,
+  "tracker": "turbo",
+  "date": "2025-10-08",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8503295207,
+  "tracker": "turbo",
+  "date": "2025-10-09",
+  "hero": "Tidehunter",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8503350713,
+  "tracker": "turbo",
+  "date": "2025-10-09",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8503379495,
+  "tracker": "turbo",
+  "date": "2025-10-09",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8503414698,
+  "tracker": "turbo",
+  "date": "2025-10-09",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8507743268,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Viper",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8507795947,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Huskar",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8507874716,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Lina",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8507916627,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Lina",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8508000741,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8508079992,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Lina",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8508372185,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Necrophos",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8508422024,
+  "tracker": "turbo",
+  "date": "2025-10-12",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8509958759,
+  "tracker": "turbo",
+  "date": "2025-10-13",
+  "hero": "Lina",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8510033926,
+  "tracker": "turbo",
+  "date": "2025-10-13",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8511322380,
+  "tracker": "turbo",
+  "date": "2025-10-14",
+  "hero": "Pugna",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8511447207,
+  "tracker": "turbo",
+  "date": "2025-10-14",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8511635342,
+  "tracker": "turbo",
+  "date": "2025-10-15",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8512903137,
+  "tracker": "turbo",
+  "date": "2025-10-15",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8512966138,
+  "tracker": "turbo",
+  "date": "2025-10-15",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8513087514,
+  "tracker": "turbo",
+  "date": "2025-10-16",
+  "hero": "Venomancer",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8529876816,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8529944987,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8530004062,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8530047712,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8530086252,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8530142976,
+  "tracker": "turbo",
+  "date": "2025-10-26",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8531723793,
+  "tracker": "turbo",
+  "date": "2025-10-28",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8531738511,
+  "tracker": "turbo",
+  "date": "2025-10-28",
+  "hero": "Dazzle",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8533023375,
+  "tracker": "turbo",
+  "date": "2025-10-28",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8534352845,
+  "tracker": "turbo",
+  "date": "2025-10-29",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8534403738,
+  "tracker": "turbo",
+  "date": "2025-10-29",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8535931174,
+  "tracker": "turbo",
+  "date": "2025-10-30",
+  "hero": "Lina",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8535962345,
+  "tracker": "turbo",
+  "date": "2025-10-30",
+  "hero": "Axe",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8537489276,
+  "tracker": "turbo",
+  "date": "2025-11-01",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8538219758,
+  "tracker": "turbo",
+  "date": "2025-11-01",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8538325824,
+  "tracker": "turbo",
+  "date": "2025-11-01",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8538793512,
+  "tracker": "turbo",
+  "date": "2025-11-01",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8539021795,
+  "tracker": "turbo",
+  "date": "2025-11-01",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540418276,
+  "tracker": "turbo",
+  "date": "2025-11-02",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540465627,
+  "tracker": "turbo",
+  "date": "2025-11-02",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540695061,
+  "tracker": "turbo",
+  "date": "2025-11-02",
+  "hero": "Enchantress",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540725759,
+  "tracker": "turbo",
+  "date": "2025-11-02",
+  "hero": "Enchantress",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540759661,
+  "tracker": "turbo",
+  "date": "2025-11-03",
+  "hero": "Grimstroke",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8540779213,
+  "tracker": "turbo",
+  "date": "2025-11-03",
+  "hero": "Shadow Fiend",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8542166646,
+  "tracker": "turbo",
+  "date": "2025-11-03",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8542247694,
+  "tracker": "turbo",
+  "date": "2025-11-03",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8543542576,
+  "tracker": "turbo",
+  "date": "2025-11-04",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8543636673,
+  "tracker": "turbo",
+  "date": "2025-11-04",
+  "hero": "Lina",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8543667611,
+  "tracker": "turbo",
+  "date": "2025-11-04",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8544987243,
+  "tracker": "turbo",
+  "date": "2025-11-05",
+  "hero": "Winter Wyvern",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8545010999,
+  "tracker": "turbo",
+  "date": "2025-11-05",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8546155602,
+  "tracker": "turbo",
+  "date": "2025-11-06",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8546290327,
+  "tracker": "turbo",
+  "date": "2025-11-06",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8549445340,
+  "tracker": "turbo",
+  "date": "2025-11-08",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8549492580,
+  "tracker": "turbo",
+  "date": "2025-11-09",
+  "hero": "Pudge",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8550723146,
+  "tracker": "turbo",
+  "date": "2025-11-09",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8550817303,
+  "tracker": "turbo",
+  "date": "2025-11-09",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8552358531,
+  "tracker": "turbo",
+  "date": "2025-11-10",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8554013873,
+  "tracker": "turbo",
+  "date": "2025-11-11",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8555698053,
+  "tracker": "turbo",
+  "date": "2025-11-12",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8557320417,
+  "tracker": "turbo",
+  "date": "2025-11-14",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8558728004,
+  "tracker": "turbo",
+  "date": "2025-11-14",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8558938416,
+  "tracker": "turbo",
+  "date": "2025-11-14",
+  "hero": "Lycan",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8559004504,
+  "tracker": "turbo",
+  "date": "2025-11-15",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8559587647,
+  "tracker": "turbo",
+  "date": "2025-11-15",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8560244262,
+  "tracker": "turbo",
+  "date": "2025-11-15",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8560926821,
+  "tracker": "turbo",
+  "date": "2025-11-16",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8561021317,
+  "tracker": "turbo",
+  "date": "2025-11-16",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8562424543,
+  "tracker": "turbo",
+  "date": "2025-11-16",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8562558402,
+  "tracker": "turbo",
+  "date": "2025-11-16",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8565591974,
+  "tracker": "turbo",
+  "date": "2025-11-18",
+  "hero": "Lycan",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8569992176,
+  "tracker": "turbo",
+  "date": "2025-11-21",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8570163517,
+  "tracker": "turbo",
+  "date": "2025-11-22",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8572034151,
+  "tracker": "turbo",
+  "date": "2025-11-23",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8577914421,
+  "tracker": "turbo",
+  "date": "2025-11-26",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8587512356,
+  "tracker": "turbo",
+  "date": "2025-12-02",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8587543321,
+  "tracker": "turbo",
+  "date": "2025-12-02",
+  "hero": "Night Stalker",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8588639969,
+  "tracker": "turbo",
+  "date": "2025-12-03",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8588689338,
+  "tracker": "turbo",
+  "date": "2025-12-03",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8588763948,
+  "tracker": "turbo",
+  "date": "2025-12-03",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8590240806,
+  "tracker": "turbo",
+  "date": "2025-12-04",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8596549075,
+  "tracker": "turbo",
+  "date": "2025-12-08",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8596603249,
+  "tracker": "turbo",
+  "date": "2025-12-08",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8597932412,
+  "tracker": "turbo",
+  "date": "2025-12-09",
+  "hero": "Lich",
+  "won": true,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8597965137,
+  "tracker": "turbo",
+  "date": "2025-12-09",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2025"
+ },
+ {
+  "matchID": 8603846232,
+  "tracker": "turbo",
+  "date": "2025-12-13",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8604117112,
+  "tracker": "turbo",
+  "date": "2025-12-14",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8604946151,
+  "tracker": "turbo",
+  "date": "2025-12-14",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8605152473,
+  "tracker": "turbo",
+  "date": "2025-12-14",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8608213285,
+  "tracker": "turbo",
+  "date": "2025-12-16",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8609687869,
+  "tracker": "turbo",
+  "date": "2025-12-17",
+  "hero": "Razor",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8609724232,
+  "tracker": "turbo",
+  "date": "2025-12-17",
+  "hero": "Lich",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8611216857,
+  "tracker": "turbo",
+  "date": "2025-12-19",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8611239804,
+  "tracker": "turbo",
+  "date": "2025-12-19",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8619619892,
+  "tracker": "turbo",
+  "date": "2025-12-24",
+  "hero": "Lich",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8619668510,
+  "tracker": "turbo",
+  "date": "2025-12-24",
+  "hero": "Lina",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8619767238,
+  "tracker": "turbo",
+  "date": "2025-12-24",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8624786538,
+  "tracker": "turbo",
+  "date": "2025-12-28",
+  "hero": "Troll Warlord",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8624840651,
+  "tracker": "turbo",
+  "date": "2025-12-28",
+  "hero": "Bane",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8624908952,
+  "tracker": "turbo",
+  "date": "2025-12-28",
+  "hero": "Razor",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8629582924,
+  "tracker": "turbo",
+  "date": "2025-12-31",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8629609685,
+  "tracker": "turbo",
+  "date": "2025-12-31",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8630653217,
+  "tracker": "turbo",
+  "date": "2026-01-01",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8630716632,
+  "tracker": "turbo",
+  "date": "2026-01-01",
+  "hero": "Lich",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8630877134,
+  "tracker": "turbo",
+  "date": "2026-01-01",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8631080005,
+  "tracker": "turbo",
+  "date": "2026-01-01",
+  "hero": "Weaver",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8631116413,
+  "tracker": "turbo",
+  "date": "2026-01-02",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8632495727,
+  "tracker": "turbo",
+  "date": "2026-01-02",
+  "hero": "Bounty Hunter",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8632514770,
+  "tracker": "turbo",
+  "date": "2026-01-02",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8633466564,
+  "tracker": "turbo",
+  "date": "2026-01-03",
+  "hero": "Troll Warlord",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8660606556,
+  "tracker": "turbo",
+  "date": "2026-01-23",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8669305666,
+  "tracker": "turbo",
+  "date": "2026-01-29",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8687151623,
+  "tracker": "turbo",
+  "date": "2026-02-11",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8710674447,
+  "tracker": "turbo",
+  "date": "2026-02-28",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8710702039,
+  "tracker": "turbo",
+  "date": "2026-02-28",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8710723027,
+  "tracker": "turbo",
+  "date": "2026-03-01",
+  "hero": "Timbersaw",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8710751802,
+  "tracker": "turbo",
+  "date": "2026-03-01",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8710774352,
+  "tracker": "turbo",
+  "date": "2026-03-01",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8712233761,
+  "tracker": "turbo",
+  "date": "2026-03-01",
+  "hero": "Dark Willow",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8712268627,
+  "tracker": "turbo",
+  "date": "2026-03-01",
+  "hero": "Primal Beast",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8712351398,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8712379499,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Razor",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713464395,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713492966,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713524230,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713543868,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713571541,
+  "tracker": "turbo",
+  "date": "2026-03-02",
+  "hero": "Axe",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8713593826,
+  "tracker": "turbo",
+  "date": "2026-03-03",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Winter 2025"
+ },
+ {
+  "matchID": 8720184304,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Elder Titan",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8720581637,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Broodmother",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8720693769,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Sand King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8721031798,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Riki",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8721199451,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Troll Warlord",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8721238033,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8721325271,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Phantom Lancer",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8721466402,
+  "tracker": "turbo",
+  "date": "2026-03-08",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8722627007,
+  "tracker": "turbo",
+  "date": "2026-03-09",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8722718303,
+  "tracker": "turbo",
+  "date": "2026-03-09",
+  "hero": "Undying",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8722762903,
+  "tracker": "turbo",
+  "date": "2026-03-09",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8723894731,
+  "tracker": "turbo",
+  "date": "2026-03-10",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8723955346,
+  "tracker": "turbo",
+  "date": "2026-03-10",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8724013829,
+  "tracker": "turbo",
+  "date": "2026-03-10",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8725042435,
+  "tracker": "turbo",
+  "date": "2026-03-11",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8725134555,
+  "tracker": "turbo",
+  "date": "2026-03-11",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8725168208,
+  "tracker": "turbo",
+  "date": "2026-03-11",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8725237877,
+  "tracker": "turbo",
+  "date": "2026-03-11",
+  "hero": "Lich",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8726234204,
+  "tracker": "turbo",
+  "date": "2026-03-12",
+  "hero": "Medusa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8726305727,
+  "tracker": "turbo",
+  "date": "2026-03-12",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8726383810,
+  "tracker": "turbo",
+  "date": "2026-03-12",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729020007,
+  "tracker": "turbo",
+  "date": "2026-03-14",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729096252,
+  "tracker": "turbo",
+  "date": "2026-03-14",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729159790,
+  "tracker": "turbo",
+  "date": "2026-03-14",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729324962,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729884942,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729947468,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Slark",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8729980874,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Windranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730171299,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Spectre",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730253701,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Clinkz",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730392065,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Lina",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730470937,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730666234,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8730764216,
+  "tracker": "turbo",
+  "date": "2026-03-15",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8731808793,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8731846389,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8731951653,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8732010489,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8732079817,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8732112109,
+  "tracker": "turbo",
+  "date": "2026-03-16",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8733255506,
+  "tracker": "turbo",
+  "date": "2026-03-17",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8733293712,
+  "tracker": "turbo",
+  "date": "2026-03-17",
+  "hero": "Tidehunter",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8734390750,
+  "tracker": "turbo",
+  "date": "2026-03-18",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8734467046,
+  "tracker": "turbo",
+  "date": "2026-03-18",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8734490786,
+  "tracker": "turbo",
+  "date": "2026-03-18",
+  "hero": "Mirana",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8734537311,
+  "tracker": "turbo",
+  "date": "2026-03-18",
+  "hero": "Skywrath Mage",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8734578852,
+  "tracker": "turbo",
+  "date": "2026-03-18",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8735669600,
+  "tracker": "turbo",
+  "date": "2026-03-19",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8735719841,
+  "tracker": "turbo",
+  "date": "2026-03-19",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8735867332,
+  "tracker": "turbo",
+  "date": "2026-03-20",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8735884454,
+  "tracker": "turbo",
+  "date": "2026-03-20",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8736900014,
+  "tracker": "turbo",
+  "date": "2026-03-20",
+  "hero": "Ursa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8736946461,
+  "tracker": "turbo",
+  "date": "2026-03-20",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8737109587,
+  "tracker": "turbo",
+  "date": "2026-03-20",
+  "hero": "Juggernaut",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8737219030,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8737800002,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Skywrath Mage",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8737901743,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8737979758,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8738117499,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8738511199,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Lich",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8738593493,
+  "tracker": "turbo",
+  "date": "2026-03-21",
+  "hero": "Lion",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8738626693,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8739071852,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8739179176,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8739729532,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8739767790,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8739880202,
+  "tracker": "turbo",
+  "date": "2026-03-22",
+  "hero": "Clinkz",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8741142660,
+  "tracker": "turbo",
+  "date": "2026-03-23",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8741209841,
+  "tracker": "turbo",
+  "date": "2026-03-23",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8742323408,
+  "tracker": "turbo",
+  "date": "2026-03-24",
+  "hero": "Clinkz",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8742381560,
+  "tracker": "turbo",
+  "date": "2026-03-24",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8743657489,
+  "tracker": "turbo",
+  "date": "2026-03-25",
+  "hero": "Lina",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8743747504,
+  "tracker": "turbo",
+  "date": "2026-03-25",
+  "hero": "Lich",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8743863261,
+  "tracker": "turbo",
+  "date": "2026-03-25",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8745126663,
+  "tracker": "turbo",
+  "date": "2026-03-26",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8745173829,
+  "tracker": "turbo",
+  "date": "2026-03-26",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8745308574,
+  "tracker": "turbo",
+  "date": "2026-03-27",
+  "hero": "Zeus",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8745371839,
+  "tracker": "turbo",
+  "date": "2026-03-27",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8746369204,
+  "tracker": "turbo",
+  "date": "2026-03-27",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8746574989,
+  "tracker": "turbo",
+  "date": "2026-03-27",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8747020950,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8747043074,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8747199362,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Shadow Fiend",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8747649659,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8747920226,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8748039717,
+  "tracker": "turbo",
+  "date": "2026-03-28",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8748326548,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8748349532,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Axe",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8749045778,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Zeus",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8749100273,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8749295429,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8749407245,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8749593717,
+  "tracker": "turbo",
+  "date": "2026-03-29",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8750892335,
+  "tracker": "turbo",
+  "date": "2026-03-30",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8750968535,
+  "tracker": "turbo",
+  "date": "2026-03-30",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8752169383,
+  "tracker": "turbo",
+  "date": "2026-03-31",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8752219286,
+  "tracker": "turbo",
+  "date": "2026-03-31",
+  "hero": "Necrophos",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8752325379,
+  "tracker": "turbo",
+  "date": "2026-03-31",
+  "hero": "Necrophos",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8754932817,
+  "tracker": "turbo",
+  "date": "2026-04-02",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8756293113,
+  "tracker": "turbo",
+  "date": "2026-04-03",
+  "hero": "Lich",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8756350338,
+  "tracker": "turbo",
+  "date": "2026-04-03",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8756540766,
+  "tracker": "turbo",
+  "date": "2026-04-04",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8757943758,
+  "tracker": "turbo",
+  "date": "2026-04-04",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8758014912,
+  "tracker": "turbo",
+  "date": "2026-04-04",
+  "hero": "Medusa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8758071697,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8758763530,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8758809804,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8759099193,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Lina",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8759165438,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Medusa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8759221506,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8759457143,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8759508001,
+  "tracker": "turbo",
+  "date": "2026-04-05",
+  "hero": "Axe",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8760823101,
+  "tracker": "turbo",
+  "date": "2026-04-06",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8760873692,
+  "tracker": "turbo",
+  "date": "2026-04-06",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8762274411,
+  "tracker": "turbo",
+  "date": "2026-04-07",
+  "hero": "Windranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8763475092,
+  "tracker": "turbo",
+  "date": "2026-04-08",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8763505008,
+  "tracker": "turbo",
+  "date": "2026-04-08",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8764633841,
+  "tracker": "turbo",
+  "date": "2026-04-09",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8764682095,
+  "tracker": "turbo",
+  "date": "2026-04-09",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8766000361,
+  "tracker": "turbo",
+  "date": "2026-04-10",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8766048191,
+  "tracker": "turbo",
+  "date": "2026-04-10",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8766290975,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Crystal Maiden",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8766642346,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8766937307,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Hoodwink",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767096717,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767204268,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Techies",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767465136,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767633110,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767666922,
+  "tracker": "turbo",
+  "date": "2026-04-11",
+  "hero": "Lich",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8767820785,
+  "tracker": "turbo",
+  "date": "2026-04-12",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8769312175,
+  "tracker": "turbo",
+  "date": "2026-04-12",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8769763585,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8769947368,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Clinkz",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8770142851,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8770371013,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8770569971,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Medusa",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8770592980,
+  "tracker": "turbo",
+  "date": "2026-04-13",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8771647948,
+  "tracker": "turbo",
+  "date": "2026-04-14",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8771760153,
+  "tracker": "turbo",
+  "date": "2026-04-14",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8774266721,
+  "tracker": "turbo",
+  "date": "2026-04-16",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8775248107,
+  "tracker": "turbo",
+  "date": "2026-04-17",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8775295146,
+  "tracker": "turbo",
+  "date": "2026-04-17",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8776881229,
+  "tracker": "turbo",
+  "date": "2026-04-18",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8777497549,
+  "tracker": "turbo",
+  "date": "2026-04-19",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8777868271,
+  "tracker": "turbo",
+  "date": "2026-04-19",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8777971654,
+  "tracker": "turbo",
+  "date": "2026-04-19",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8778129372,
+  "tracker": "turbo",
+  "date": "2026-04-19",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8779662154,
+  "tracker": "turbo",
+  "date": "2026-04-20",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8780736155,
+  "tracker": "turbo",
+  "date": "2026-04-21",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8780862551,
+  "tracker": "turbo",
+  "date": "2026-04-21",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8784799508,
+  "tracker": "turbo",
+  "date": "2026-04-24",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8786209916,
+  "tracker": "turbo",
+  "date": "2026-04-25",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8787129261,
+  "tracker": "turbo",
+  "date": "2026-04-26",
+  "hero": "Silencer",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8787472551,
+  "tracker": "turbo",
+  "date": "2026-04-26",
+  "hero": "Windranger",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8787667312,
+  "tracker": "turbo",
+  "date": "2026-04-26",
+  "hero": "Dawnbreaker",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8788913915,
+  "tracker": "turbo",
+  "date": "2026-04-27",
+  "hero": "Silencer",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8789039704,
+  "tracker": "turbo",
+  "date": "2026-04-27",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8790018332,
+  "tracker": "turbo",
+  "date": "2026-04-28",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8791293756,
+  "tracker": "turbo",
+  "date": "2026-04-29",
+  "hero": "Lich",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8791363719,
+  "tracker": "turbo",
+  "date": "2026-04-29",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8794192037,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8794974014,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Ursa",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795041217,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795299088,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795387394,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Juggernaut",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795464715,
+  "tracker": "turbo",
+  "date": "2026-05-02",
+  "hero": "Phoenix",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795660500,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795682351,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Sven",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8795699635,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Alchemist",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796156184,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796237104,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796318542,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796543451,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796619485,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796695296,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Lich",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796936483,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8796976970,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8797003261,
+  "tracker": "turbo",
+  "date": "2026-05-03",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8797113814,
+  "tracker": "turbo",
+  "date": "2026-05-04",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8798049378,
+  "tracker": "turbo",
+  "date": "2026-05-04",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8798126414,
+  "tracker": "turbo",
+  "date": "2026-05-04",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8798214411,
+  "tracker": "turbo",
+  "date": "2026-05-04",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8799324101,
+  "tracker": "turbo",
+  "date": "2026-05-05",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8799472645,
+  "tracker": "turbo",
+  "date": "2026-05-05",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8800512366,
+  "tracker": "turbo",
+  "date": "2026-05-06",
+  "hero": "Phantom Lancer",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8800599694,
+  "tracker": "turbo",
+  "date": "2026-05-06",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8801884427,
+  "tracker": "turbo",
+  "date": "2026-05-07",
+  "hero": "Tidehunter",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8801930329,
+  "tracker": "turbo",
+  "date": "2026-05-08",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8803100303,
+  "tracker": "turbo",
+  "date": "2026-05-08",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8803136539,
+  "tracker": "turbo",
+  "date": "2026-05-08",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8803175353,
+  "tracker": "turbo",
+  "date": "2026-05-08",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8807336745,
+  "tracker": "turbo",
+  "date": "2026-05-11",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8807420557,
+  "tracker": "turbo",
+  "date": "2026-05-11",
+  "hero": "Kunkka",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8807460136,
+  "tracker": "turbo",
+  "date": "2026-05-11",
+  "hero": "Tinker",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8808620908,
+  "tracker": "turbo",
+  "date": "2026-05-12",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8809740522,
+  "tracker": "turbo",
+  "date": "2026-05-13",
+  "hero": "Razor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8813862003,
+  "tracker": "turbo",
+  "date": "2026-05-17",
+  "hero": "Razor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8813897096,
+  "tracker": "turbo",
+  "date": "2026-05-17",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8813921395,
+  "tracker": "turbo",
+  "date": "2026-05-17",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8813959742,
+  "tracker": "turbo",
+  "date": "2026-05-17",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8816198087,
+  "tracker": "turbo",
+  "date": "2026-05-18",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8816285960,
+  "tracker": "turbo",
+  "date": "2026-05-18",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8816319423,
+  "tracker": "turbo",
+  "date": "2026-05-18",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8816444637,
+  "tracker": "turbo",
+  "date": "2026-05-18",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8816491119,
+  "tracker": "turbo",
+  "date": "2026-05-18",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8817589137,
+  "tracker": "turbo",
+  "date": "2026-05-19",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8817661873,
+  "tracker": "turbo",
+  "date": "2026-05-19",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8818706781,
+  "tracker": "turbo",
+  "date": "2026-05-20",
+  "hero": "Lina",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8818930992,
+  "tracker": "turbo",
+  "date": "2026-05-20",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8820189938,
+  "tracker": "turbo",
+  "date": "2026-05-22",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8820221872,
+  "tracker": "turbo",
+  "date": "2026-05-22",
+  "hero": "Mirana",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8820236424,
+  "tracker": "turbo",
+  "date": "2026-05-22",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8821375191,
+  "tracker": "turbo",
+  "date": "2026-05-22",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8821404010,
+  "tracker": "turbo",
+  "date": "2026-05-23",
+  "hero": "Lich",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8822865021,
+  "tracker": "turbo",
+  "date": "2026-05-24",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8822888352,
+  "tracker": "turbo",
+  "date": "2026-05-24",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8822904197,
+  "tracker": "turbo",
+  "date": "2026-05-24",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8823487285,
+  "tracker": "turbo",
+  "date": "2026-05-24",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8825576695,
+  "tracker": "turbo",
+  "date": "2026-05-25",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8825600111,
+  "tracker": "turbo",
+  "date": "2026-05-25",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8826738589,
+  "tracker": "turbo",
+  "date": "2026-05-26",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8826778626,
+  "tracker": "turbo",
+  "date": "2026-05-26",
+  "hero": "Pudge",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8828035138,
+  "tracker": "turbo",
+  "date": "2026-05-27",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8831270408,
+  "tracker": "turbo",
+  "date": "2026-05-30",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8831335450,
+  "tracker": "turbo",
+  "date": "2026-05-30",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8831494351,
+  "tracker": "turbo",
+  "date": "2026-05-30",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8834769019,
+  "tracker": "turbo",
+  "date": "2026-06-01",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8834809335,
+  "tracker": "turbo",
+  "date": "2026-06-01",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8834847748,
+  "tracker": "turbo",
+  "date": "2026-06-01",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8836116237,
+  "tracker": "turbo",
+  "date": "2026-06-02",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Spring 2026"
+ },
+ {
+  "matchID": 8845453815,
+  "tracker": "turbo",
+  "date": "2026-06-09",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8845531160,
+  "tracker": "turbo",
+  "date": "2026-06-09",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8845568170,
+  "tracker": "turbo",
+  "date": "2026-06-09",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8847889909,
+  "tracker": "turbo",
+  "date": "2026-06-11",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8847920265,
+  "tracker": "turbo",
+  "date": "2026-06-11",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8847967562,
+  "tracker": "turbo",
+  "date": "2026-06-11",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8849467066,
+  "tracker": "turbo",
+  "date": "2026-06-13",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8849494677,
+  "tracker": "turbo",
+  "date": "2026-06-13",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8850023217,
+  "tracker": "turbo",
+  "date": "2026-06-13",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8851640608,
+  "tracker": "turbo",
+  "date": "2026-06-14",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8851814082,
+  "tracker": "turbo",
+  "date": "2026-06-14",
+  "hero": "Viper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8853327988,
+  "tracker": "turbo",
+  "date": "2026-06-15",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8853383188,
+  "tracker": "turbo",
+  "date": "2026-06-15",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8854622220,
+  "tracker": "turbo",
+  "date": "2026-06-16",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8857103680,
+  "tracker": "turbo",
+  "date": "2026-06-18",
+  "hero": "Lich",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8857133822,
+  "tracker": "turbo",
+  "date": "2026-06-18",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8866279165,
+  "tracker": "turbo",
+  "date": "2026-06-25",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8867926190,
+  "tracker": "turbo",
+  "date": "2026-06-26",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8867995446,
+  "tracker": "turbo",
+  "date": "2026-06-26",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869136544,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869224186,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Juggernaut",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869416477,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869484462,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869567959,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869713605,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869786581,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869822181,
+  "tracker": "turbo",
+  "date": "2026-06-27",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8869974191,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870003633,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Ursa",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870493843,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870531792,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870655402,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870723822,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Slardar",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870880964,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8870920038,
+  "tracker": "turbo",
+  "date": "2026-06-28",
+  "hero": "Anti-Mage",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8873409649,
+  "tracker": "turbo",
+  "date": "2026-06-29",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8873459359,
+  "tracker": "turbo",
+  "date": "2026-06-29",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8875010741,
+  "tracker": "turbo",
+  "date": "2026-06-30",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8876516051,
+  "tracker": "turbo",
+  "date": "2026-07-01",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8876573825,
+  "tracker": "turbo",
+  "date": "2026-07-01",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8879543409,
+  "tracker": "turbo",
+  "date": "2026-07-03",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8879589916,
+  "tracker": "turbo",
+  "date": "2026-07-03",
+  "hero": "Axe",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8879945298,
+  "tracker": "turbo",
+  "date": "2026-07-04",
+  "hero": "Lion",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8880563403,
+  "tracker": "turbo",
+  "date": "2026-07-04",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8880661875,
+  "tracker": "turbo",
+  "date": "2026-07-04",
+  "hero": "Axe",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8880914397,
+  "tracker": "turbo",
+  "date": "2026-07-04",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8881353906,
+  "tracker": "turbo",
+  "date": "2026-07-04",
+  "hero": "Zeus",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8882140274,
+  "tracker": "turbo",
+  "date": "2026-07-05",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8882882818,
+  "tracker": "turbo",
+  "date": "2026-07-05",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8884433902,
+  "tracker": "turbo",
+  "date": "2026-07-06",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8884559379,
+  "tracker": "turbo",
+  "date": "2026-07-06",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8885850255,
+  "tracker": "turbo",
+  "date": "2026-07-07",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8885941363,
+  "tracker": "turbo",
+  "date": "2026-07-07",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8886991783,
+  "tracker": "turbo",
+  "date": "2026-07-08",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8887131855,
+  "tracker": "turbo",
+  "date": "2026-07-08",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8887232335,
+  "tracker": "turbo",
+  "date": "2026-07-08",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8888529755,
+  "tracker": "turbo",
+  "date": "2026-07-09",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8888672366,
+  "tracker": "turbo",
+  "date": "2026-07-09",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8888735172,
+  "tracker": "turbo",
+  "date": "2026-07-09",
+  "hero": "Silencer",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8890443072,
+  "tracker": "turbo",
+  "date": "2026-07-10",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8890620188,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8890698819,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8891295384,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8891345505,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Axe",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8891371270,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8891979912,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8892003374,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Viper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8892066670,
+  "tracker": "turbo",
+  "date": "2026-07-11",
+  "hero": "Lina",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8892212352,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8892711921,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8892880125,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8893012073,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8893404037,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8893764533,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8893822675,
+  "tracker": "turbo",
+  "date": "2026-07-12",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8895237656,
+  "tracker": "turbo",
+  "date": "2026-07-13",
+  "hero": "Skywrath Mage",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8895321379,
+  "tracker": "turbo",
+  "date": "2026-07-13",
+  "hero": "Sven",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8895382116,
+  "tracker": "turbo",
+  "date": "2026-07-13",
+  "hero": "Tiny",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8896724773,
+  "tracker": "turbo",
+  "date": "2026-07-14",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8896803862,
+  "tracker": "turbo",
+  "date": "2026-07-14",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8898175517,
+  "tracker": "turbo",
+  "date": "2026-07-15",
+  "hero": "Keeper of the Light",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8898220290,
+  "tracker": "turbo",
+  "date": "2026-07-15",
+  "hero": "Tiny",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8899604632,
+  "tracker": "turbo",
+  "date": "2026-07-16",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8899692347,
+  "tracker": "turbo",
+  "date": "2026-07-16",
+  "hero": "Juggernaut",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8899800012,
+  "tracker": "turbo",
+  "date": "2026-07-16",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8901054611,
+  "tracker": "turbo",
+  "date": "2026-07-17",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8901093745,
+  "tracker": "turbo",
+  "date": "2026-07-17",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8901159116,
+  "tracker": "turbo",
+  "date": "2026-07-17",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8901914395,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Jakiro",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8902089180,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Jakiro",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8902551465,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Lina",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8902587871,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Lina",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8902873186,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Skywrath Mage",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8902957595,
+  "tracker": "turbo",
+  "date": "2026-07-18",
+  "hero": "Skywrath Mage",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8903060596,
+  "tracker": "turbo",
+  "date": "2026-07-19",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8903141732,
+  "tracker": "turbo",
+  "date": "2026-07-19",
+  "hero": "Spirit Breaker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8903567515,
+  "tracker": "turbo",
+  "date": "2026-07-19",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8905909938,
+  "tracker": "turbo",
+  "date": "2026-07-20",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8905965384,
+  "tracker": "turbo",
+  "date": "2026-07-20",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8907115470,
+  "tracker": "turbo",
+  "date": "2026-07-21",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8907224468,
+  "tracker": "turbo",
+  "date": "2026-07-21",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8907279442,
+  "tracker": "turbo",
+  "date": "2026-07-21",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8907312256,
+  "tracker": "turbo",
+  "date": "2026-07-21",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8907429994,
+  "tracker": "turbo",
+  "date": "2026-07-21",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8908753523,
+  "tracker": "turbo",
+  "date": "2026-07-22",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8908878182,
+  "tracker": "turbo",
+  "date": "2026-07-22",
+  "hero": "Juggernaut",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8910141181,
+  "tracker": "turbo",
+  "date": "2026-07-23",
+  "hero": "Legion Commander",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8910196206,
+  "tracker": "turbo",
+  "date": "2026-07-23",
+  "hero": "Riki",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8910392473,
+  "tracker": "turbo",
+  "date": "2026-07-23",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8911559760,
+  "tracker": "turbo",
+  "date": "2026-07-24",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8911756417,
+  "tracker": "turbo",
+  "date": "2026-07-24",
+  "hero": "Lich",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8912725180,
+  "tracker": "turbo",
+  "date": "2026-07-25",
+  "hero": "Clockwerk",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8912803008,
+  "tracker": "turbo",
+  "date": "2026-07-25",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8913563985,
+  "tracker": "turbo",
+  "date": "2026-07-25",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8913662252,
+  "tracker": "turbo",
+  "date": "2026-07-25",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8913807371,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Jakiro",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8914327783,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Jakiro",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8914375607,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Enchantress",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8914638680,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8914841381,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8915239649,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8915323821,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Skywrath Mage",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8915374812,
+  "tracker": "turbo",
+  "date": "2026-07-26",
+  "hero": "Skywrath Mage",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8916723699,
+  "tracker": "turbo",
+  "date": "2026-07-27",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8916768907,
+  "tracker": "turbo",
+  "date": "2026-07-27",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8916859902,
+  "tracker": "turbo",
+  "date": "2026-07-27",
+  "hero": "Omniknight",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8917021819,
+  "tracker": "turbo",
+  "date": "2026-07-27",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8918078123,
+  "tracker": "turbo",
+  "date": "2026-07-28",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8918136756,
+  "tracker": "turbo",
+  "date": "2026-07-28",
+  "hero": "Zeus",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8918380002,
+  "tracker": "turbo",
+  "date": "2026-07-28",
+  "hero": "Sven",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8918419568,
+  "tracker": "turbo",
+  "date": "2026-07-28",
+  "hero": "Slardar",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8919831068,
+  "tracker": "turbo",
+  "date": "2026-07-29",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8919871222,
+  "tracker": "turbo",
+  "date": "2026-07-29",
+  "hero": "Lion",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8919921051,
+  "tracker": "turbo",
+  "date": "2026-07-29",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8921314331,
+  "tracker": "turbo",
+  "date": "2026-07-30",
+  "hero": "Zeus",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8921431845,
+  "tracker": "turbo",
+  "date": "2026-07-30",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8922953083,
+  "tracker": "turbo",
+  "date": "2026-07-31",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8923185711,
+  "tracker": "turbo",
+  "date": "2026-08-01",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8923211717,
+  "tracker": "turbo",
+  "date": "2026-08-01",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8925441538,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8925750588,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Dark Seer",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8925896801,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8926060351,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Viper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8926159098,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Viper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8926464365,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8926490797,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Bane",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8926570408,
+  "tracker": "turbo",
+  "date": "2026-08-02",
+  "hero": "Riki",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8929313059,
+  "tracker": "turbo",
+  "date": "2026-08-04",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8929522658,
+  "tracker": "turbo",
+  "date": "2026-08-04",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8932559001,
+  "tracker": "ranked",
+  "date": "2026-08-06",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8932690699,
+  "tracker": "ranked",
+  "date": "2026-08-06",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8934156500,
+  "tracker": "ranked",
+  "date": "2026-08-07",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8935954375,
+  "tracker": "ranked",
+  "date": "2026-08-08",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8940812063,
+  "tracker": "ranked",
+  "date": "2026-08-11",
+  "hero": "Lich",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8943759407,
+  "tracker": "ranked",
+  "date": "2026-08-13",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8945990297,
+  "tracker": "ranked",
+  "date": "2026-08-15",
+  "hero": "Lich",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8948284122,
+  "tracker": "ranked",
+  "date": "2026-08-16",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8948775134,
+  "tracker": "ranked",
+  "date": "2026-08-16",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8953031615,
+  "tracker": "ranked",
+  "date": "2026-08-18",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8954859625,
+  "tracker": "ranked",
+  "date": "2026-08-19",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8958139502,
+  "tracker": "ranked",
+  "date": "2026-08-21",
+  "hero": "Lich",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8958344834,
+  "tracker": "ranked",
+  "date": "2026-08-22",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8960042561,
+  "tracker": "ranked",
+  "date": "2026-08-23",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8961095456,
+  "tracker": "ranked",
+  "date": "2026-08-23",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8963530762,
+  "tracker": "turbo",
+  "date": "2026-08-24",
+  "hero": "Silencer",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8963604861,
+  "tracker": "turbo",
+  "date": "2026-08-24",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8963650136,
+  "tracker": "turbo",
+  "date": "2026-08-24",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8963727450,
+  "tracker": "turbo",
+  "date": "2026-08-24",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8965416470,
+  "tracker": "turbo",
+  "date": "2026-08-25",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8965493987,
+  "tracker": "turbo",
+  "date": "2026-08-25",
+  "hero": "Spirit Breaker",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8965535428,
+  "tracker": "turbo",
+  "date": "2026-08-25",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8965579979,
+  "tracker": "turbo",
+  "date": "2026-08-25",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8967264248,
+  "tracker": "ranked",
+  "date": "2026-08-26",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8967346017,
+  "tracker": "ranked",
+  "date": "2026-08-26",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8967445937,
+  "tracker": "turbo",
+  "date": "2026-08-26",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8970598812,
+  "tracker": "ranked",
+  "date": "2026-08-28",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8970800466,
+  "tracker": "turbo",
+  "date": "2026-08-28",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8971032193,
+  "tracker": "turbo",
+  "date": "2026-08-28",
+  "hero": "Dark Willow",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8971090055,
+  "tracker": "turbo",
+  "date": "2026-08-28",
+  "hero": "Windranger",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8973015896,
+  "tracker": "turbo",
+  "date": "2026-08-29",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8973068733,
+  "tracker": "turbo",
+  "date": "2026-08-29",
+  "hero": "Legion Commander",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8973106313,
+  "tracker": "turbo",
+  "date": "2026-08-30",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8974168369,
+  "tracker": "turbo",
+  "date": "2026-08-30",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8974222230,
+  "tracker": "turbo",
+  "date": "2026-08-30",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8974653639,
+  "tracker": "turbo",
+  "date": "2026-08-30",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8974718501,
+  "tracker": "turbo",
+  "date": "2026-08-30",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8978007840,
+  "tracker": "turbo",
+  "date": "2026-09-01",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8978080337,
+  "tracker": "turbo",
+  "date": "2026-09-01",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8979392365,
+  "tracker": "turbo",
+  "date": "2026-09-02",
+  "hero": "Viper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8979464365,
+  "tracker": "turbo",
+  "date": "2026-09-02",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8979650222,
+  "tracker": "turbo",
+  "date": "2026-09-02",
+  "hero": "Axe",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8979692598,
+  "tracker": "turbo",
+  "date": "2026-09-02",
+  "hero": "Lich",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8980390541,
+  "tracker": "ranked",
+  "date": "2026-09-03",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8980452428,
+  "tracker": "ranked",
+  "date": "2026-09-03",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8980838419,
+  "tracker": "turbo",
+  "date": "2026-09-03",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8980996887,
+  "tracker": "turbo",
+  "date": "2026-09-03",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8981042018,
+  "tracker": "turbo",
+  "date": "2026-09-03",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8981159214,
+  "tracker": "turbo",
+  "date": "2026-09-03",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8982376814,
+  "tracker": "turbo",
+  "date": "2026-09-04",
+  "hero": "Undying",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8982582754,
+  "tracker": "turbo",
+  "date": "2026-09-04",
+  "hero": "Lion",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8982630741,
+  "tracker": "turbo",
+  "date": "2026-09-04",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8982705317,
+  "tracker": "turbo",
+  "date": "2026-09-04",
+  "hero": "Viper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8982825519,
+  "tracker": "turbo",
+  "date": "2026-09-04",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8983315223,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8983346496,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8983382807,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8983953537,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8983996432,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8984335678,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Razor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8984646165,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Viper",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8984697503,
+  "tracker": "turbo",
+  "date": "2026-09-05",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8985317177,
+  "tracker": "turbo",
+  "date": "2026-09-06",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8985803192,
+  "tracker": "turbo",
+  "date": "2026-09-06",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8986197293,
+  "tracker": "turbo",
+  "date": "2026-09-06",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8986362216,
+  "tracker": "turbo",
+  "date": "2026-09-06",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8986569635,
+  "tracker": "turbo",
+  "date": "2026-09-06",
+  "hero": "Razor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8987734221,
+  "tracker": "ranked",
+  "date": "2026-09-07",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8989197166,
+  "tracker": "ranked",
+  "date": "2026-09-08",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8989311276,
+  "tracker": "turbo",
+  "date": "2026-09-08",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8989353543,
+  "tracker": "ranked",
+  "date": "2026-09-08",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8989447379,
+  "tracker": "turbo",
+  "date": "2026-09-08",
+  "hero": "Silencer",
+  "won": false,
+  "season": "Summer 2026"
+ },
+ {
+  "matchID": 8990882298,
+  "tracker": "turbo",
+  "date": "2026-09-09",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8992222117,
+  "tracker": "ranked",
+  "date": "2026-09-10",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8992308066,
+  "tracker": "turbo",
+  "date": "2026-09-10",
+  "hero": "Skywrath Mage",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8994266826,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8994299529,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8994310418,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8994991540,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8995046586,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8995147473,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8995311480,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Axe",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8995503574,
+  "tracker": "ranked",
+  "date": "2026-09-12",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8995676974,
+  "tracker": "turbo",
+  "date": "2026-09-12",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8996028242,
+  "tracker": "turbo",
+  "date": "2026-09-13",
+  "hero": "Lion",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8997537702,
+  "tracker": "turbo",
+  "date": "2026-09-13",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8997618726,
+  "tracker": "turbo",
+  "date": "2026-09-13",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8997822886,
+  "tracker": "turbo",
+  "date": "2026-09-13",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8997896940,
+  "tracker": "turbo",
+  "date": "2026-09-13",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 8999155073,
+  "tracker": "turbo",
+  "date": "2026-09-14",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005175519,
+  "tracker": "turbo",
+  "date": "2026-09-18",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005231562,
+  "tracker": "turbo",
+  "date": "2026-09-18",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005405471,
+  "tracker": "turbo",
+  "date": "2026-09-19",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005749281,
+  "tracker": "turbo",
+  "date": "2026-09-19",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005812877,
+  "tracker": "turbo",
+  "date": "2026-09-19",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9005910637,
+  "tracker": "turbo",
+  "date": "2026-09-19",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9007703126,
+  "tracker": "turbo",
+  "date": "2026-09-20",
+  "hero": "Viper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9008617288,
+  "tracker": "turbo",
+  "date": "2026-09-20",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9010182742,
+  "tracker": "turbo",
+  "date": "2026-09-21",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9011514156,
+  "tracker": "turbo",
+  "date": "2026-09-22",
+  "hero": "Viper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9011699264,
+  "tracker": "turbo",
+  "date": "2026-09-22",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9012799412,
+  "tracker": "turbo",
+  "date": "2026-09-23",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9012853974,
+  "tracker": "turbo",
+  "date": "2026-09-23",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9013039318,
+  "tracker": "turbo",
+  "date": "2026-09-23",
+  "hero": "Lion",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9014242183,
+  "tracker": "turbo",
+  "date": "2026-09-24",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9014411236,
+  "tracker": "turbo",
+  "date": "2026-09-24",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9014595011,
+  "tracker": "turbo",
+  "date": "2026-09-24",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9015538691,
+  "tracker": "turbo",
+  "date": "2026-09-25",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9015583957,
+  "tracker": "turbo",
+  "date": "2026-09-25",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9015624860,
+  "tracker": "turbo",
+  "date": "2026-09-25",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9015882955,
+  "tracker": "turbo",
+  "date": "2026-09-25",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9016048273,
+  "tracker": "turbo",
+  "date": "2026-09-25",
+  "hero": "Viper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9016238287,
+  "tracker": "turbo",
+  "date": "2026-09-26",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9016864275,
+  "tracker": "turbo",
+  "date": "2026-09-26",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9017311921,
+  "tracker": "turbo",
+  "date": "2026-09-26",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9017620476,
+  "tracker": "turbo",
+  "date": "2026-09-26",
+  "hero": "Lion",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9017827843,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Undying",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9018212177,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9018317302,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9018479687,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9018505765,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9018686541,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9019109047,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9019144570,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9019249132,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9019364548,
+  "tracker": "turbo",
+  "date": "2026-09-27",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9020658618,
+  "tracker": "turbo",
+  "date": "2026-09-28",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9020730982,
+  "tracker": "turbo",
+  "date": "2026-09-28",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9020821360,
+  "tracker": "turbo",
+  "date": "2026-09-28",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9022186122,
+  "tracker": "turbo",
+  "date": "2026-09-29",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9023379619,
+  "tracker": "turbo",
+  "date": "2026-09-30",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9023435546,
+  "tracker": "turbo",
+  "date": "2026-09-30",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9025019607,
+  "tracker": "turbo",
+  "date": "2026-10-01",
+  "hero": "Viper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9026576863,
+  "tracker": "turbo",
+  "date": "2026-10-03",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9027616977,
+  "tracker": "turbo",
+  "date": "2026-10-03",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9027664217,
+  "tracker": "turbo",
+  "date": "2026-10-03",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9027895376,
+  "tracker": "turbo",
+  "date": "2026-10-03",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9028132344,
+  "tracker": "turbo",
+  "date": "2026-10-03",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9028245067,
+  "tracker": "turbo",
+  "date": "2026-10-04",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9029149984,
+  "tracker": "turbo",
+  "date": "2026-10-04",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9029669001,
+  "tracker": "turbo",
+  "date": "2026-10-04",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9030951519,
+  "tracker": "turbo",
+  "date": "2026-10-05",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9031048527,
+  "tracker": "turbo",
+  "date": "2026-10-05",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9031221314,
+  "tracker": "turbo",
+  "date": "2026-10-05",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9032325505,
+  "tracker": "turbo",
+  "date": "2026-10-06",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9032371657,
+  "tracker": "turbo",
+  "date": "2026-10-06",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9032567659,
+  "tracker": "turbo",
+  "date": "2026-10-06",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9033752686,
+  "tracker": "turbo",
+  "date": "2026-10-07",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9033793179,
+  "tracker": "turbo",
+  "date": "2026-10-07",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9033836592,
+  "tracker": "turbo",
+  "date": "2026-10-07",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9033934486,
+  "tracker": "turbo",
+  "date": "2026-10-07",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9034082635,
+  "tracker": "turbo",
+  "date": "2026-10-07",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9035282149,
+  "tracker": "turbo",
+  "date": "2026-10-08",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9035453818,
+  "tracker": "turbo",
+  "date": "2026-10-08",
+  "hero": "Ogre Magi",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9035595619,
+  "tracker": "turbo",
+  "date": "2026-10-08",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9035681840,
+  "tracker": "turbo",
+  "date": "2026-10-08",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9036988369,
+  "tracker": "turbo",
+  "date": "2026-10-09",
+  "hero": "Riki",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9037102494,
+  "tracker": "turbo",
+  "date": "2026-10-09",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9037227668,
+  "tracker": "turbo",
+  "date": "2026-10-09",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9040532005,
+  "tracker": "turbo",
+  "date": "2026-10-11",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9041965188,
+  "tracker": "turbo",
+  "date": "2026-10-12",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9042016259,
+  "tracker": "turbo",
+  "date": "2026-10-12",
+  "hero": "Ogre Magi",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9043547790,
+  "tracker": "turbo",
+  "date": "2026-10-13",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9043760024,
+  "tracker": "turbo",
+  "date": "2026-10-13",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9045057722,
+  "tracker": "turbo",
+  "date": "2026-10-14",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9045103620,
+  "tracker": "turbo",
+  "date": "2026-10-14",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9045229356,
+  "tracker": "turbo",
+  "date": "2026-10-14",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9045308475,
+  "tracker": "turbo",
+  "date": "2026-10-14",
+  "hero": "Slardar",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9046404530,
+  "tracker": "turbo",
+  "date": "2026-10-15",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9046661101,
+  "tracker": "turbo",
+  "date": "2026-10-15",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9048676394,
+  "tracker": "turbo",
+  "date": "2026-10-17",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9048697843,
+  "tracker": "turbo",
+  "date": "2026-10-17",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9049855819,
+  "tracker": "turbo",
+  "date": "2026-10-17",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9050050576,
+  "tracker": "turbo",
+  "date": "2026-10-17",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9050600143,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9050650116,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9050683495,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9051292639,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Bounty Hunter",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9051346562,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9051455360,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9051506977,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Axe",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9051712981,
+  "tracker": "turbo",
+  "date": "2026-10-18",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9052754066,
+  "tracker": "turbo",
+  "date": "2026-10-19",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9052946241,
+  "tracker": "turbo",
+  "date": "2026-10-19",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9054355519,
+  "tracker": "turbo",
+  "date": "2026-10-20",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9054448333,
+  "tracker": "turbo",
+  "date": "2026-10-20",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9055500272,
+  "tracker": "ranked",
+  "date": "2026-10-21",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9055744222,
+  "tracker": "turbo",
+  "date": "2026-10-21",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9056867334,
+  "tracker": "turbo",
+  "date": "2026-10-22",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9056996343,
+  "tracker": "turbo",
+  "date": "2026-10-22",
+  "hero": "Lina",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9057119866,
+  "tracker": "turbo",
+  "date": "2026-10-22",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9059494939,
+  "tracker": "turbo",
+  "date": "2026-10-24",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9059519555,
+  "tracker": "turbo",
+  "date": "2026-10-24",
+  "hero": "Storm Spirit",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9060428648,
+  "tracker": "turbo",
+  "date": "2026-10-24",
+  "hero": "Nyx Assassin",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9060461486,
+  "tracker": "turbo",
+  "date": "2026-10-24",
+  "hero": "Luna",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9060572338,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9060912102,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9061041272,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Ring Master",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9061154026,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9061692042,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9061933693,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9062077817,
+  "tracker": "turbo",
+  "date": "2026-10-25",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9063269871,
+  "tracker": "turbo",
+  "date": "2026-10-26",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9063447371,
+  "tracker": "turbo",
+  "date": "2026-10-26",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9064788326,
+  "tracker": "turbo",
+  "date": "2026-10-27",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9064830468,
+  "tracker": "turbo",
+  "date": "2026-10-27",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9066060535,
+  "tracker": "turbo",
+  "date": "2026-10-28",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9066124631,
+  "tracker": "turbo",
+  "date": "2026-10-28",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9067349574,
+  "tracker": "turbo",
+  "date": "2026-10-29",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9067524347,
+  "tracker": "turbo",
+  "date": "2026-10-29",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9067664275,
+  "tracker": "turbo",
+  "date": "2026-10-29",
+  "hero": "Muerta",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9068873057,
+  "tracker": "turbo",
+  "date": "2026-10-30",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9068921834,
+  "tracker": "turbo",
+  "date": "2026-10-30",
+  "hero": "Drow Ranger",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9068965786,
+  "tracker": "turbo",
+  "date": "2026-10-30",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9069196275,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Bloodseeker",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9069287929,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9069725198,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Viper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9069881030,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Wraith King",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9070275480,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9070555274,
+  "tracker": "turbo",
+  "date": "2026-10-31",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9070778433,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Viper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9070802542,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9070880144,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9071471340,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Faceless Void",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9072267902,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9072402134,
+  "tracker": "turbo",
+  "date": "2026-11-01",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9073719374,
+  "tracker": "turbo",
+  "date": "2026-11-02",
+  "hero": "Vengeful Spirit",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9073751193,
+  "tracker": "turbo",
+  "date": "2026-11-02",
+  "hero": "Lifestealer",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9074936414,
+  "tracker": "ranked",
+  "date": "2026-11-03",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9075111105,
+  "tracker": "turbo",
+  "date": "2026-11-03",
+  "hero": "Lich",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9076342751,
+  "tracker": "turbo",
+  "date": "2026-11-04",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9076521395,
+  "tracker": "turbo",
+  "date": "2026-11-04",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9077684043,
+  "tracker": "turbo",
+  "date": "2026-11-05",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9077847214,
+  "tracker": "turbo",
+  "date": "2026-11-05",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9079133834,
+  "tracker": "turbo",
+  "date": "2026-11-06",
+  "hero": "Medusa",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9079229202,
+  "tracker": "turbo",
+  "date": "2026-11-07",
+  "hero": "Venomancer",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9079965134,
+  "tracker": "ranked",
+  "date": "2026-11-07",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9080288547,
+  "tracker": "turbo",
+  "date": "2026-11-07",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9080788012,
+  "tracker": "turbo",
+  "date": "2026-11-07",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9082050162,
+  "tracker": "turbo",
+  "date": "2026-11-08",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9082266260,
+  "tracker": "turbo",
+  "date": "2026-11-08",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9082299353,
+  "tracker": "turbo",
+  "date": "2026-11-08",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9082438133,
+  "tracker": "turbo",
+  "date": "2026-11-09",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9083441954,
+  "tracker": "turbo",
+  "date": "2026-11-09",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9083475313,
+  "tracker": "ranked",
+  "date": "2026-11-09",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9083593233,
+  "tracker": "turbo",
+  "date": "2026-11-09",
+  "hero": "Lycan",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9084629430,
+  "tracker": "turbo",
+  "date": "2026-11-10",
+  "hero": "Razor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9084671776,
+  "tracker": "turbo",
+  "date": "2026-11-10",
+  "hero": "Wraith King",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9084871249,
+  "tracker": "turbo",
+  "date": "2026-11-10",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9084914626,
+  "tracker": "turbo",
+  "date": "2026-11-10",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9085001505,
+  "tracker": "turbo",
+  "date": "2026-11-11",
+  "hero": "Shadow Shaman",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9086170811,
+  "tracker": "turbo",
+  "date": "2026-11-11",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9086203293,
+  "tracker": "turbo",
+  "date": "2026-11-11",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9086228646,
+  "tracker": "turbo",
+  "date": "2026-11-11",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9087350063,
+  "tracker": "turbo",
+  "date": "2026-11-12",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9087434110,
+  "tracker": "turbo",
+  "date": "2026-11-12",
+  "hero": "Viper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9087517204,
+  "tracker": "turbo",
+  "date": "2026-11-12",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9088816969,
+  "tracker": "turbo",
+  "date": "2026-11-13",
+  "hero": "Enchantress",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9088934088,
+  "tracker": "turbo",
+  "date": "2026-11-13",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9089027783,
+  "tracker": "turbo",
+  "date": "2026-11-14",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9089674367,
+  "tracker": "ranked",
+  "date": "2026-11-14",
+  "hero": "Shadow Shaman",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9090018496,
+  "tracker": "ranked",
+  "date": "2026-11-14",
+  "hero": "Sniper",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9090104885,
+  "tracker": "turbo",
+  "date": "2026-11-14",
+  "hero": "Axe",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9090275541,
+  "tracker": "turbo",
+  "date": "2026-11-14",
+  "hero": "Bloodseeker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9090531174,
+  "tracker": "turbo",
+  "date": "2026-11-14",
+  "hero": "Chaos Knight",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9090674674,
+  "tracker": "turbo",
+  "date": "2026-11-15",
+  "hero": "Bristleback",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9091098002,
+  "tracker": "turbo",
+  "date": "2026-11-15",
+  "hero": "Razor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9091858980,
+  "tracker": "turbo",
+  "date": "2026-11-15",
+  "hero": "Vengeful Spirit",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9092163803,
+  "tracker": "turbo",
+  "date": "2026-11-16",
+  "hero": "Night Stalker",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9093282299,
+  "tracker": "turbo",
+  "date": "2026-11-16",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9093331639,
+  "tracker": "turbo",
+  "date": "2026-11-16",
+  "hero": "Pugna",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9093397711,
+  "tracker": "turbo",
+  "date": "2026-11-16",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9094744491,
+  "tracker": "turbo",
+  "date": "2026-11-17",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9099062415,
+  "tracker": "ranked",
+  "date": "2026-11-21",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9106806144,
+  "tracker": "turbo",
+  "date": "2026-11-26",
+  "hero": "Bristleback",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9108642913,
+  "tracker": "ranked",
+  "date": "2026-11-28",
+  "hero": "Warlock",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9114694241,
+  "tracker": "ranked",
+  "date": "2026-12-02",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9114797476,
+  "tracker": "turbo",
+  "date": "2026-12-02",
+  "hero": "Anti-Mage",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9114947175,
+  "tracker": "turbo",
+  "date": "2026-12-02",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Autumn 2026"
+ },
+ {
+  "matchID": 9119543712,
+  "tracker": "turbo",
+  "date": "2026-12-04",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9119576737,
+  "tracker": "turbo",
+  "date": "2026-12-04",
+  "hero": "Razor",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9119845677,
+  "tracker": "turbo",
+  "date": "2026-12-05",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9121449580,
+  "tracker": "ranked",
+  "date": "2026-12-05",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9121562556,
+  "tracker": "ranked",
+  "date": "2026-12-05",
+  "hero": "Lich",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9122243073,
+  "tracker": "ranked",
+  "date": "2026-12-05",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9122626993,
+  "tracker": "turbo",
+  "date": "2026-12-06",
+  "hero": "Tiny",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9123996920,
+  "tracker": "ranked",
+  "date": "2026-12-06",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9124110748,
+  "tracker": "ranked",
+  "date": "2026-12-06",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9124245710,
+  "tracker": "turbo",
+  "date": "2026-12-06",
+  "hero": "Razor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9124632650,
+  "tracker": "turbo",
+  "date": "2026-12-06",
+  "hero": "Razor",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9126639233,
+  "tracker": "ranked",
+  "date": "2026-12-07",
+  "hero": "Witch Doctor",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9126725457,
+  "tracker": "ranked",
+  "date": "2026-12-07",
+  "hero": "Warlock",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9126960400,
+  "tracker": "ranked",
+  "date": "2026-12-07",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9128801263,
+  "tracker": "turbo",
+  "date": "2026-12-08",
+  "hero": "Muerta",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9128870555,
+  "tracker": "turbo",
+  "date": "2026-12-08",
+  "hero": "Monkey King",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9130672293,
+  "tracker": "ranked",
+  "date": "2026-12-09",
+  "hero": "Witch Doctor",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9130992290,
+  "tracker": "turbo",
+  "date": "2026-12-09",
+  "hero": "Lion",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9131037352,
+  "tracker": "turbo",
+  "date": "2026-12-09",
+  "hero": "Sniper",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9133128406,
+  "tracker": "turbo",
+  "date": "2026-12-10",
+  "hero": "Earthshaker",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9133380370,
+  "tracker": "turbo",
+  "date": "2026-12-10",
+  "hero": "Earthshaker",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9136045880,
+  "tracker": "turbo",
+  "date": "2026-12-11",
+  "hero": "Lion",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9136227134,
+  "tracker": "turbo",
+  "date": "2026-12-11",
+  "hero": "Spirit Breaker",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9137021970,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Ursa",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9137222883,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Chaos Knight",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9137500789,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Riki",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9137905524,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Riki",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9138434418,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Riki",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9138694290,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Riki",
+  "won": true,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9138939631,
+  "tracker": "turbo",
+  "date": "2026-12-12",
+  "hero": "Drow Ranger",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9140243282,
+  "tracker": "turbo",
+  "date": "2026-12-13",
+  "hero": "Riki",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9140301473,
+  "tracker": "turbo",
+  "date": "2026-12-13",
+  "hero": "Juggernaut",
+  "won": false,
+  "season": "Winter 2026"
+ },
+ {
+  "matchID": 9140669722,
+  "tracker": "turbo",
+  "date": "2026-12-13",
+  "hero": "Venomancer",
+  "won": false,
+  "season": "Winter 2026"
+ }
+]

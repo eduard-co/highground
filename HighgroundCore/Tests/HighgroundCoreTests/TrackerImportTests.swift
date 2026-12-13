@@ -3,159 +3,110 @@ import Foundation
 import Testing
 @testable import HighgroundCore
 
-/// The Debug-only tracker import (task 003) on anonymised exports in
-/// Fixtures/tracker.
+/// The tracker history bundled into Debug builds (task 003), read from the
+/// real files in Highground/DebugData/TrackerHistory.
 @MainActor
 @Suite struct TrackerImportTests {
     nonisolated static let account: Int64 = 47868590
     nonisolated static let importedAt = Date(timeIntervalSince1970: 1_800_000_000)
 
-    private func files() throws -> [(name: String, text: String)] {
-        let folder = try #require(Bundle.module.url(forResource: "tracker", withExtension: nil, subdirectory: "Fixtures"))
-        let urls = try FileManager.default.contentsOfDirectory(at: folder, includingPropertiesForKeys: nil)
-            .filter { $0.pathExtension == "csv" }
-            .sorted { $0.lastPathComponent < $1.lastPathComponent }
-        return try urls.map { ($0.lastPathComponent, try String(contentsOf: $0, encoding: .utf8)) }
+    /// The real bundle in the app folder (Highground/DebugData/TrackerHistory).
+    static let bundleFolder = URL(filePath: #filePath)
+        .deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
+        .appending(path: "Highground/DebugData/TrackerHistory")
+
+    private func history() throws -> TrackerHistory {
+        try TrackerHistory(url: { Self.bundleFolder.appending(path: "\($0).json") }, importedAt: Self.importedAt)
     }
 
-    private func parsed() throws -> TrackerImport {
-        try TrackerImport.parse(files: try files(), accountID: Self.account, importedAt: Self.importedAt)
+    @Test func bundleLoads() throws {
+        let history = try history()
+        #expect(history.manifest.accountID == Self.account)
+        #expect(history.data.trackedMatches.count == Set(history.data.trackedMatchIDs).count)
+        #expect(!history.data.tracked(.turbo).isEmpty)
+        #expect(!history.data.tracked(.ranked).isEmpty)
+        let check1 = history.data.annotations.allSatisfy { $0.source == .sheetImport }
+        #expect(check1)
+        let check2 = history.data.annotations.allSatisfy { $0.rating != nil || $0.summaryNote != nil || $0.nextMatchAction != nil }
+        #expect(check2)
+        // No generated text survived (decision 5).
+        // Generated summaries open with "Won 42–10" / "Lost 24–43".
+        let check3 = !history.data.annotations.contains { $0.summaryNote?.range(of: #"^(Won|Lost) \d+\s*[–-]\s*\d+"#, options: .regularExpression) != nil }
+        #expect(check3)
+        let check4 = !history.data.annotations.contains { $0.nextMatchAction?.hasPrefix("Item review:") == true }
+        #expect(check4)
+        let check5 = history.data.checkpoints.contains(where: \.isReference)
+        #expect(check5)
+        #expect(!history.data.conductSummaries.isEmpty)
+        // Only All Pick, Ranked and Turbo (decision 7).
+        let check6 = history.summaryRows.allSatisfy { $0.gameMode != .other || [1, 22].contains($0.gameModeID) }
+        #expect(check6)
     }
 
-    @Test func csvHandlesQuotesCommasAndLineBreaks() {
-        let rows = CSV.rows("a,\"b, c\",\"say \"\"hi\"\"\"\r\n\"line1\nline2\",,z\n")
-        #expect(rows == [["a", "b, c", "say \"hi\""], ["line1\nline2", "", "z"]])
+    @Test func stableIDsRepeat() {
+        #expect(TrackerHistory.stableID("a") == TrackerHistory.stableID("a"))
+        #expect(TrackerHistory.stableID("a") != TrackerHistory.stableID("b"))
     }
 
-    @Test func readsEveryTrackedMatch() throws {
-        let data = try parsed()
-        #expect(data.tracked(.turbo).count == 5)
-        #expect(data.tracked(.ranked).count == 3)
-        let first = try #require(data.trackedMatches.first { $0.matchID == 8500561993 })
-        #expect(first.heroName == "Necrophos")
-        #expect(first.didWin == true)
-        #expect(first.season == "Autumn 2025")
-        #expect(data.tracked(.ranked).allSatisfy { $0.season == nil })
-        #expect(data.warnings.isEmpty)
-    }
-
-    @Test func keepsOnlyPersonalRatingsAndWrittenText() throws {
-        let data = try parsed()
-        let byID = Dictionary(uniqueKeysWithValues: data.annotations.map { ($0.matchID, $0) })
-        // Rule-rated, generated text only: nothing to import.
-        #expect(byID[8500561993] == nil)
-        #expect(byID[8500580677] == nil)
-        // Personal rating; the generated summary and item review are dropped.
-        let parsedMatch = try #require(byID[8604117112])
-        #expect(parsedMatch.rating == 8.0)
-        #expect(parsedMatch.summaryNote == nil)
-        #expect(parsedMatch.nextMatchAction == nil)
-        // Written review, multi-line, quotes kept.
-        let written = try #require(byID[9027664217])
-        #expect(written.rating == 4.0)
-        #expect(written.summaryNote == "Sample written review, with a comma and \"quotes\".\nSecond line of the same note.")
-        #expect(written.nextMatchAction == "Sample written advice for the next match.")
-        // No rating, text only.
-        #expect(byID[9027895376]?.rating == nil)
-        #expect(byID[9027895376]?.summaryNote == "Another sample written review.")
-        // Ranked: written summaries count even without a rating.
-        #expect(byID[8932559001]?.summaryNote == "Dire 39–47; sample written summary.")
-        #expect(byID[8992222117]?.rating == 9.5)
-        #expect(data.annotations.allSatisfy { $0.source == .sheetImport })
-    }
-
-    @Test func readsMMRCheckpoints() throws {
-        let data = try parsed()
-        #expect(data.checkpoints.count == 7)
-        let regular = data.checkpoints.filter { !$0.isReference }
-        #expect(regular.map(\.mmr) == [505, 604, 604, 771, 851])
-        #expect(regular[0].confidence == .exact)
-        #expect(regular[1].confidence == .reported)
-        #expect(regular[1].medalRankTier == 15)
-        #expect(regular[1].triggerMatchID == 8967346017)
-        #expect(regular[2].date == nil)
-        #expect(regular[3].label == "Win, promoted")
-        #expect(regular[3].medalRankTier == 21)
-        #expect(regular[4].confidence == .approximate)
-        let references = data.checkpoints.filter(\.isReference)
-        #expect(references.map(\.mmr) == [560, 650])
-        #expect(references.allSatisfy { $0.confidence == .approximate && $0.date == nil })
-    }
-
-    @Test func readsConductOnceAcrossBothFiles() throws {
-        let data = try parsed()
-        #expect(data.conductSummaries.count == 3)
-        let latest = try #require(data.conductSummaries.first { $0.windowEndMatchID == 8683506065 })
-        #expect(latest.behaviourScore == 7630)
-        #expect(latest.abandonedMatches == 1)
-        #expect(latest.commsReportingParties == 3)
-        #expect(latest.excessiveReports == false)
-        var calendar = Calendar(identifier: .gregorian)
-        calendar.timeZone = TrackerImport.sheetTimeZone
-        let parts = calendar.dateComponents([.year, .month, .day], from: try #require(latest.summaryDate))
-        #expect(parts.year == 2026 && parts.month == 2 && parts.day == 8)
-    }
-
-    @Test func medalNames() {
-        #expect(TrackerImport.rankTier("Herald V") == 15)
-        #expect(TrackerImport.rankTier("Guardian I") == 21)
-        #expect(TrackerImport.rankTier("Divine 3") == 73)
-        #expect(TrackerImport.rankTier("Immortal") == 80)
-        #expect(TrackerImport.rankTier("Unknown") == nil)
-    }
-
-    @Test func fileWithoutTrackerNameIsRejected() {
-        let text = "Date,Match,Hero,Result,Rating,What happened,Next match,Data\n"
-        #expect(throws: TrackerImportError.unknownTracker("export.csv")) {
-            try TrackerImport.parse(files: [("export.csv", text)], accountID: 1, importedAt: .now)
-        }
-        #expect(throws: TrackerImportError.unrecognisedFile("x.csv")) {
-            try TrackerImport.parse(files: [("x.csv", "a,b\n1,2\n")], accountID: 1, importedAt: .now)
+    /// Task 003's parity check on the real data: per tracker and season, the
+    /// OpenDota rows give the same games and wins as the sheet's rows and its
+    /// Seasons tab, and every match agrees on result and hero.
+    @Test func bundledOpenDotaRowsMatchTheSheets() throws {
+        let history = try history()
+        let report = TrackerParity.compare(
+            tracked: history.data.trackedMatches,
+            rows: history.summaryRows,
+            seasonTotals: history.data.seasonTotals,
+            heroName: { GameData.bundled.hero(id: $0)?.localizedName }
+        )
+        #expect(report.mismatches.isEmpty, "\(report.mismatches.prefix(10))")
+        for line in report.lines {
+            #expect(line.matches, "\(line)")
+            #expect(line.seasonsTabGames != nil, "\(line.tracker) \(line.season) not on the Seasons tab")
         }
     }
 
     // MARK: Importer
 
-    @Test func secondImportDuplicatesNothing() throws {
-        let data = try parsed()
+    @Test func secondSeedDuplicatesNothing() throws {
+        let data = try history().data
         let store = InMemoryMatchStore()
         let first = try TrackerImporter.apply(data, to: store, accountID: Self.account, now: Self.importedAt)
         #expect(first.annotations.inserted == data.annotations.count)
-        #expect(first.checkpoints.inserted == 7)
-        #expect(first.conduct.inserted == 3)
+        #expect(first.checkpoints.inserted == data.checkpoints.count)
+        #expect(first.conduct.inserted == data.conductSummaries.count)
 
         let second = try TrackerImporter.apply(data, to: store, accountID: Self.account, now: Self.importedAt.addingTimeInterval(60))
         #expect(second.annotations.unchanged == data.annotations.count)
-        #expect(second.checkpoints.unchanged == 7)
-        #expect(second.conduct.unchanged == 3)
+        #expect(second.checkpoints.unchanged == data.checkpoints.count)
+        #expect(second.conduct.unchanged == data.conductSummaries.count)
         #expect(store.annotations.count == data.annotations.count)
-        #expect(store.checkpoints.count == 7)
-        #expect(store.conduct.count == 3)
+        #expect(store.checkpoints.count == data.checkpoints.count)
+        #expect(store.conduct.count == data.conductSummaries.count)
     }
 
     @Test func changedSheetUpdatesAndManualEditsWin() throws {
-        var data = try parsed()
+        var data = try history().data
         let store = InMemoryMatchStore()
         try TrackerImporter.apply(data, to: store, accountID: Self.account, now: Self.importedAt)
 
-        // Edited in the app: never overwritten.
-        var manual = try #require(try store.annotation(accountID: Self.account, matchID: 9027664217))
+        let editedID = data.annotations[0].matchID
+        var manual = try #require(try store.annotation(accountID: Self.account, matchID: editedID))
         manual.rating = 6
         manual.source = .manual
         try store.save(manual)
 
-        // Changed in the sheet: updated in place.
-        let index = try #require(data.annotations.firstIndex { $0.matchID == 8604117112 })
-        data.annotations[index].rating = 8.5
-        data.checkpoints[0].mmr = 506
+        let changedID = data.annotations[1].matchID
+        data.annotations[1].nextMatchAction = "Changed in the sheet."
+        data.checkpoints[0].mmr += 1
 
         let report = try TrackerImporter.apply(data, to: store, accountID: Self.account, now: Self.importedAt)
         #expect(report.annotations.updated == 1)
         #expect(report.annotations.keptManual == 1)
         #expect(report.checkpoints.updated == 1)
-        #expect(try store.annotation(accountID: Self.account, matchID: 8604117112)?.rating == 8.5)
-        #expect(try store.annotation(accountID: Self.account, matchID: 9027664217)?.rating == 6)
-        #expect(store.checkpoints.count == 7)
+        #expect(try store.annotation(accountID: Self.account, matchID: changedID)?.nextMatchAction == "Changed in the sheet.")
+        #expect(try store.annotation(accountID: Self.account, matchID: editedID)?.rating == 6)
+        #expect(store.checkpoints.count == data.checkpoints.count)
     }
 
     // MARK: Parity
@@ -168,22 +119,12 @@ import Testing
         )
     }
 
-    @Test func parityPerSeason() throws {
-        let data = try parsed()
-        let turbo = data.tracked(.turbo)
-        let rows = turbo.map { row($0.matchID, win: $0.didWin) }
-        let report = TrackerParity.compare(tracked: turbo, rows: rows, seasonTotals: data.seasonTotals)
-        #expect(report.lines.map(\.season) == ["Autumn 2025", "Winter 2025", "Autumn 2026"])
-        let everyLineMatches = report.lines.allSatisfy { $0.matches }
-        #expect(everyLineMatches)
-        #expect(report.allMatch)
-        #expect(report.lines[0].sheetGames == 2 && report.lines[0].sheetWins == 1)
-        #expect(report.lines[0].seasonsTabGames == 2)
-    }
-
     @Test func parityReportsMissingAndDifferentMatches() throws {
-        let data = try parsed()
-        let turbo = data.tracked(.turbo)
+        let turbo = [
+            TrackedMatch(matchID: 1, tracker: .turbo, heroName: "Necrophos", didWin: true),
+            TrackedMatch(matchID: 2, tracker: .turbo, heroName: "Leshrac", didWin: false),
+            TrackedMatch(matchID: 3, tracker: .turbo, heroName: "Lich", didWin: true),
+        ]
         // First match missing, second has the wrong result, third the wrong hero.
         let rows = [
             row(turbo[1].matchID, win: true),

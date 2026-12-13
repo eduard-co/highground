@@ -1,0 +1,1322 @@
+[
+ {
+  "matchID": 8604117112,
+  "rating": 8.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8712268627,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8712351398,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8721238033,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8721325271,
+  "rating": 1.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8722627007,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8725134555,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8730764216,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8731808793,
+  "rating": 8.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8731846389,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8739880202,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8763475092,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8769312175,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8770142851,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8770371013,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8787129261,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8820189938,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8831494351,
+  "rating": 9.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8884433902,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8893404037,
+  "rating": 9.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8903060596,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 8932559001,
+  "rating": null,
+  "whatHappened": "Dire 39–47; unusually high hero damage for support.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8932690699,
+  "rating": null,
+  "whatHappened": "Radiant 52–53; 11.6k tower damage; decisive Refresher fights.",
+  "nextMatch": "Exceptional carry win: survive for double Chaotic Offering, then convert the fight into buildings."
+ },
+ {
+  "matchID": 8934156500,
+  "rating": null,
+  "whatHappened": "Radiant 14–49; very high involvement in a one-sided loss.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8935954375,
+  "rating": null,
+  "whatHappened": "Dire 29–57; ten deaths limited repeated spell cycles.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8940812063,
+  "rating": null,
+  "whatHappened": "Radiant 61–47; strong offensive output despite 12 deaths.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8943759407,
+  "rating": null,
+  "whatHappened": "Dire 51–60; high farm and damage, but repeated deaths.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8945990297,
+  "rating": null,
+  "whatHappened": "Radiant 68–40; 40 kill involvements.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 8948284122,
+  "rating": null,
+  "whatHappened": "Radiant 60–32; 20 kills, 78.3% participation and 15.4k healing.",
+  "nextMatch": "Safe lane and excellent late-fight execution; scale only after the support job is covered."
+ },
+ {
+  "matchID": 8948775134,
+  "rating": null,
+  "whatHappened": "Dire 43–42; Slardar repeatedly reached the backline.",
+  "nextMatch": "Buy Ghost Scepter after repeated physical-jumper deaths; preserve buyback over luxury Aghanim's; max Frost Shield earlier."
+ },
+ {
+  "matchID": 8953031615,
+  "rating": 7.5,
+  "whatHappened": "Radiant 42–32; solid sustain and controlled deaths.",
+  "nextMatch": "Ignore the kill score: prioritise survival and defensive items so every fight gets a full spell cycle."
+ },
+ {
+  "matchID": 8954859625,
+  "rating": 8.0,
+  "whatHappened": "Dire 63–58; 44 assists and 16.9k healing.",
+  "nextMatch": "Survive the fed threat, complete both spell rotations, then convert won fights into objectives."
+ },
+ {
+  "matchID": 8958139502,
+  "rating": 8.0,
+  "whatHappened": "Radiant 55–31; only six deaths in a long game.",
+  "nextMatch": "Clean enabling support play: strong vision and items; avoid overfarming and hit the enemy carry when safe."
+ },
+ {
+  "matchID": 8958344834,
+  "rating": 4.0,
+  "whatHappened": "Radiant 21–64; Luna and Nature's Prophet mentally checked out.",
+  "nextMatch": "Five deaths before 15 minutes were the real problem; let griefers die alone, carry detection and defend from behind the functioning cores."
+ },
+ {
+  "matchID": 8960042561,
+  "rating": 5.5,
+  "whatHappened": "Dire 39–54; strong healing, but two early teamfight deaths decided the game.",
+  "nextMatch": "The match broke when you revealed first in the Aegis/high-ground fights; stay hidden until Legion Commander and Dragon Knight commit."
+ },
+ {
+  "matchID": 8961095456,
+  "rating": 5.5,
+  "whatHappened": "Dire 48–66; decisive deaths came during the 44–51 minute stretch.",
+  "nextMatch": "The game was still winning at 40 minutes; disappear behind Ursa and Sniper after good trades, and buy Ghost Scepter earlier against Anti-Mage and Axe."
+ },
+ {
+  "matchID": 8967264248,
+  "rating": null,
+  "whatHappened": "Radiant 42–19; first of the two-win recovery streak.",
+  "nextMatch": "Positioning discipline paid off: only three deaths meant repeated Cask, Maledict and Death Ward cycles."
+ },
+ {
+  "matchID": 8967346017,
+  "rating": null,
+  "whatHappened": "Radiant 62–24; 10.5k tower damage; MMR reported at 604 after two wins.",
+  "nextMatch": "Exemplary backline discipline: one death, 27 assists and sustained tower pressure."
+ },
+ {
+  "matchID": 8970598812,
+  "rating": null,
+  "whatHappened": "Radiant 56–22; promoted to Herald V at 644 MMR.",
+  "nextMatch": "The safer positioning habit held: survive behind the frontline and support impact compounds across the whole fight."
+ },
+ {
+  "matchID": 8980390541,
+  "rating": 7.0,
+  "whatHappened": "Radiant 19–36; highest hero damage on team; first death 14:39.",
+  "nextMatch": "This was a good personal support game inside a collapse: do not chase the 0/13 core's deaths; preserve your own standards."
+ },
+ {
+  "matchID": 8980452428,
+  "rating": 5.0,
+  "whatHappened": "Dire 25–61; 80% participation; second loss from the 644 peak.",
+  "nextMatch": "High involvement and solid active-item use, but 14 deaths erased too many spell cycles; anticipate danger instead of reacting after initiation."
+ },
+ {
+  "matchID": 8987734221,
+  "rating": 8.0,
+  "whatHappened": "Dire 47–36; 66.0% kill participation; conversation checkpoint rose to 629 MMR.",
+  "nextMatch": "Huge 27,600 healing sustained a long win; the next improvement is preserving that output with fewer than nine deaths."
+ },
+ {
+  "matchID": 8989197166,
+  "rating": 3.0,
+  "whatHappened": "Dire 15–52; 60.0% participation in a severe team loss; conversation checkpoint fell to 601 MMR.",
+  "nextMatch": "Thirteen deaths and only nine kill contributions meant too few useful spell cycles; stay behind the first point of contact."
+ },
+ {
+  "matchID": 8989353543,
+  "rating": 8.5,
+  "whatHappened": "Radiant 53–48; 9/8/22 support win; conversation checkpoint rose to 641 MMR.",
+  "nextMatch": "Early mobility and self-protection enabled 31,400 damage plus 13,700 healing; keep that proactive survival sequencing."
+ },
+ {
+  "matchID": 8992222117,
+  "rating": 9.5,
+  "whatHappened": "Radiant 39–19; 5/1/20 with 6,700 building damage; conversation checkpoint rose to 681 MMR.",
+  "nextMatch": "One death, 25 kill contributions and 6,700 building damage is the repeatable model: cast from safety, then convert won fights."
+ },
+ {
+  "matchID": 8995503574,
+  "rating": null,
+  "whatHappened": "Dire 30–43; safe lane with Nature's Prophet against Chaos Knight and Earthshaker. 21.1k hero damage and 10.1k healing, but 61 last hits and 263 GPM left net worth at 9.2k.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 9027664217,
+  "rating": 4.0,
+  "whatHappened": "Active defensive items could not undo five early deaths. Recover the lane before buying more damage.",
+  "nextMatch": "Recover after repeated lane deaths; stop returning to the same losing fight."
+ },
+ {
+  "matchID": 9027895376,
+  "rating": 3.0,
+  "whatHappened": "All lanes collapsed. Hurricane Pike or other protection needed to precede luxury damage.",
+  "nextMatch": "Complete a defensive escape before another damage upgrade."
+ },
+ {
+  "matchID": 9028132344,
+  "rating": 8.0,
+  "whatHappened": "Only two deaths; about 58% of team building damage. Repositioning and objective conversion won the game.",
+  "nextMatch": "Repeat safe repositioning and building conversion."
+ },
+ {
+  "matchID": 9028245067,
+  "rating": 2.5,
+  "whatHappened": "Nine deaths and only three The Calling casts. Abandon a failed lane sooner and use area control.",
+  "nextMatch": "Use The Calling to protect space; leave an unrecoverable lane."
+ },
+ {
+  "matchID": 9029149984,
+  "rating": 9.0,
+  "whatHappened": "Contested win with the highest hero damage. Strong final fight; Black King Bar arrived late.",
+  "nextMatch": "Buy Black King Bar earlier against control."
+ },
+ {
+  "matchID": 9029669001,
+  "rating": 8.5,
+  "whatHappened": "Earlier protection and active healing improved survival. Strong shared carry performance.",
+  "nextMatch": "Keep early protection; reset instead of extending on low resources."
+ },
+ {
+  "matchID": 9030951519,
+  "rating": 7.5,
+  "whatHappened": "Real comeback and major objective contribution, but 16 deaths cost 12 minutes. No Black King Bar.",
+  "nextMatch": "Preserve your first life. Sixteen deaths remain costly despite the illusion."
+ },
+ {
+  "matchID": 9031048527,
+  "rating": 5.5,
+  "whatHappened": "Much stronger damage than the earlier Muerta game, but only one-third kill participation and little objective pressure.",
+  "nextMatch": "Arrive at fights earlier and convert surviving fights into buildings."
+ },
+ {
+  "matchID": 9031221314,
+  "rating": 4.0,
+  "whatHappened": "Defensive items were used, but six detected fights had zero damage. Position to contribute while retaining an escape.",
+  "nextMatch": "Stand close enough to contribute, with an escape route."
+ },
+ {
+  "matchID": 9032325505,
+  "rating": 6.5,
+  "whatHappened": "No deaths after 17:20 and strong late healing, but the team lost the Ancient race. Death Ward contributed about 2,100 damage across six casts.",
+  "nextMatch": "Prioritise the threatened Ancient; improve Death Ward output."
+ },
+ {
+  "matchID": 9032371657,
+  "rating": 8.0,
+  "whatHappened": "No deaths in 21 minutes and 151% lane efficiency against Kunkka and Brewmaster (23 last hits and 7,520 gold at 10:00). Hand of Midas at 8:07 and Aghanim’s Scepter at 11:25 kept your farm ahead of pace, and Heart of Tarrasque at 15:47 made you the front line. Teamfight participation was 39% and you placed 9 wards, so the farm could have turned into more fights.",
+  "nextMatch": "Repeat the lane and Midas timing, and use the Heart timing to start fights rather than follow them."
+ },
+ {
+  "matchID": 9032567659,
+  "rating": 5.5,
+  "whatHappened": "The lane against Phantom Assassin and Hoodwink was even (26 last hits at 10:00, 91% lane efficiency). You finished with 221 last hits and 1,282 GPM but only 25% teamfight participation. Silencer killed you at 18:31, 22:35 and 31:24, and you bought no Black King Bar. Manta Style at 13:26 was on time.",
+  "nextMatch": "Buy Black King Bar before Butterfly against Silencer and Enchantress, and join the fights around 18:00 and 22:00."
+ },
+ {
+  "matchID": 9033752686,
+  "rating": 7.5,
+  "whatHappened": "One death in 20 minutes (6:01, Naga Siren). Last hits were low (13 at 10:00, 75% lane efficiency), but you cast Fatal Bonds 21 times and Shadow Word 28 times, healed 4,616 and dealt 6,290 building damage. You placed 8 wards. Glimmer Cape came at 16:34, after Ghost Scepter at 13:16.",
+  "nextMatch": "Keep the support rhythm and avoid being alone in lane around 6:00, where the only death happened."
+ },
+ {
+  "matchID": 9033793179,
+  "rating": 3.0,
+  "whatHappened": "The best lane of the batch (47 last hits and 6,096 gold at 10:00, 123% lane efficiency) was followed by eight deaths: three before 10:00 (2:17 and 6:17 to Bristleback, 8:37 to Outworld Devourer) and three to Luna (14:16, 20:33, 22:03). You placed no wards and bought no Black King Bar; Silver Edge came at 20:07 and Monkey King Bar at 22:26, after the last death.",
+  "nextMatch": "Buy Black King Bar after Mjollnir against Luna, Outworld Devourer and Bristleback, and stay behind your front line after the lane ends."
+ },
+ {
+  "matchID": 9033836592,
+  "rating": 5.0,
+  "whatHappened": "Won on 16,703 building damage and 1,369 GPM, but Dark Willow killed you five times (1:52, 4:44, 11:17, 15:27, 19:24) for seven deaths in total, three before 10:00. You placed no wards and bought no Black King Bar. Manta Style at 15:17 and Satanic at 22:36 were useful, but the early deaths cost the lane.",
+  "nextMatch": "Respect Dark Willow’s burst in the first 20 minutes and buy Black King Bar before Butterfly."
+ },
+ {
+  "matchID": 9033934486,
+  "rating": 8.5,
+  "whatHappened": "The cleanest game of the batch: 50 last hits and 7,534 gold at 10:00, 152% lane efficiency, 189 last hits, 1,684 GPM and 10,720 building damage. Mjollnir at 10:39 and Black King Bar at 15:34 were well ahead of pace. All three deaths were to Shadow Fiend (8:54, 11:22, 16:14), and you placed no wards.",
+  "nextMatch": "Repeat this item order, and keep out of Shadow Fiend’s Requiem range before 17:00."
+ },
+ {
+  "matchID": 9034082635,
+  "rating": 1.5,
+  "whatHappened": "0/8/0 and 8,548 net worth. You had 11 last hits at 10:00 against Faceless Void’s 53 in a lane shared with Shadow Shaman, and died at 3:36, 5:58 and 6:58 before 7:00. The team made 3 kills to the enemy’s 31. You cast Shadow Word 28 times and Fatal Bonds 20 times and placed 18 wards, but dealt only 9,204 damage.",
+  "nextMatch": "Against a Shadow Shaman and Faceless Void lane, stay by your tower and keep Ghost Scepter or Glimmer Cape ready before 6:00."
+ },
+ {
+  "matchID": 9035282149,
+  "rating": 3.5,
+  "whatHappened": "Ogre Magi killed you six times (9:25, 11:10, 13:00, 17:12, 23:33, 25:17) and finished with 27 kills and 46,561 net worth. Ghost Scepter at 12:28 raises magic damage taken, and Ogre Magi’s damage is mainly magic. You placed 15 wards (7 observers, 8 sentries) and had 45% teamfight participation.",
+  "nextMatch": "Target Ogre Magi first with Fatal Bonds and Upheaval, and skip Ghost Scepter against his magic damage."
+ },
+ {
+  "matchID": 9035453818,
+  "rating": 4.5,
+  "whatHappened": "Won on Templar Assassin’s 16/2/8. You had 144% lane efficiency, but died eight times, four before 10:00 (Spirit Breaker 2:03, Rubick 5:10, 7:03 and 9:45). Heart of Tarrasque at 12:13 was early and Abyssal Blade came at 20:36, but only 59 last hits and 8,539 hero damage.",
+  "nextMatch": "Stop re-engaging Rubick and Spirit Breaker in the first 10 minutes; four early deaths cost the lane."
+ },
+ {
+  "matchID": 9035595619,
+  "rating": 8.0,
+  "whatHappened": "79% kill participation, 157 last hits, 39 at 10:00 and 182% lane efficiency. 12,682 building damage and 28,924 hero damage. Satanic at 9:40 and Black King Bar at 12:04 were well ahead of pace; you used Satanic seven times. Three of four deaths came before 8:00 (1:01, 6:11, 7:31), and you placed no wards.",
+  "nextMatch": "Repeat the build. Avoid the first-minute trade in lane (death at 1:01) and add a ward."
+ },
+ {
+  "matchID": 9035681840,
+  "rating": 3.5,
+  "whatHappened": "Ten deaths: Ogre Magi 3:48, 12:32 and 25:10; Enchantress 10:22, 13:54 and 15:04; Sniper 16:52 and 26:40; Lifestealer 5:39; Viper 21:02. You bought no Black King Bar against Enchantress, Sniper, Viper and Ogre Magi. Butterfly (18:00), Daedalus (19:20) and Satanic (26:30) were all damage items in a game that lost 25 kills to 44.",
+  "nextMatch": "Buy Black King Bar by 14:00 and use Nether Swap to pull an ally out of danger, not only to save yourself."
+ },
+ {
+  "matchID": 9036988369,
+  "rating": 2.0,
+  "whatHappened": "Axe killed you seven times (1:11, 3:15, 5:25, 7:22, 9:24, 17:10, 22:26) and Silencer twice, ten deaths in all with six before 10:00. You had 32 last hits at 10:00 against Axe’s 44 and 88% lane efficiency. Power Treads came at 6:49 and Diffusal Blade at 10:52. Kill participation was 17%.",
+  "nextMatch": "After two early deaths to Axe, leave the lane and farm elsewhere, and buy Power Treads before 5:00."
+ },
+ {
+  "matchID": 9037102494,
+  "rating": 4.5,
+  "whatHappened": "Sniper killed you five times (5:32, 8:43, 11:32, 15:20, 20:12) and Techies twice, for eight deaths, three before 10:00. You cast Quill Spray 203 times and built three Hearts of Tarrasque (15:48, 20:24, 22:57), but no Black King Bar or gap closer. Legion Commander and Hoodwink carried the win.",
+  "nextMatch": "Against Sniper, stay with the team or buy Force Staff before a second Heart."
+ },
+ {
+  "matchID": 9037227668,
+  "rating": 4.0,
+  "whatHappened": "183 last hits and 4,015 building damage, but seven deaths: Ogre Magi 6:07, Bristleback 11:10 and 21:40, Pudge 12:21, Bloodseeker 16:38 and 26:48, Clinkz 19:30. You bought Mjollnir (16:24), Hydra’s Breath (16:49) and Daedalus (20:40) before Black King Bar at 24:25. Teamfight participation was 24%.",
+  "nextMatch": "Buy Black King Bar by 17:00 when Pudge, Bloodseeker and Clinkz can lock you down."
+ },
+ {
+  "matchID": 9040532005,
+  "rating": 8.0,
+  "whatHappened": "Two deaths (10:21 Invoker, 14:23 Slardar). 38 last hits at 10:00, 128% lane efficiency, 132 last hits, 6 denies and 22,895 hero damage. Radiance at 12:58, Armlet at 16:37 and Black King Bar at 20:23 matched the pace. Radiant took 41 kills to 12. You placed no wards.",
+  "nextMatch": "Repeat the Radiance timing, and add a ward between 12:00 and 16:00."
+ },
+ {
+  "matchID": 9041965188,
+  "rating": 2.5,
+  "whatHappened": "Phantom Assassin (5:25, 7:23, 16:18, 20:30, 23:24) and Spirit Breaker (4:51, 10:03, 11:00) killed you eight times in nine deaths, three before 10:00. You had 30 last hits at 10:00 against Phantom Assassin’s 46, placed no wards and bought no Black King Bar. GPM was in the 15th percentile.",
+  "nextMatch": "Buy Black King Bar by 14:00 against Spirit Breaker and Phantom Assassin, and stay beside your support in the first 10 minutes."
+ },
+ {
+  "matchID": 9042016259,
+  "rating": 3.0,
+  "whatHappened": "An 18-minute loss. Phantom Assassin killed you four times (9:34, 11:08, 13:08, 16:05) and finished on 21 kills. You had 21 last hits at 10:00 and 38 in total. Aghanim’s Scepter at 13:11 and Blink Dagger at 16:04 did not help against a physical-damage carry, and your team made 13 kills to 32.",
+  "nextMatch": "Against Phantom Assassin, buy Ghost Scepter or Force Staff before Aghanim’s Scepter and stay out of her range after 9:00."
+ },
+ {
+  "matchID": 9043547790,
+  "rating": 7.0,
+  "whatHappened": "A 42-minute win with 63,156 hero damage (90th percentile), 215 last hits, 1,330 GPM and 23 assists. Invoker killed you five times (20:00, 22:27, 31:39, 36:05, 41:41) and Timbersaw twice. Radiance at 10:53, Bloodthorn at 16:49 and Black King Bar at 18:32 were on time. You used one buyback.",
+  "nextMatch": "Keep this build, and stay with the team after 30:00 so Invoker cannot pick you off."
+ },
+ {
+  "matchID": 9043760024,
+  "rating": 5.5,
+  "whatHappened": "Top net worth on the team (61,325) and 1,681 GPM, but 12 deaths. Grimstroke killed you at 5:09, 5:46 and 7:47, and three more deaths came after 35:00 (35:53, 38:17, 40:45) in a 41-minute loss. Black King Bar was used nine times.",
+  "nextMatch": "Avoid trading into Grimstroke in the first eight minutes, and do not take the first fight after 35:00 unless the team is committed."
+ },
+ {
+  "matchID": 9045057722,
+  "rating": 5.5,
+  "whatHappened": "Slark finished 15/2/11 and carried this win. You joined only 15% of the team's kills and cast Multishot 13 times, but dealt 7,360 building damage. Ten wards were bought before 7:00.",
+  "nextMatch": "Join more fights: kill participation was 15%. Spend less on wards when teammates are already covering vision."
+ },
+ {
+  "matchID": 9045103620,
+  "rating": 2.5,
+  "whatHappened": "Seven deaths, three of them before 10:00 (4:34, 7:44, 9:52), with 668 GPM and no building damage. Black King Bar came at 20:38 against Invoker, Lina, Windranger, Chaos Knight and Queen of Pain. Windranger killed you three times.",
+  "nextMatch": "Buy Black King Bar before Manta Style against this much burst, and recover the offlane before spending on damage."
+ },
+ {
+  "matchID": 9045229356,
+  "rating": 6.5,
+  "whatHappened": "Ogre Magi killed you at 0:56, 2:16 and 3:31, leaving you on 1,944 gold at 5:00, and six times in total. Black King Bar at 11:14 and Satanic at 15:10 helped you recover, but 14 deaths and two buybacks made a 43-minute win harder than it needed to be.",
+  "nextMatch": "Avoid early trades into Ogre Magi, and activate Black King Bar before late fights; he killed you at 36:23 and 39:37."
+ },
+ {
+  "matchID": 9045308475,
+  "rating": 3.5,
+  "whatHappened": "Necrophos killed you five times (5:23, 13:44, 26:18, 28:52, 32:47) and finished on 53,401 net worth and 75,226 hero damage. You had 44 last hits at 10:00 and 92 at 20:00, with 91% lane efficiency, so your farm trailed the enemy carry.",
+  "nextMatch": "Stay with the team around Necrophos and prioritise killing him before he farms further."
+ },
+ {
+  "matchID": 9046404530,
+  "rating": 7.0,
+  "whatHappened": "Won in 21 minutes with 8 kills. Storm Spirit killed you four times (9:36, 12:17, 16:18, 20:47). Ghost Scepter at 11:22 increases magic damage taken, and Storm Spirit deals mainly magic damage. You placed three observer and three sentry wards.",
+  "nextMatch": "Against Storm Spirit, skip Ghost Scepter and buy an item that does not raise magic damage taken."
+ },
+ {
+  "matchID": 9046661101,
+  "rating": 7.0,
+  "whatHappened": "29 assists, 55% teamfight participation and 9,350 building damage. Earth Spirit killed you five times (6:47, 10:55, 16:57, 21:34, 23:54), and four deaths came before 11:00. Refresher Orb at 26:03 was used twice.",
+  "nextMatch": "Keep Force Staff or Glimmer Cape ready for Earth Spirit and stay behind your front line in the first 11 minutes."
+ },
+ {
+  "matchID": 9048676394,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": "Use Shackles or Ether Shock the moment you are caught, because you cast nothing in the fight where you died at 12:41."
+ },
+ {
+  "matchID": 9048697843,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": "Buy Glimmer Cape or Ghost Scepter before 12:00 against Sniper, and stay near your team after placing wards."
+ },
+ {
+  "matchID": 9049855819,
+  "rating": 8.5,
+  "whatHappened": null,
+  "nextMatch": "Use Glimmer Cape more often: it was used once in 18 minutes."
+ },
+ {
+  "matchID": 9050050576,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": "Buy Black King Bar earlier against Spirit Breaker, who killed you three times and has a 155-second stun total in this match."
+ },
+ {
+  "matchID": 9050600143,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": "Aim for fewer than three deaths before 10:00, and buy Black King Bar or a survivability item before Satanic if Viper wins lane."
+ },
+ {
+  "matchID": 9050650116,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": "Leave lane after the second death to Viper; your Magnus lane partner finished 0/10/7 and could not hold it alone."
+ },
+ {
+  "matchID": 9050683495,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": "Move to another lane after the second early death to Juggernaut; your Mars lane partner finished 1/11/10."
+ },
+ {
+  "matchID": 9051292639,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": "Contest or deny the 23:59 Roshan, and check whether Lina has Black King Bar before relying on Orchid Malevolence to silence her."
+ },
+ {
+  "matchID": 9051346562,
+  "rating": 8.5,
+  "whatHappened": null,
+  "nextMatch": "Keep this lane and item order. Your only death came inside a team fight, so look at what happened before it in the replay."
+ },
+ {
+  "matchID": 9051455360,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": "Spirit Breaker killed you three times, so buy Force Staff or Hurricane Pike before Manta Style when he is on the enemy team."
+ },
+ {
+  "matchID": 9051506977,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": "Keep Black King Bar up for the 21:00 to 25:00 fights, and consider buying Heart of Tarrasque before Aghanim’s Scepter against Clinkz."
+ },
+ {
+  "matchID": 9051712981,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": "When you lead by this much, stay together and avoid fighting near Roshan; the enemy took it mid-fight at 32:10."
+ },
+ {
+  "matchID": 9052754066,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": "You did your part in lane; take the next lead into an early Roshan or tower push before the 15-minute mark."
+ },
+ {
+  "matchID": 9052946241,
+  "rating": 9.0,
+  "whatHappened": null,
+  "nextMatch": "Keep this item order. Your two deaths were both to Nature’s Prophet, so watch for his Sprout and Teleportation before you reach the late game."
+ },
+ {
+  "matchID": 9054355519,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": "Ursa deals physical damage, and Glimmer Cape only absorbs magic damage (375). Against him, Ghost Scepter (immune to physical damage for 4 seconds) before 10:00 would fit better, but it makes you 30% more vulnerable to magic damage. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9054448333,
+  "rating": 8.5,
+  "whatHappened": null,
+  "nextMatch": "Keep the early Satanic. Spectre finished with Butterfly and 229 last hits, so Monkey King Bar (80% chance to pierce evasion) is the one item to consider if the game runs past 30 minutes. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9055500272,
+  "rating": 5.0,
+  "whatHappened": "Dire 33–51. Safe lane with Faceless Void against Primal Beast and Spirit Breaker: 3 last hits and 22% lane efficiency at 10:00. No deaths until 27:14, then seven in 19 minutes (Anti-Mage three, Drow Ranger two, Dazzle one, Spirit Breaker one). Dire died 51 times, Tinker 17 and Bristleback 12.",
+  "nextMatch": "Finish Arcane Boots by about 12:00 and Force Staff by about 20:00; have Ghost Scepter ready before the late fights against Anti-Mage and Drow Ranger."
+ },
+ {
+  "matchID": 9055744222,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": "Drow Ranger killed you five times, and she is a right-click carry. Heaven’s Halberd (disarm for 3.5 seconds) or Black King Bar against Axe’s and Ogre Magi’s spells would be worth testing. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9056867334,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": "Windranger killed you at 5:45, 6:33, 12:28 and 21:57, and she carried Monkey King Bar, which pierces evasion, so Butterfly would have been a poor answer. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9056996343,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": "Seven of your nine deaths came before Black King Bar at 19:46. Your Turbo record on Lina is 5 wins in 15 games, so Razor, Witch Doctor or Wraith King are safer picks. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9057119866,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": "Ancient Apparition’s Ice Blast is not blocked by Black King Bar and stops healing, so Black King Bar and Satanic do less against it. Cold Feet breaks if you move out of its range. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9059494939,
+  "rating": null,
+  "whatHappened": null,
+  "nextMatch": "Your Turbo record on Drow Ranger is 12 wins in 33 games. The data cannot show why the four early deaths happened, so check the first nine minutes in the replay. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9059519555,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": "This was your first tracked Turbo game on Storm Spirit, and you dealt 6,301 hero damage in 25 minutes. Razor, Witch Doctor or Wraith King are better uses of practice games. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9060428648,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": "Snapfire killed you at 6:15, 8:52, 10:29, 14:27 and 19:01. Cutting the four deaths before 11:00 is the first fix. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9060461486,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": "Viper Strike is not blocked by Black King Bar, and three of his kills on you came after 14:00. Your first five deaths came before 10:00, so lane protection matters more than a late item. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9060572338,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": "Your team lost 27,282 gold of lead in the ten minutes after 10:00. After a lane win like this, a tower with the lead before 15:00 is worth trying. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9060912102,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": "Storm Spirit and Snapfire both finished with Scythe of Vyse, which Black King Bar blocks. Your Turbo record on Warlock is 10 wins in 27 games. This is a recommendation, not a data finding."
+ },
+ {
+  "matchID": 9061692042,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9061933693,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9062077817,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9063269871,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9063447371,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9064788326,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9064830468,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9066060535,
+  "rating": 9.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9066124631,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9067349574,
+  "rating": 6.0,
+  "whatHappened": "Lost the Ancient at 32:31 although your team won 42–40 on kills. Lane efficiency was 115% (41 last hits and 5,702 gold at 10:00), and you finished with 211 last hits and no denies. Your team trailed by 984 gold at 5:00, then led by 4,772 at 10:00, 11,936 at 15:00 and 9,772 at 20:00. It trailed by 8,776 at 25:00 and 11,496 at 26:00, led by 21,770 at 30:00 and still led by 5,750 at 32:00. You had 12 kills, 8 deaths and 11 assists (23 of the team's 42 kills, 55% kill participation). Tinker killed you four times (8:54, 20:18, 24:23 and 27:50), Arc Warden at 22:42 and Invoker at 31:02. OpenDota's kill logs do not credit a hero for the other two deaths, and one of those fell inside the 12:00 fight. Four of the six credited deaths fell inside detected team fights, and the Tinker deaths at 24:23 and 27:50 were outside any detected fight. Only one credited death came before 10:00. You bought back at 27:53, three seconds after dying. The 26:00 fight turned the game: 8,659 damage from you, no deaths and kills on Arc Warden, Tinker and Techies at 26:26 to 26:31, which moved your team from 11,496 gold behind to ahead by 27:00. You then took the mid tower and barracks (27:12 to 29:55) and the bottom tower and barracks (30:15 to 30:33), while the enemy took your mid tower and barracks (25:32 to 28:56). You died to Invoker at 31:02 in the 30:13 fight (6,605 damage from you) with your team 16,128 gold ahead and no buyback used again, and the enemy took your fourth-tier towers at 31:59 and 32:05 and the Ancient at 32:31. Hero damage was 42,685 (the most on your team), building damage 13,223 and stun time 16.1 seconds. Rupture was cast 14 times (Techies 4, Invoker 3, Shadow Shaman 3, Arc Warden 2, Tinker 2), Blood Rite 31 times and Bloodrage 66 times. Mjollnir was used 7 times, Black King Bar 5 times, Abyssal Blade 6 times and Phase Boots 51 times. You placed 1 observer and 2 sentry wards. Tinker finished 23/6/8 with 60,742 hero damage, 52,575 net worth and 8,468 gold at 10:00 (171% lane efficiency). OpenDota flags Void Spirit on your team with leaver status 1 (disconnected); the parsed data does not show for how long.",
+  "nextMatch": null
+ },
+ {
+  "matchID": 9067524347,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9067664275,
+  "rating": 8.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9068873057,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9068921834,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9068965786,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9069196275,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9069287929,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9069725198,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9069881030,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9070275480,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9070555274,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9070778433,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9070802542,
+  "rating": 2.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9070880144,
+  "rating": 2.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9071471340,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9072267902,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9072402134,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9073719374,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9073751193,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9074936414,
+  "rating": 8.0,
+  "whatHappened": "Radiant 43–26 win, +40 to 651 MMR. Safe lane with Luna: 39.5% lane efficiency at 10:00 (10 last hits, 2 denies). 10/5/24 with 41.5k hero damage, 23.2k healing and 364 GPM; 5 deaths at 14:09, 17:29, 21:52, 44:15 and 47:32. 10 Observer and 13 Sentry Wards placed. Only the first teamfight (16:09–16:43) reviewed: 1,867 damage and 1,252 healing.",
+  "nextMatch": "Three of the five deaths came after 44:00, so hold Ghost Scepter or Glimmer Cape for those fights; get Force Staff earlier than 26:10 (Staff of Wizardry was already bought at 22:33)."
+ },
+ {
+  "matchID": 9075111105,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9076342751,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9076521395,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9077684043,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9077847214,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9079133834,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9079229202,
+  "rating": 2.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9079965134,
+  "rating": 7.5,
+  "whatHappened": "Radiant 60–22 win in 39:52, +40 to 691 MMR (new tracked peak, above 681 on 10 Sep). Played as position 4. Offlane with Axe against a lone Monkey King: 5 kills on him by 7:41 (Axe also took first blood on him at 0:40), 56.2% lane efficiency, 9 last hits at 10:00, Dire top Tier 1 down at 7:59. 13/6/28, 19.3k hero damage, 11.8k healing, 2,940 tower damage, 377 GPM, level 19 (lowest on Radiant). 10 Observer and 15 Sentry Wards placed, 3 enemy wards removed. Deaths at 11:55 (Legion Commander), 21:47 (Io), 24:33 (Monkey King), 31:05 (Monkey King), 36:19 (Shadow Shaman), 38:54 (Legion Commander): 1.4k gold lost, 3:59 dead. Three of them (21:47, 36:19, 38:54) came at the start of a fight before he had cast a spell; best fights were 32:37–33:11 (2,084 damage, 1,560 healing) and 34:23–35:11 (2,692 damage, 2,243 healing).",
+  "nextMatch": "Start fights behind the frontline and out of Blink Dagger range of Legion Commander and Shadow Shaman until they have committed, and keep an Observer up before fights (none of yours was up from 20:23 to 23:41). Against Monkey King, Sven and Legion Commander, Ghost Scepter is a better 5th item than Aether Lens components: 5.8k of the damage you took was right-clicks."
+ },
+ {
+  "matchID": 9080288547,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9080788012,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9082050162,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9082266260,
+  "rating": 9.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9082299353,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9082438133,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9083441954,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9083475313,
+  "rating": 6.0,
+  "whatHappened": "Dire 42–21 win in 31:27, +40 to 731 MMR (new tracked peak). Position 5 in the safe lane with Juggernaut against Drow Ranger and Witch Doctor: lane won by 405 net worth at 10:00 (2 kills to 0), but Warlock was level 5 with 10 last hits and no Chaotic Offering yet at 10:00. 4/5/15, 9.9k hero damage (10th percentile for Warlock), 4.8k healing, 5,732 tower damage, 355 GPM, 418 XPM; Silencer carried the kills with 18/6/12. Deaths at 9:08 (Invoker), 13:05 (Dazzle), 15:10 (Drow Ranger), 17:14 (Invoker), 27:49 (Invoker): 475 gold lost, 2:32 dead, 2.9k gold given to Radiant. 6 Observers placed (5 dewarded, average life 0:41; three lasted 3, 14 and 22 seconds) and none of his own between 7:22 and 26:49; 12 Sentries placed and 8 enemy wards removed. Best fight 14:44–15:46 (2,099 damage, full combo); 16:59–17:35 and 18:38–19:17 had only one Shadow Word or no spells.",
+  "nextMatch": "After an Observer dies within seconds, the spot is known: place the next one somewhere else, and keep one of your own up at all times. In every fight, cast Fatal Bonds and Upheaval even when Chaotic Offering is on cooldown (Fatal Bonds was your biggest damage source, 1.8k), and use Arcane Boots on cooldown (4 uses all game)."
+ },
+ {
+  "matchID": 9083593233,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9084629430,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9084671776,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9084871249,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9084914626,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9085001505,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9086170811,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9086203293,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9086228646,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9087350063,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9087434110,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9087517204,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9088816969,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9088934088,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9089027783,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9089674367,
+  "rating": 5.5,
+  "whatHappened": "Dire 42–22 win in 45:03, +40 to 771 MMR and promotion to Guardian I. Position 4 in the bottom lane with Ogre Magi against Drow Ranger and Jakiro: first blood on Drow Ranger at 2:13 and the lane won by 487 net worth and 2 levels at 10:00 (10 last hits, level 6). 5/6/13, 12.7k hero damage, 1.5k tower damage, 333 GPM, 448 XPM; Clinkz carried with 20/1/9. Hex cast only 6 times in 45 minutes (Shackles 15, Mass Serpent Ward 8). Deaths at 16:02 (Void Spirit), 21:49 (Drow Ranger), 26:22 (Ring Master), 31:08 (Void Spirit), 35:51 (Ring Master), 39:13 (Ring Master): 1.1k gold lost, 4:39 dead. 11 Observers placed (early ones removed by Jakiro within 19 s, 30 s and 2:01), 18 Sentries, 11 enemy wards removed. Force Staff used 10 times. Best fights 24:06–24:45 (1,900 damage) and 26:07–26:49 (2,115 damage); at 30:53 and 35:36 he cast no spells.",
+  "nextMatch": "Open every fight with Hex on the most dangerous enemy (Void Spirit or Ring Master here): 6 casts in 45 minutes is far too few for your best disable. Keep the first Observers away from lanes the enemy support is sentrying."
+ },
+ {
+  "matchID": 9090018496,
+  "rating": 5.0,
+  "whatHappened": "Radiant 38–22 win in 41:15, +40 to 811 MMR. Sniper picked into ranked by accident and listed as position 4, but built as a core: 253 last hits, 507 GPM, 20k net worth. Top lane with Axe against Drow Ranger and Shadow Shaman won by 584 net worth at 10:00 (18 last hits). 4/6/18, 19.8k hero damage (10th percentile for Sniper), 9.7k tower damage, destroyed the Ancient at 41:16; Bloodseeker (11/0/17) and Invoker carried the fights. No Shrapnel casts recorded all game; Assassinate 17 casts, 4.3k damage. Deaths at 10:25 (not by a hero), 11:14 (Drow Ranger), 13:38, 17:43 and 31:22 (Pudge), 33:42 (Drow Ranger): 912 gold lost, 3:41 dead. 5 Observers and 8 Sentries placed (4 of the 5 Observers removed) and 12 enemy wards removed before he stopped warding after 25:50.",
+  "nextMatch": "If you end up on Sniper as a support again, put points into Shrapnel early: it is the slow, vision and zone control that makes a support Sniper useful, and it was never cast here. Stand behind a Force Staff or Hurricane Pike against Pudge, who killed you three times."
+ },
+ {
+  "matchID": 9090104885,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9090275541,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9090531174,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9090674674,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9091858980,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9092163803,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9093282299,
+  "rating": 9.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9093331639,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9093397711,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9094744491,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9099062415,
+  "rating": 4.0,
+  "whatHappened": "Radiant 27–59 loss in 37:01, ending a 5-game win streak. Position 5 in the safe lane with Drow Ranger against Viper and Shadow Shaman: lane lost by 2,129 net worth and 2 levels at 10:00, 3 last hits at 10:00, and deaths at 2:50 and 5:07 (Viper) and 9:08 (Shadow Shaman). 10/11/5, 11.9k hero damage, 7.6k healing, 261 GPM (15th percentile for Witch Doctor), 371 XPM (9th), assists per minute 5th percentile, level 14. Maledict did 4.9k damage (3.2k on Shadow Shaman). Later deaths: 15:58 and 20:56 (Zeus), 17:41 (Viper), 22:14 (Lich), then 26:12, 28:14, 30:57 and 36:26 (Sven): 1.3k gold lost, 5:32 dead. Only 3 Observers placed in 37 minutes (none between 8:41 and 18:49 or after 24:49), 9 Sentries, 4 enemy wards removed. Best fights 17:20–17:56 (1,653 damage, 1,006 healing), 27:57–28:50 (1,391 damage) and 36:01–36:41 (1,574 damage). Zeus 16/0/23, Sven 20/10/9, Viper 12/1/16.",
+  "nextMatch": "When losing lane against two ranged heroes, play behind the creep wave rather than trade: three deaths before 10:00 set the game back. As position 5, buy an Observer whenever one is in stock, and get Ghost Scepter once a physical carry with Blink Dagger (Sven here) starts hunting you."
+ },
+ {
+  "matchID": 9106806144,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9108642913,
+  "rating": 8.5,
+  "whatHappened": "Dire 43–17 win in 36:42. Position 4 in the bottom lane with Axe against Anti-Mage and Dazzle: lane won by 1,136 net worth and 2 levels at 10:00 (13 last hits, 42% lane efficiency). 4/1/28 with a single death at 36:00 (Snapfire, 343 gold lost); 17.6k hero damage, 6.5k healing, 10.1k tower damage (97th percentile for Warlock), 418 GPM (75th), assists per minute 91st percentile. Damage by source: imps from Aghanim's Shard 5.2k, Shadow Word 3.6k, Fatal Bonds 2.8k. Casts: Shadow Word 47, Fatal Bonds 37, Upheaval 13, Chaotic Offering 7; Arcane Boots used 20 times (4 in the 9 Nov Warlock game), Glimmer Cape 12, Ghost Scepter 5. Best fight 27:20–27:59 (2,537 damage, Chaotic Offering and Upheaval), followed by Dire taking the top barracks. 9 Observers (two removed within 3 and 2 seconds at 24:01 and 26:51), 13 Sentries, 5 enemy wards removed. Sniper 18/1/7.",
+  "nextMatch": "This is the model game: keep positioning this safely and using Arcane Boots on cooldown. Use Force Staff more (once all game) to save cores, and place Observers away from spots the enemy support has just cleared."
+ },
+ {
+  "matchID": 9114694241,
+  "rating": 7.0,
+  "whatHappened": "Dire 61–41 win in 40:53, MMR reported as about 851 afterwards. Position 5 in the safe lane with Sniper against Night Stalker and Bane: lane won by 1,486 net worth and 2 levels at 10:00, level 8 at 10:00. 10/6/24, 15.3k hero damage (20th percentile for Witch Doctor), 9.9k healing (72nd), 779 XPM (81st), 360 GPM. Casts: Paralyzing Cask 42, Maledict 20 (5.1k damage), Death Ward 9, Voodoo Switcheroo 4; Force Staff used 8 times. Deaths at 12:35 and 31:54 (Muerta), 15:00 (Bane), 19:38 (Night Stalker), 29:41 (Chaos Knight), 36:05 (Snapfire): 1k gold lost, 4:28 dead. Only 4 Observers bought (5 placed); none of his own between 10:50 and 22:22; Techies placed 12. Best fights 35:19–35:58 (1,819 damage) and the final fight 39:23–40:33 (4,634 healing). Nature's Prophet 22/6/16.",
+  "nextMatch": "Item timings are now where they should be; keep them. Vision is the repeat issue: as position 5, keep one Observer of your own up at all times instead of leaving it to the other support."
+ },
+ {
+  "matchID": 9114797476,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9114947175,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9119543712,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9119576737,
+  "rating": 9.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9119845677,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9121449580,
+  "rating": 3.0,
+  "whatHappened": "Radiant 28–48 loss in 30:54. Position 5 in the safe lane with Slark against Sniper and Dazzle: bottom lane lost by 1,238 net worth at 10:00, and Dire won all three lanes by 2,217. Broodmother (29/5/5) dominated mid and killed him 5 times. 2/10/10, 11.6k hero damage, 2.8k healing, 262 GPM (14th percentile for Witch Doctor), 395 XPM (11th). Deaths at 10:33 (Sniper), 14:32, 17:13, 18:36, 24:06 and 27:26 (Broodmother), 20:47 and 29:17 (Phantom Assassin), 23:01 (Spirit Breaker), 25:39 (Dazzle): 1.2k gold lost, 6:10 dead (20% of the game). Died in 7 of 8 recorded fights and dealt under 100 damage in five of them. Only 3 Observers placed, removed after 1:27, 0:30 and 0:07; none placed after 9:33. Dire led by 10,095 at 20:00 and 17,944 at 30:00.",
+  "nextMatch": "Against Broodmother, stay near your team and buy Glimmer Cape before Force Staff: you were caught alone repeatedly. Keep placing Observers even after they get removed; you stopped at 9:33."
+ },
+ {
+  "matchID": 9121562556,
+  "rating": 7.0,
+  "whatHappened": "Radiant 61–29 win in 43:16. Position 5 in the bottom lane with Slark against Grimstroke and Phoenix: drawn lane (Dire +421 at 10:00 in that lane). Died at 0:22 to Drow Ranger. 3/8/36, 20.6k hero damage (Chain Frost 10k, Frost Nova 5.2k, Frost Shield 3.1k), assists per minute 97th percentile, 744 XPM (74th), 351 GPM. Casts: Frost Nova 58, Frost Shield 47, Sinister Gaze 22, Chain Frost 12; Force Staff used 10 times, Glimmer Cape 6. Deaths at 0:22 and 16:28 (Drow Ranger), 9:26 and 42:14 (Void Spirit), 13:47 (Ogre Magi), 20:55, 24:58, 26:44 (Grimstroke): 987 gold lost, 3:49 dead. 5 Observers and 17 Sentries placed. Radiant led by 2,527 at 20:00 and 24,940 at 40:00. Best fights 39:49–40:56 (2,070 damage) and 16:58–17:44 (1,641 damage).",
+  "nextMatch": "Grimstroke killed you three times in six minutes: carry Glimmer Cape earlier (you finished it at 26:42) and stay out of his range when he has vision. Avoid the pre-horn rune fight death at 0:22."
+ },
+ {
+  "matchID": 9122243073,
+  "rating": 5.0,
+  "whatHappened": "Dire 53–62 loss in 69:40. Position 5 in the safe lane with Huskar against Axe and Shadow Shaman: Dire won the lane narrowly, but he died at 8:44 (Axe) and 9:31 (Shadow Shaman) and was level 5 at 10:00. Dire led by 6,270 at 20:00; Radiant took the lead around 40:00, killed Roshan at 49:48 and 61:12 and took the Tormentor twice. 7/11/24, 33.9k hero damage, 16.5k healing, 697 XPM (70th percentile), 294 GPM (25th). 11 deaths (2.6k gold lost, 10:13 dead, 7.8k gold given away): 7 of them after 37:00, Muerta 4, Axe 3, Dark Willow 2. Arcane Boots at 16:07 (latest on record). 12 Observers and 17 Sentries placed, 7 enemy wards removed. Best fights 46:53–47:29 (2,916 damage, 1,617 healing) and 52:38–53:15 (3,560 healing).",
+  "nextMatch": "Get Arcane Boots by about 10:00 again. In long games, stay behind your cores once Riki and Muerta have their items: 7 of your 11 deaths came after 37:00, most to their right-clicks."
+ },
+ {
+  "matchID": 9122626993,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9123996920,
+  "rating": 4.0,
+  "whatHappened": "Radiant 24–43 loss in 33:44. Position 4 in the top lane with Abaddon against Viper and Jakiro: lane won by 513 net worth at 10:00. Meepo (20/0/8) then took over; Dire led by 428 at 20:00 and 12,514 at 30:00. 1/9/8, level 12 at the end, 211 GPM (3rd percentile for Warlock) and 318 XPM (4th). Hero damage 43.3k (99th percentile), mostly Fatal Bonds through Meepo clones (21.5k). Deaths at 8:52 and 11:03 (Viper), 20:22 (Bristleback), 22:25 (Underlord), 16:59, 23:31, 24:48, 31:23 and 33:09 (Meepo): 944 gold lost, 4:28 dead. Died in 7 of 12 recorded fights. No Glimmer Cape or Ghost Scepter by the end. 7 Observers placed.",
+  "nextMatch": "Against Meepo, buy Glimmer Cape or Ghost Scepter right after Arcane Boots: Meepo killed you five times and you had neither. With Fatal Bonds, stay alive to keep linking his clones; that was your best damage."
+ },
+ {
+  "matchID": 9124110748,
+  "rating": 5.5,
+  "whatHappened": "Radiant 39–60 loss in 43:24, MMR reported as 731 afterwards. Position 5 in the safe lane with Juggernaut against Death Prophet and Sand King: lane lost by 694 net worth at 10:00. Dire led by 6,927 at 20:00, 9,838 at 30:00 and 16,747 at 40:00; Silencer went 17/6/19. 9/8/20, 74% kill participation, 470 GPM (90th percentile for Warlock), 864 XPM (96th), 26.5k hero damage, 9.5k healing. Glimmer Cape used 16 times, Arcane Boots 15, Force Staff 10. Deaths at 15:12 and 26:09 (Death Prophet), 16:21, 18:08 and 35:37 (Silencer), 29:09 (Ancient Apparition), 31:09 and 41:43 (Sand King): 1.7k gold lost, 6:44 dead. Three deaths between 15:12 and 18:08 came while no Observer of his was up (gap 14:33–21:07); no Observer placed after 23:14. Best fight 40:28–41:07 (3,299 damage, 1,357 healing).",
+  "nextMatch": "Keep Observers up all game as position 5: you placed none after 23:14 and three deaths came during a vision gap. Arcane Boots at 13:11 is 3 minutes later than your good Warlock game."
+ },
+ {
+  "matchID": 9124245710,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9124632650,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9126639233,
+  "rating": 3.0,
+  "whatHappened": "Radiant 27–59 loss in 30:22. Position 4 in the top lane with Pugna against Gyrocopter and Shadow Shaman: lane lost by 1,263 at 10:00 and Dire won every lane (+2,107). Dire led by 13,813 at 20:00 and 19,825 at 30:00. 5/10/10 with 4 kills on Gyrocopter (0:12, 8:33, 12:32, 24:29) and Axe at 16:13; 17.7k hero damage (66th percentile for Witch Doctor), 3.3k healing, 312 GPM (33rd), 510 XPM (30th). Maledict 25 casts and 7k damage, Cask 37, Death Ward 7. Deaths at 3:13 and 30:15 (Gyrocopter), 7:46, 15:10 and 20:37 (Void Spirit), 14:21, 19:38 and 23:12 (Axe), 16:11 and 25:08 (Shadow Shaman): 1.1k gold lost, 4:36 dead. Died in 8 of 11 fights; 0 damage in the 20:22 fight. Only 3 Observers placed (31 s, 1:16 and 1:27 lifespans), none after 8:43; 8 enemy wards removed. Arcane Boots used only 3 times. Best fight 26:49–27:38 (2,595 damage, 2,522 healing). Crystal Maiden 0/17/12, Void Spirit 21/4/22.",
+  "nextMatch": "Keep buying and placing Observers after the first ones die. Use Arcane Boots on cooldown in every fight (3 uses in 30 minutes). Against Void Spirit and Axe, stay behind your frontline until they have used their initiation."
+ },
+ {
+  "matchID": 9126725457,
+  "rating": 4.0,
+  "whatHappened": "Radiant 45–58 loss in 44:13, MMR reported as about 653 afterwards. Position 4 in the top lane with Sniper against Dazzle and Riki: lane won by 2,426 net worth at 10:00 (level 7, 15 last hits, 1/1/4). Radiant led by 339 at 10:00, then trailed by 4,990 at 20:00, 6,231 at 30:00 and 2,954 at 40:00. 5/13/28, 73% kill participation, 24.1k hero damage (55th percentile for Warlock), 9.8k healing (66th), assists 77th percentile, 324 GPM (30th), 475 XPM (25th). Kills: Dazzle 8:40, 20:58 and 30:37; Riki and Rubick 15:57. Deaths: Riki 7:46, 18:42, 20:29, 21:34, 24:39, 28:54, 31:17, 40:25 and 42:49; Abaddon 12:04 and 38:54; Rubick 14:54 and 32:38: 2.4k gold lost, 9:07 dead. Riki dealt 15.1k of the 23.9k damage you took. Died in 8 of 13 fights; under 500 damage in 4 of those deaths (21:34, 31:17, 32:38, 42:49). 5 deaths outside fights (7:46, 14:54, 18:42, 24:39, 40:25). Casts: Shadow Word 53, Fatal Bonds 42 (5.9k damage), Chaotic Offering 8 (golem 7.2k), Upheaval 8. Magic Wand 28 uses, Force Staff 16, Glimmer Cape 15, Arcane Boots 13, Ghost Scepter 2. Vision: 3 Observers (0:22, 8:22, 17:14), 4 Sentries (last 17:12); no Observer of yours after 23:14; 4 enemy wards removed. Best fight 11:49–12:29 (3,183 damage) and 28:29–29:33 (3,143). Chat: called a teammate trash at about 32:00.",
+  "nextMatch": "Against Riki, carry Sentry Wards and Dust of Appearance from 15:00 on and stand next to a teammate; buy Ghost Scepter before Glimmer Cape when the main threat is physical. Keep an Observer up after 23:00 (same gap as the 6 Dec Warlock game). Arcane Boots at 9:10 was good, keep that."
+ },
+ {
+  "matchID": 9126960400,
+  "rating": 6.0,
+  "whatHappened": "Dire 53–24 win in 36:11, MMR reported as 693 afterwards (+40), ending a 6-game losing streak. Position 4 in the bottom lane with Visage against Faceless Void and Skywrath Mage: lane lost by 663 net worth at 10:00 (you: 1,515 net worth, 5 last hits, lane efficiency 31%). Dire led by 1,030 at 10:00, trailed by 365 at 15:00, then led by 5,789 at 20:00, 13,679 at 30:00 and 22,870 at 35:00. 2/5/20, 41% kill participation, 11.5k hero damage (11th percentile for Witch Doctor), 11.7k healing (84th), 41.7 s of stuns, 317 GPM (35th), 611 XPM (52nd), deaths per minute 91st percentile (few deaths). Kills: Faceless Void 15:02, Monkey King 29:41. Deaths: Faceless Void 8:45 (lane), 14:56 and 29:43; Monkey King 12:20; Puck 25:37: 2:53 dead. Damage taken mostly from Puck (5.1k) and Monkey King (3.6k). Casts: Voodoo Restoration 51, Paralyzing Cask 35, Maledict 15 (3.8k damage), Death Ward 6. Magic Wand 23 uses, Force Staff 7, Arcane Boots 6, Glimmer Cape 1. Fights: 10, died in 4; 0 damage in 4 (16:59, 21:06, 23:22, 28:06); best 22:19–23:15 (679 damage, 3,033 healing) and 18:10–18:59 (2,160 healing). Vision: 10 Observers and 10 Sentries placed (9 of each bought), 6 Observers dewarded early (mostly by Skywrath Mage and Gyrocopter); gaps with no Observer of yours 2:41–5:47, 9:20–10:52, 12:46–17:04, 20:33–23:20, then one up from 23:20 to the end. Only 1 death (14:56) during a vision gap. Removed 2 Observers and 4 Sentries.",
+  "nextMatch": "Get Arcane Boots by about 10:00 (14:51 here; 9:39 and 10:33 in your good games). Be in range to cast in every fight: 0 damage in 4 of 10 fights and 41% kill participation; Maledict only 15 casts. Keep the vision habit: 10 Observers and continuous vision after 23:20 is what you were missing."
+ },
+ {
+  "matchID": 9128801263,
+  "rating": 8.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9128870555,
+  "rating": 1.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9130672293,
+  "rating": 6.5,
+  "whatHappened": "Dire 59–20 win in 38:12, MMR reported as 733 afterwards (+40), second win in a row. Position 4 in the bottom lane with Ursa against Medusa and Lion: lane roughly even (+196 net worth at 10:00; you: 1,685 net worth, 6 last hits, 2 denies, lane efficiency 34%). Dire led by 1,769 at 10:00, 8,618 at 20:00, 21,103 at 30:00 and 28,307 at 35:00. 5/4/20, 42% kill participation, 11.1k hero damage (7th percentile for Witch Doctor; Death Ward damage not credited by OpenDota), 14.5k healing (89th), 2.7k tower damage (99th), 47.3 s of stuns, 343 GPM (50th), 644 XPM (59th), deaths per minute 96th percentile (very few). Kills: Medusa 14:10, 23:04 and 37:46; Silencer 31:32; Magnus 33:12. Deaths: Dazzle 19:02, Medusa 20:47, Magnus 28:26 and 35:17, all inside team fights: 2:50 dead. Damage taken mostly from Magnus (5.0k) and Medusa (4.8k). Casts: Voodoo Restoration 60, Paralyzing Cask 43, Maledict 16 (2.2k damage), Death Ward 10, Voodoo Switcheroo 3. Magic Wand 32 uses, Arcane Boots 11, Glimmer Cape 9, Force Staff 4. Fights: 12, died in 4; 0 damage in 3 (5:09, 26:42, 33:41); under 100 damage in the 18:47 and 20:32 fights where you died. Best fight 31:04–31:47 (1,847 damage, 1,577 healing, killed Silencer) and 22:39–23:37 (883 damage, 1,574 healing, killed Medusa). Vision: 7 Observers and 9 Sentries placed; Lion removed 5 of the 7 Observers early. Gaps with no Observer of yours 2:10–5:24, 10:58–15:03, 21:06–26:37 and 32:38 to the end. Removed 3 Observers and 4 Sentries. Chat clean.",
+  "nextMatch": "Arcane Boots by about 10:00 (12:48 here, 14:51 last game). Open fights with Maledict + Paralyzing Cask on the main target: hero damage was 7th percentile and 0 damage in 3 fights. Place Observers in less obvious spots: Lion removed 5 of 7."
+ },
+ {
+  "matchID": 9130992290,
+  "rating": 2.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9131037352,
+  "rating": 6.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9133128406,
+  "rating": 4.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9133380370,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9136045880,
+  "rating": 6.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9136227134,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9137021970,
+  "rating": 3.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9137222883,
+  "rating": 8.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9137500789,
+  "rating": 7.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9137905524,
+  "rating": 3.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9138434418,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9138694290,
+  "rating": 7.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9138939631,
+  "rating": 5.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9140243282,
+  "rating": 4.5,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9140301473,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ },
+ {
+  "matchID": 9140669722,
+  "rating": 5.0,
+  "whatHappened": null,
+  "nextMatch": null
+ }
+]

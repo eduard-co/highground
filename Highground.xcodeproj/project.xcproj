@@ -62,6 +62,10 @@
         "ENABLE_HARDENED_RUNTIME": "YES",
         "ENABLE_OUTGOING_NETWORK_CONNECTIONS": "YES",
         "ENABLE_PREVIEWS": "YES",
+        "EXCLUDED_SOURCE_FILE_NAMES[config=Release]": [
+          "DebugData",
+          "tracker-*.json",
+        ],
         "GENERATE_INFOPLIST_FILE": "YES",
         "INFOPLIST_KEY_CFBundleDisplayName[config=Debug]": "Highground Dev",
         "INFOPLIST_KEY_CFBundleDisplayName[config=Release]": "Highground",

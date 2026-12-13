@@ -13,11 +13,6 @@ struct SettingsView: View {
                 Text("Debug build: pinned to the developer's account.")
                 #endif
             }
-            #if DEBUG
-            Section("Debug") {
-                NavigationLink("Import tracker history") { TrackerImportView() }
-            }
-            #endif
             Section {
                 LabeledContent("Version", value: Bundle.main.appVersion)
                 LabeledContent("Core", value: HighgroundCore.version)

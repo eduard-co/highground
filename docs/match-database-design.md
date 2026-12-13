@@ -408,15 +408,18 @@ One-time, idempotent, Debug-only:
 
 ---
 
-**Built (task 003, Debug only):** `HighgroundCore/Sources/HighgroundCore/TrackerImport/`
-(CSV reader, `TrackerImport` parser, `TrackerImporter`, `TrackerBackfill`,
-`TrackerParity`) and Settings → Debug → Import tracker history. Rules as
-implemented: a rating is personal unless the Data column says "scoring rule";
-"What happened" is skipped when it opens with the generated "Won/Lost N–M"
-line; "Next match" is skipped when it is the backfill placeholder or the
-generated "Item review:" text (Eduard confirmed dropping that generated
-text, §9 decision 5); manual app edits are never overwritten. The
-whole folder is `#if DEBUG`, so Release builds don't contain it.
+**Built (task 003, Debug only):** the trackers' data is bundled as JSON
+files in `Highground/DebugData/TrackerHistory/` (Release excludes them) and
+seeded into the match store on Debug launch with no UI
+(`Highground/Data/DebugTrackerSeed.swift`; Core `TrackerImport/`). Rebuild
+the files with `scripts/update-tracker-data.py`. Rules as implemented: a
+rating is personal unless the Data column says "scoring rule"; no text is
+kept from rule-rated rows; "What happened" is dropped when it opens with the
+generated "Won/Lost N–M" line; "Next match" is dropped when it is the
+backfill placeholder or the generated "Item review:" text (§9 decision 5);
+app edits are never overwritten. Full match details are fetched in the
+background, not bundled (~95 MB). Season parity holds on the real data
+(test `bundledOpenDotaRowsMatchTheSheets`).
 
 ## 8. Build order (fits caching-plan C1–C5)
 

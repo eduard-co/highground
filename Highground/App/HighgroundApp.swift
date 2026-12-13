@@ -23,6 +23,10 @@ struct HighgroundApp: App {
                 .environment(heroCatalog)
                 .environment(\.matchRepository, matchRepository)
                 .task { matchRepository.removeDuplicates() }
+                #if DEBUG
+                // Tracker history bundled into Debug builds (task 003).
+                .task { await DebugTrackerSeed.run(repository: matchRepository) }
+                #endif
                 .task { await heroCatalog.refresh() }
                 // Dark on every platform (the Info.plist key only covers iOS).
                 .preferredColorScheme(.dark)
