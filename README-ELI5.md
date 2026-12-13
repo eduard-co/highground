@@ -98,6 +98,9 @@ a sidebar.
 
 ## Decisions already made
 
+- **Old matches show their own patch:** a game from an older patch shows
+  heroes, items and abilities as they were in that patch, not today's
+  ([design](docs/match-database-design.md), tasks 004 and 005).
 - **Platforms:** iPhone, iPad and Mac, using one shared app.
 - **No Apple Intelligence on a device?** Hide the AI features, keep the rest.
 - **Game data:** packed into the app (data and pictures), updated by hand
@@ -120,8 +123,6 @@ a sidebar.
 
 - **What to compare your games against** ("benchmarks"): OpenDota's numbers,
   your own past games, or both.
-- **Old matches after a patch:** they'll show today's item names and prices;
-  the plan is to accept that and split stats by patch.
 - **Valve's rules on using their art** (hero and item pictures) must be
   checked before the app goes public. The name can't include "Dota" or other
   Valve names, and the app will say it isn't affiliated with Valve.
