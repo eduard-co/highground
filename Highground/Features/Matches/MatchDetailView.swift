@@ -20,6 +20,7 @@ struct MatchDetailView: View {
             .navigationBarTitleDisplayMode(.inline)
             #endif
             .task { await model.load() }
+            .onDisappear { model.cancelParse() }
     }
 
     @ViewBuilder
@@ -47,6 +48,11 @@ struct MatchDetailView: View {
             Section {
                 MatchHeader(match: match, myTeam: me?.team, gameData: gameData)
             }
+            ParseSection(
+                isParsed: match.isParsed,
+                request: model.parseRequest,
+                parse: model.requestParse
+            )
             ForEach(MatchDetail.Team.allCases, id: \.self) { team in
                 Section {
                     ForEach(match.players(on: team)) { player in
@@ -153,6 +159,79 @@ private struct TeamHeader: View {
                 Text("Net worth \(netWorth.formatted(.number.notation(.compactName)))")
                     .monospacedDigit()
             }
+        }
+    }
+}
+
+// MARK: - Parse status
+
+/// Whether OpenDota has parsed the replay, with a button to ask it to.
+private struct ParseSection: View {
+    let isParsed: Bool
+    let request: MatchDetailModel.ParseRequestState
+    let parse: () -> Void
+
+    var body: some View {
+        Section {
+            HStack(spacing: 12) {
+                status
+                Spacer()
+                action
+            }
+        } footer: {
+            Text(footer)
+        }
+    }
+
+    @ViewBuilder
+    private var status: some View {
+        if isParsed {
+            Label("Parsed", systemImage: "checkmark.seal.fill")
+                .foregroundStyle(Theme.radiant)
+        } else {
+            switch request {
+            case .idle:
+                Label("Not parsed", systemImage: "doc.text.magnifyingglass")
+                    .foregroundStyle(.secondary)
+            case .parsing:
+                HStack(spacing: 8) {
+                    ProgressView()
+                    Text("Parsing…")
+                }
+            case .failed(let message):
+                Label(message, systemImage: "exclamationmark.triangle.fill")
+                    .foregroundStyle(Theme.dire)
+            }
+        }
+    }
+
+    @ViewBuilder
+    private var action: some View {
+        if !isParsed {
+            switch request {
+            case .idle:
+                Button("Parse", action: parse)
+                    .buttonStyle(.borderedProminent)
+                    .tint(Theme.gold)
+                    .foregroundStyle(Theme.stone)
+            case .failed:
+                Button("Try Again", action: parse)
+                    .buttonStyle(.bordered)
+            case .parsing:
+                EmptyView()
+            }
+        }
+    }
+
+    private var footer: String {
+        if isParsed {
+            return "OpenDota has the full replay data for this match."
+        }
+        switch request {
+        case .parsing:
+            return "OpenDota is downloading and analysing the replay. This usually takes a minute or two; keep this screen open."
+        default:
+            return "Parsing asks OpenDota to analyse the replay, which adds timelines, item builds and skill builds. Replays are only kept for about two weeks."
         }
     }
 }

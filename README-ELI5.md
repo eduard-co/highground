@@ -52,7 +52,9 @@ Five sections:
 - **Matches:** your last 20 games, each with hero, mode, length and K/D/A.
   Tap one to see the whole scoreboard: who won, the score, both teams, every
   player's hero, kills/deaths/assists, gold, experience, last hits and
-  items. Your own row is highlighted in gold.
+  items. Your own row is highlighted in gold. Each match also says whether
+  OpenDota has "parsed" it (watched the full replay, which unlocks extra
+  details like timelines and builds); if not, a Parse button asks it to.
 - **Heroes:** every hero as a grid of pictures, grouped by strength (red),
   agility (green), intelligence (blue) and universal (purple). Those colours
   are used for heroes everywhere in the app. You can search, show only melee

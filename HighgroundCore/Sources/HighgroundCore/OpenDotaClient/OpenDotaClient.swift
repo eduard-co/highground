@@ -54,6 +54,21 @@ public struct OpenDotaClient: Sendable {
         return dto.match
     }
 
+    /// `POST /request/{match_id}`: asks OpenDota to download and parse the
+    /// match replay. Returns the job to poll with `parseJobIsPending(_:)`.
+    public func requestParse(matchID: Int64) async throws -> ParseJob {
+        let dto: ParseRequestDTO = try await send("request/\(matchID)", method: "POST")
+        guard let job = dto.job else { throw OpenDotaError.parseRequestRejected }
+        return ParseJob(id: job.jobId, matchID: matchID)
+    }
+
+    /// `GET /request/{job_id}`: OpenDota returns the job while it's queued or
+    /// running, and `null` once it has finished (whether or not it worked).
+    public func parseJobIsPending(_ job: ParseJob) async throws -> Bool {
+        let dto: ParseJobDTO? = try await send("request/\(job.id)", method: "GET")
+        return dto != nil
+    }
+
     /// `GET /constants/heroes`, keyed by hero id.
     public func heroes() async throws -> [Int: Hero] {
         let dtos: [String: HeroDTO] = try await get("constants/heroes")
@@ -65,7 +80,12 @@ public struct OpenDotaClient: Sendable {
     }
 
     private func get<T: Decodable>(_ path: String) async throws -> T {
+        try await send(path, method: "GET")
+    }
+
+    private func send<T: Decodable>(_ path: String, method: String) async throws -> T {
         var request = URLRequest(url: baseURL.appendingPathComponent(path))
+        request.httpMethod = method
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         let (data, response) = try await transport(request)
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
@@ -78,6 +98,19 @@ public struct OpenDotaClient: Sendable {
 public enum OpenDotaError: Error, Equatable {
     case httpStatus(Int)
     case playerNotFound(Int64)
+    /// OpenDota answered a parse request without a job.
+    case parseRequestRejected
+}
+
+/// A parse request queued at OpenDota.
+public struct ParseJob: Sendable, Hashable, Codable {
+    public let id: Int64
+    public let matchID: Int64
+
+    public init(id: Int64, matchID: Int64) {
+        self.id = id
+        self.matchID = matchID
+    }
 }
 
 // MARK: - Wire format
@@ -132,7 +165,16 @@ struct RecentMatchDTO: Decodable {
     }
 }
 
+struct ParseRequestDTO: Decodable {
+    struct Job: Decodable { let jobId: Int64 }
+    let job: Job?
+}
+
+/// Only its presence matters (see `parseJobIsPending`).
+struct ParseJobDTO: Decodable {}
+
 struct MatchDetailDTO: Decodable {
+    struct ODData: Decodable { let has_parsed: Bool? }
     struct PlayerDTO: Decodable {
         let player_slot: Int
         let account_id: Int64?
@@ -197,6 +239,9 @@ struct MatchDetailDTO: Decodable {
     let lobby_type: Int?
     let patch: Int?
     let region: Int?
+    /// Parser version; only set on parsed matches.
+    let version: Int?
+    let od_data: ODData?
     let players: [PlayerDTO]
 
     var match: MatchDetail {
@@ -211,6 +256,7 @@ struct MatchDetailDTO: Decodable {
             lobbyTypeID: lobby_type ?? 0,
             patchID: patch,
             regionID: region,
+            isParsed: version != nil || od_data?.has_parsed == true,
             players: players.map(\.player)
         )
     }

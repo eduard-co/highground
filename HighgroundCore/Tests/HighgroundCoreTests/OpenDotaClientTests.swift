@@ -106,6 +106,47 @@ import Testing
         #expect(match.netWorth(of: .radiant) == 5202 + 7767 + 962 + 12104 + 9182)
     }
 
+    @Test func parseState() async throws {
+        let unparsed = try await client(serving: "9141245212.match").match(id: 9141245212)
+        #expect(unparsed.isParsed == false)
+        let parsed = try await client(serving: "9140669722.match").match(id: 9140669722)
+        #expect(parsed.isParsed)
+    }
+
+    @Test func requestsParse() async throws {
+        let log = RequestLog()
+        let client = OpenDotaClient { request in
+            await log.append(request.url)
+            #expect(request.httpMethod == "POST")
+            let body = #"{"job":{"jobId":4242}}"#
+            return (Data(body.utf8), HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!)
+        }
+        let job = try await client.requestParse(matchID: 9141245212)
+        #expect(job == ParseJob(id: 4242, matchID: 9141245212))
+        #expect(await log.urls.map(\.?.path) == ["/api/request/9141245212"])
+    }
+
+    @Test func parseRequestWithoutJobIsRejected() async {
+        let client = OpenDotaClient { request in
+            (Data(#"{"error":"nope"}"#.utf8), HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!)
+        }
+        await #expect(throws: OpenDotaError.parseRequestRejected) {
+            try await client.requestParse(matchID: 1)
+        }
+    }
+
+    @Test func parseJobPendingUntilNull() async throws {
+        let pending = OpenDotaClient { request in
+            (Data(#"{"jobId":4242,"type":"parse","attempts":0}"#.utf8), HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!)
+        }
+        let done = OpenDotaClient { request in
+            (Data("null".utf8), HTTPURLResponse(url: request.url!, statusCode: 200, httpVersion: nil, headerFields: nil)!)
+        }
+        let job = ParseJob(id: 4242, matchID: 1)
+        #expect(try await pending.parseJobIsPending(job))
+        #expect(try await done.parseJobIsPending(job) == false)
+    }
+
     @Test func throwsOnHTTPError() async {
         let client = OpenDotaClient { request in
             (Data(), HTTPURLResponse(url: request.url!, statusCode: 429, httpVersion: nil, headerFields: nil)!)

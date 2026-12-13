@@ -41,9 +41,22 @@ the view resolves heroes through `HeroCatalog` and items, modes and patch
 through `GameData`. The Debug account's player is highlighted in gold with a
 "You" tag, and the result reads Victory/Defeat from that player's side
 (otherwise "Radiant/Dire Victory"). Not fetched or shown yet: skill builds,
-purchase logs, graphs (these need parsed matches) and the backpack. The client takes an injectable transport, so core
-tests decode saved OpenDota responses from `Fixtures/` instead of hitting the
-network.
+purchase logs, graphs (these need parsed matches) and the backpack.
+
+**Parsing.** OpenDota only has the basic scoreboard until it parses a
+match's replay. `MatchDetail.isParsed` is true when the match has a parser
+`version` or `od_data.has_parsed`. The match page shows Parsed / Not parsed
+with a Parse button. `MatchParser` (core) runs the request:
+`POST /request/{match_id}` returns a job id; `GET /request/{job_id}` returns
+the job while it's queued or running and `null` once done; then the match is
+re-fetched (up to 3 times) until it reports parsed. It polls every 5 seconds
+(well inside OpenDota's ~60 requests/minute) and gives up after 5 minutes.
+If the job ends and the match still isn't parsed, the replay has usually
+expired (Valve keeps them about two weeks). Leaving the screen stops the
+polling; the request stays queued at OpenDota. Nothing is cached yet.
+
+The client takes an injectable transport, so core tests decode saved
+OpenDota responses from `Fixtures/` instead of hitting the network.
 
 ## Hero database
 

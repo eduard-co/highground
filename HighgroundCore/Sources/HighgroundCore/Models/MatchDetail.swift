@@ -16,6 +16,9 @@ public struct MatchDetail: Sendable, Hashable, Codable, Identifiable {
     public let lobbyTypeID: Int
     public let patchID: Int?
     public let regionID: Int?
+    /// Whether OpenDota has parsed the replay. Unparsed matches have only the
+    /// basic scoreboard; parsing adds timelines, purchase and skill logs.
+    public let isParsed: Bool
     /// Ten players, Radiant first, each team in slot order.
     public let players: [MatchPlayer]
 
@@ -30,6 +33,7 @@ public struct MatchDetail: Sendable, Hashable, Codable, Identifiable {
         lobbyTypeID: Int = 0,
         patchID: Int? = nil,
         regionID: Int? = nil,
+        isParsed: Bool = false,
         players: [MatchPlayer] = []
     ) {
         self.id = id
@@ -42,6 +46,7 @@ public struct MatchDetail: Sendable, Hashable, Codable, Identifiable {
         self.lobbyTypeID = lobbyTypeID
         self.patchID = patchID
         self.regionID = regionID
+        self.isParsed = isParsed
         self.players = players.sorted { $0.slot < $1.slot }
     }
 

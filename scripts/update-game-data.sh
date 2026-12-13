@@ -5,12 +5,12 @@
 #
 # Every run is a full refresh, never incremental: after a patch, data and
 # images are replaced together so they always match one patch. Everything is
-# downloaded into a staging folder first; the bundled folder is only replaced
-# once the data files have all downloaded, so a failed run changes nothing.
+# downloaded into a staging folder first; the bundled folder is only synced
+# to it once the data files have all downloaded, so a failed run changes nothing.
 # gameModeNames.json is Highground's own (hand-edited) and is kept as is.
 #
 # Usage: scripts/update-game-data.sh
-# Needs: curl, jq, sips (all ship with macOS).
+# Needs: curl, jq, sips, rsync (all ship with macOS).
 
 set -euo pipefail
 
@@ -115,8 +115,10 @@ mkdir -p "$OUT"
 for own in "${OWN_FILES[@]}"; do
     if [ -f "$OUT/$own" ]; then cp "$OUT/$own" "$STAGE/$own"; fi
 done
-rm -rf "$OUT"
-mv "$STAGE" "$OUT"
+# Sync rather than delete-and-move: unchanged files stay untouched and files
+# no longer in the data are removed. (Deleting and recreating the whole folder
+# makes iCloud Drive, which syncs ~/Documents, leave "name 2.png" copies.)
+rsync -a --checksum --delete "$STAGE/" "$OUT/"
 
 echo "Game data updated to patch $LATEST_PATCH (dotaconstants $CONSTANTS_VERSION):"
 echo "  $(jq length "$OUT/heroes.json") heroes, $(jq length "$OUT/items.json") items, $IMAGE_COUNT images, $(du -sh "$OUT" | cut -f1) in total"
