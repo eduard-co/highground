@@ -1,7 +1,4 @@
 {
-  "features": [
-    "refractivity"
-  ],
   "fill-specializations": [
     {
       "value": {
@@ -79,21 +76,16 @@
           "image-name": "blade.svg",
           "name": "blade",
           "position": {
-            "scale": 1.1,
+            "scale": 1,
             "translation-in-points": [
-              -4,
-              -2
+              0,
+              0
             ]
           }
         }
       ],
       "lighting": "individual",
       "name": "Blade",
-      "refractivity": {
-        "depth": 0,
-        "enabled": true,
-        "strength": 0.5
-      },
       "shadow": {
         "kind": "neutral",
         "opacity": 0.55
@@ -131,10 +123,10 @@
             }
           ],
           "position": {
-            "scale": 1.1,
+            "scale": 1,
             "translation-in-points": [
-              35.2,
-              -11.1
+              0,
+              0
             ]
           }
         },
@@ -160,10 +152,10 @@
             }
           ],
           "position": {
-            "scale": 1.1,
+            "scale": 1,
             "translation-in-points": [
-              4.0,
-              -9.6
+              0,
+              0
             ]
           }
         }

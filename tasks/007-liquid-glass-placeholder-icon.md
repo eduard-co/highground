@@ -95,3 +95,14 @@ different tint) so the two installs are easy to tell apart.
   down-right (margins now L146 R154 T187 B200 at 1024pt, checked on ictool
   renders). The Dev icon uses the same geometry and settings, keeping its
   black fill and "DEV" label.
+- Follow-up 2 (2026-12-13): Eduard said the icon looked a bit crooked.
+  Measured: the blade's two long edges run at 46.6° and 34.3°, so its axis
+  sits at about 40°, short of the 45° diagonal. The shapes are now rotated 3°
+  (4.6° overcorrected and looked tipped the other way; compared renders at 0,
+  1.5, 3 and 4.6°). The shards are evenly spaced from the blade (170pt each)
+  and point-symmetric along it, and the glyph is centered a third of the way
+  from its box center toward its visual mass. Geometry is baked into the SVGs
+  as transform matrices, so every layer position is 1x/0,0 now
+  (`scripts/app-icon-geometry.py` recomputes it). Refraction is off: it's the
+  likely cause of a vertical band Eduard saw under the blade in Xcode's
+  preview (ictool renders don't show the band, so check Xcode).
