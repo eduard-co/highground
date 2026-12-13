@@ -21,6 +21,10 @@ Personal tool first; product decision later. Android is a separate, later port.
 
 - No "Dota", hero names, Roshan, Aegis or other Valve-owned names in the app
   name or icon.
+  - **Temporary exception (Eduard, 2026-12-13):** the placeholder app icon
+    (`Highground/AppIcon.icon`, `AppIcon-Dev.icon`) is redrawn from the inner
+    shapes of the Dota 2 logo. It must be replaced with an original mark
+    before any public, TestFlight-external or App Store release.
 - "Dota 2" is OK in the description/subtitle.
 - Add a "Not affiliated with Valve" note in the app and on the store page.
 - Existing apps called "Highground: X-Wing Scorekeeper", "Highground: SWU

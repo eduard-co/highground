@@ -1,0 +1,87 @@
+# 007: Make a simple Liquid Glass placeholder app icon
+
+- id: 007
+- title: Make a simple Liquid Glass placeholder app icon
+- status: done
+- depends_on: []
+- touches: [Highground/AppIcon.icon (new), Highground/Assets.xcassets/AppIcon.appiconset, Highground.xcodeproj/project.xcproj (icon build settings only)]
+- created: 2026-12-13
+
+## Goal
+The app has a simple, original placeholder icon built as a layered Liquid Glass
+icon (Icon Composer `.icon` file) that looks right on iPhone, iPad and macOS 27
+in the default, dark and tinted/clear looks. If it is easy, the Debug build
+("Highground Dev") gets a visibly different icon (for example a "Dev" badge or a
+different tint) so the two installs are easy to tell apart.
+
+## Context
+- Eduard (2026-12-13): "add a task to create a simple liquid glass icon as a
+  placeholder. maybe with an svg of the dota 2 inner logo? that would be cool"
+- **Swapped for trademark reasons:** Eduard floated the Dota 2 logo, but
+  PLAN.md's naming/trademark rule says no Valve names or logos in the app name
+  or icon. So the icon must use an **original mark** instead: an abstract shape
+  that evokes the name "Highground", for example a stylized hill or upward
+  chevron/peak, possibly with a small step or ridge line. No Dota logo, hero
+  art, Roshan, Aegis or anything traced from Valve assets.
+- Today `Highground/Assets.xcassets/AppIcon.appiconset` is empty (only a
+  `Contents.json` with iOS 1024 slots for any/dark/tinted, no images).
+  `ASSETCATALOG_COMPILER_APPICON_NAME` is `AppIcon` for the app target.
+- Platforms: iPhone, iPad, native macOS 27 (not Catalyst). Debug config has
+  display name "Highground Dev" and bundle suffix `.debug`.
+- Since iOS/macOS 26, Xcode accepts an Icon Composer `.icon` bundle added to
+  the target; if it is named `AppIcon.icon` it replaces the asset-catalog
+  `AppIcon`. One `.icon` file covers iOS, iPadOS and macOS, and Icon Composer
+  generates the dark, clear and tinted variants from the layers.
+
+## Steps (suggested)
+1. Draw the mark as 1-3 simple vector layers (SVG), for example: background
+   gradient (dark, matching the app's dark theme / accent colour), a hill or
+   chevron shape in the foreground, maybe a second ridge layer behind it for
+   depth. Keep it bold and readable at small sizes.
+2. Build `AppIcon.icon` from those layers. Icon Composer is a GUI app, so
+   either write the `.icon` bundle by hand (it is a folder with `icon.json` plus
+   the SVG/PNG layer assets; check the current format in Apple's docs or a
+   sample), or leave the SVGs plus short instructions for Eduard to assemble it
+   in Icon Composer. Set glass/specular on the foreground layers and check the
+   dark and tinted/mono appearances.
+3. Add the `.icon` to the Highground target (file system synchronized group, so
+   it may be picked up automatically) and remove or leave unused the empty
+   `AppIcon.appiconset` so there is one icon source.
+4. Debug icon (only if easy): add a second icon, e.g. `AppIcon-Dev.icon` with a
+   "DEV" badge layer or a different background tint, and set
+   `ASSETCATALOG_COMPILER_APPICON_NAME[config=Debug]` to it. Skip and note it if
+   it gets fiddly.
+5. Verify with the `xcodebuild` compile (iOS and macOS destinations) and check
+   there are no icon warnings. No simulator runs; Eduard checks the look.
+
+## Done when
+- An original "high ground" mark (no Valve logo or names) exists as layered
+  vector art in the repo.
+- The app target uses it as its icon on iPhone, iPad and macOS, with dark and
+  tinted variants available.
+- The build passes for iOS and macOS with no missing-icon warnings.
+- Either the Debug build has a distinct Dev icon, or Notes say why it was
+  skipped.
+
+## Notes
+- **Changed by Eduard (2026-12-13), overriding the trademark swap above for
+  this placeholder:** use the inner shapes of the Dota 2 logo (diagonal blade
+  plus the two corner shards, no rough square border) in the logo's red, as
+  proper Liquid Glass layers. Debug icon: black background with a plain "DEV"
+  text label. **Must be replaced with an original mark before any public or
+  App Store release** (noted in PLAN.md and README.md).
+- Built: `Highground/AppIcon.icon` (red gradient fill; dark appearance uses a
+  deep red/black fill with red glass shapes) and `Highground/AppIcon-Dev.icon`
+  (black fill + "DEV" label layer). Shapes are hand-redrawn SVG polygons, not
+  the JPG. Two glass groups: "Blade" (front, specular, individual lighting,
+  layer-colour shadow) and "Shards" (more translucency, blur material, lower
+  opacity in tinted). Checked Default, Dark, Clear and Tinted renders with
+  `ictool`.
+- `ASSETCATALOG_COMPILER_APPICON_NAME` is now `AppIcon-Dev` for Debug and
+  `AppIcon` for Release. The empty `AppIcon.appiconset` was removed so the
+  `.icon` files are the only icon source.
+- Verified: `xcodebuild build` passes for iOS Simulator and macOS, Debug and
+  Release, with no icon warnings; built Info.plists name the right icon.
+- Placeholder only; a proper icon can come later (maybe from a designer).
+- If Eduard still wants a Dota-themed look, it should stay inside the app (not
+  the icon/name) and only after the Valve asset/trademark check in PLAN.md.

@@ -81,6 +81,7 @@ app is sandboxed with outgoing network access only.
 | Used by | Run, Test, Analyze | Archive, Profile |
 | Bundle ID | `com.eduardco.Highground.debug` | `com.eduardco.Highground` |
 | Home screen name | Highground Dev | Highground |
+| App icon | `AppIcon-Dev` (black, "DEV") | `AppIcon` (red) |
 | Optimization | none (`-Onone`), `DEBUG` flag set | optimized, whole module |
 | Debug symbols | dwarf | dSYM |
 
@@ -93,6 +94,19 @@ Debug builds are pinned to OpenDota account `47868590` (set in
 `Highground/App/AppConfig.swift`), so the Matches tab always loads real data
 with no setup. Release builds have no account until account entry is built,
 and show an "add your account" placeholder.
+
+## App icon
+
+Liquid Glass icons made for Icon Composer (open them there to tweak):
+`Highground/AppIcon.icon` for Release and `Highground/AppIcon-Dev.icon`
+(black background, "DEV" label) for Debug, picked by
+`ASSETCATALOG_COMPILER_APPICON_NAME` per configuration. Each is a folder with
+`icon.json` plus SVG layers in `Assets/`. Render a preview without opening the
+app with `ictool` (inside Icon Composer.app/Contents/Executables).
+
+**Placeholder only:** the shapes are redrawn from the Dota 2 logo, which is
+Valve's trademark. Replace it with an original mark before any public or App
+Store release (see PLAN.md, naming/trademark rules).
 
 ## Build and test
 
