@@ -86,3 +86,12 @@ different tint) so the two installs are easy to tell apart.
 - Placeholder only; a proper icon can come later (maybe from a designer).
 - If Eduard still wants a Dota-themed look, it should stay inside the app (not
   the icon/name) and only after the Valve asset/trademark check in PLAN.md.
+- Follow-up (2026-12-13): Eduard tuned the Release icon in Icon Composer (all
+  layers 1.1x, solid white with refraction instead of translucency, neutral
+  shadows, top shard moved ~33pt right). Measured and fine-tuned from there:
+  the gaps from the blade to each shard were 167 vs 187pt, now both 176pt
+  (top shard nudged 11pt up-right, bottom shard 11pt toward the blade). The
+  whole glyph moved 4pt left and 2pt up because the heavy blade pulls the eye
+  down-right (margins now L146 R154 T187 B200 at 1024pt, checked on ictool
+  renders). The Dev icon uses the same geometry and settings, keeping its
+  black fill and "DEV" label.
