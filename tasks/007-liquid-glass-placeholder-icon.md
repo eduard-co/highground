@@ -118,3 +118,14 @@ different tint) so the two installs are easy to tell apart.
   lowered to 0.35. The vertical darker band from Xcode's preview did not show up in any
   ictool render; it lined up with the blade's shadow under the old flat end
   cap, which no longer exists. The Dev label moved left so it clears the blade.
+- Follow-up 4 (2026-12-13): the geometric rebuild changed the logo's shapes,
+  so it is reverted. Back to Eduard's hand edit: the original logo SVGs, his
+  1.1x scale, solid white, refraction and shard position. The only change is
+  a 1.5pt rigid move down, which centres the mark (ictool render: L150 R149,
+  T197 B196 of 1024). The mark is wider than it is tall, so moving it can't
+  make the side and top/bottom space equal. The dark band in Xcode's preview
+  sits at the same spot (66% across) in every version, whatever the glyph
+  shape, so it isn't a layer. It never appears in ictool renders or the
+  built icons. The background gradient was diagonal; it is now vertical, so a
+  vertical seam can't change the colour across it. The geometry script is
+  removed. Same changes in the Dev icon.

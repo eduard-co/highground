@@ -1,4 +1,7 @@
 {
+  "features": [
+    "refractivity"
+  ],
   "fill-specializations": [
     {
       "value": {
@@ -8,11 +11,11 @@
         ],
         "orientation": {
           "start": {
-            "x": 0.3,
+            "x": 0.5,
             "y": 0
           },
           "stop": {
-            "x": 0.7,
+            "x": 0.5,
             "y": 1
           }
         }
@@ -27,11 +30,11 @@
         ],
         "orientation": {
           "start": {
-            "x": 0.3,
+            "x": 0.5,
             "y": 0
           },
           "stop": {
-            "x": 0.7,
+            "x": 0.5,
             "y": 1
           }
         }
@@ -57,19 +60,24 @@
           "image-name": "blade.svg",
           "name": "blade",
           "position": {
-            "scale": 1,
+            "scale": 1.1,
             "translation-in-points": [
               0,
-              0
+              1.32
             ]
           }
         }
       ],
       "lighting": "individual",
       "name": "Blade",
+      "refractivity": {
+        "depth": 0,
+        "enabled": true,
+        "strength": 0.5
+      },
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.35
+        "opacity": 0.55
       },
       "specular": true,
       "translucency": {
@@ -104,10 +112,10 @@
             }
           ],
           "position": {
-            "scale": 1,
+            "scale": 1.1,
             "translation-in-points": [
-              0,
-              0
+              33,
+              -0.62
             ]
           }
         },
@@ -133,10 +141,10 @@
             }
           ],
           "position": {
-            "scale": 1,
+            "scale": 1.1,
             "translation-in-points": [
               0,
-              0
+              1.32
             ]
           }
         }
@@ -151,7 +159,7 @@
       },
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.35
+        "opacity": 0.45
       },
       "specular": true,
       "translucency": {
