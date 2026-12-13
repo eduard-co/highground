@@ -40,6 +40,11 @@ public struct MatchParser: Sendable {
     /// Returns the parsed match. Throws `Failure`, `OpenDotaError`, network
     /// errors, or `CancellationError` if the calling task is cancelled.
     public func parse(matchID: Int64) async throws -> MatchDetail {
+        try await parseResponse(matchID: matchID).detail
+    }
+
+    /// Like `parse(matchID:)`, keeping the response body for the match store.
+    public func parseResponse(matchID: Int64) async throws -> MatchResponse {
         let job = try await client.requestParse(matchID: matchID)
         var waited = Duration.zero
 
@@ -51,8 +56,8 @@ public struct MatchParser: Sendable {
 
         for attempt in 0..<max(matchChecks, 1) {
             if attempt > 0 { try await sleep(pollInterval) }
-            let match = try await client.match(id: matchID)
-            if match.isParsed { return match }
+            let response = try await client.matchResponse(id: matchID)
+            if response.detail.isParsed { return response }
         }
         throw Failure.notParsed
     }

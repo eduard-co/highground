@@ -83,7 +83,7 @@ a sidebar.
 | Step | What | Status |
 |---|---|---|
 | 1. AI test | Check that Apple's AI gives useful Dota advice, compared with Claude | Not started |
-| 2. Data | Get your matches, the game data and the match screens working | **In progress**: match list, match scoreboard, heroes, offline game data done; saving matches on the device and asking OpenDota to analyse new games still to do |
+| 2. Data | Get your matches, the game data and the match screens working | **In progress**: match list, match scoreboard, heroes, offline game data and saving matches on the device done; iCloud sync, refresh rules and asking OpenDota to analyse new games still to do |
 | 3. Stats engine | The real value: compare your games with what's normal, per hero and role, over time | Not started |
 | 4. AI coach | A short summary after each game and a weekly review | Not started |
 | 5. Polish | Notifications, a home screen widget, TestFlight | Not started |
@@ -96,10 +96,14 @@ a sidebar.
 - **No Apple Intelligence on a device?** Hide the AI features, keep the rest.
 - **Game data:** packed into the app (data and pictures), updated by hand
   each patch with one script that refreshes everything at once.
-- **Match history (planned, not built yet):** every match is saved the first
-  time it's downloaded, so OpenDota isn't asked again, and kept forever
-  from the day the app is installed. It's stored in your own iCloud, so
-  iPhone, iPad and Mac share one history ([plan](docs/caching-plan.md)).
+- **Match history:** every match is saved the first time it's downloaded,
+  so OpenDota isn't asked again, and kept forever from the day the app is
+  installed. Saved matches open with no internet, and the match list keeps
+  growing past OpenDota's last 20. Your own ratings, notes, MMR and conduct
+  records have a place too (no screens to enter them yet). **Built, but only
+  on the device for now:** syncing it through your own iCloud, so iPhone,
+  iPad and Mac share one history, is ready to switch on once the iCloud
+  setup in your Apple Developer account is done ([plan](docs/caching-plan.md)).
 
 ## Still open
 

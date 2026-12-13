@@ -2,8 +2,9 @@ import Foundation
 import HighgroundCore
 import Observation
 
-/// Loads the player's profile and recent matches from OpenDota.
-/// Hero details come from `HeroCatalog`.
+/// The player's profile and match list. Shows stored matches straight away,
+/// then refreshes from OpenDota through the `MatchRepository`; with no
+/// connection the stored list stays up. Hero details come from `HeroCatalog`.
 @Observable
 final class MatchesModel {
     enum State {
@@ -15,14 +16,17 @@ final class MatchesModel {
 
     private(set) var state: State
     private(set) var player: Player?
+    /// Every stored match of the account, newest first.
     private(set) var matches: [Match] = []
+    /// Set when the last refresh failed but stored matches are shown.
+    private(set) var refreshError: String?
 
     let accountID: Int64?
-    private let client: OpenDotaClient
+    private let repository: MatchRepository
 
-    init(accountID: Int64? = AppConfig.pinnedAccountID, client: OpenDotaClient = OpenDotaClient()) {
+    init(repository: MatchRepository, accountID: Int64? = AppConfig.pinnedAccountID) {
+        self.repository = repository
         self.accountID = accountID
-        self.client = client
         self.state = accountID == nil ? .noAccount : .loading
     }
 
@@ -31,15 +35,28 @@ final class MatchesModel {
             state = .noAccount
             return
         }
-        if matches.isEmpty { state = .loading }
+        if matches.isEmpty {
+            matches = repository.storedMatches(accountID: accountID).map(\.match)
+            player = player ?? repository.storedPlayer(accountID: accountID)
+            state = matches.isEmpty ? .loading : .loaded
+        }
         do {
-            async let player = client.player(accountID: accountID)
-            async let matches = client.recentMatches(accountID: accountID)
-            (self.player, self.matches) = try await (player, matches)
+            async let player = repository.fetchPlayer(accountID: accountID)
+            async let rows = repository.fetchRecentMatches(accountID: accountID)
+            let (fetchedPlayer, fetchedRows) = try await (player, rows)
+            self.player = fetchedPlayer
+            matches = fetchedRows.map(\.match)
+            refreshError = nil
             state = .loaded
+        } catch is CancellationError {
+            // The screen went away; keep whatever is shown.
         } catch {
-            state = .failed(error.localizedDescription)
+            if matches.isEmpty {
+                state = .failed(error.localizedDescription)
+            } else {
+                refreshError = error.localizedDescription
+                state = .loaded
+            }
         }
     }
-
 }

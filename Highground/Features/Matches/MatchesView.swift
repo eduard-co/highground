@@ -2,21 +2,33 @@ import HighgroundCore
 import SwiftUI
 
 struct MatchesView: View {
-    @State private var model = MatchesModel()
+    @State private var model: MatchesModel?
     @Environment(HeroCatalog.self) private var heroCatalog
+    @Environment(\.matchRepository) private var repository
 
     var body: some View {
-        content
+        Group {
+            if let model {
+                content(model)
+            } else {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        }
             .background(Theme.stone.ignoresSafeArea())
             .navigationTitle("Matches")
-            .task { await model.load() }
+            .task {
+                guard let repository else { return }
+                let model = model ?? MatchesModel(repository: repository)
+                self.model = model
+                await model.load()
+            }
             .navigationDestination(for: Match.self) { match in
                 MatchDetailView(matchID: match.id)
             }
     }
 
     @ViewBuilder
-    private var content: some View {
+    private func content(_ model: MatchesModel) -> some View {
         switch model.state {
         case .noAccount:
             PlaceholderScreen(
@@ -36,18 +48,25 @@ struct MatchesView: View {
                 Button("Try Again") { Task { await model.load() } }
             }
         case .loaded:
-            list
+            list(model)
         }
     }
 
-    private var list: some View {
+    private func list(_ model: MatchesModel) -> some View {
         List {
             if let player = model.player {
                 Section {
                     PlayerHeader(player: player)
                 }
             }
-            Section("Recent matches") {
+            if let refreshError = model.refreshError {
+                Section {
+                    Label("Showing saved matches. \(refreshError)", systemImage: "wifi.slash")
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+            Section("Matches") {
                 ForEach(model.matches) { match in
                     NavigationLink(value: match) {
                         MatchRow(match: match, hero: heroCatalog.hero(id: match.heroID))

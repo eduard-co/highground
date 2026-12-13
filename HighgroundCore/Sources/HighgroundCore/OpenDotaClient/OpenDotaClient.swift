@@ -38,7 +38,8 @@ public struct OpenDotaClient: Sendable {
             id: profile.account_id ?? accountID,
             personaName: profile.personaname,
             avatarURL: profile.avatarfull.flatMap(URL.init(string:)),
-            rankTier: dto.rank_tier
+            rankTier: dto.rank_tier,
+            leaderboardRank: dto.leaderboard_rank
         )
     }
 
@@ -48,10 +49,21 @@ public struct OpenDotaClient: Sendable {
         return dtos.map(\.match)
     }
 
+    /// The recent list as match-store rows for `accountID`, stamped `fetchedAt`.
+    public func recentPlayerMatches(accountID: Int64, fetchedAt: Date = .now) async throws -> [PlayerMatch] {
+        let dtos: [RecentMatchDTO] = try await get("players/\(accountID)/recentMatches")
+        return dtos.map { $0.playerMatch(accountID: accountID, fetchedAt: fetchedAt) }
+    }
+
     /// `GET /matches/{match_id}`: both teams and every player.
     public func match(id: Int64) async throws -> MatchDetail {
-        let dto: MatchDetailDTO = try await get("matches/\(id)")
-        return dto.match
+        try await matchResponse(id: id).detail
+    }
+
+    /// `GET /matches/{match_id}`, keeping the response body for the match store.
+    public func matchResponse(id: Int64) async throws -> MatchResponse {
+        let data = try await sendRaw("matches/\(id)", method: "GET")
+        return MatchResponse(detail: try MatchDetail(openDotaJSON: data), rawJSON: data)
     }
 
     /// `POST /request/{match_id}`: asks OpenDota to download and parse the
@@ -84,6 +96,10 @@ public struct OpenDotaClient: Sendable {
     }
 
     private func send<T: Decodable>(_ path: String, method: String) async throws -> T {
+        try JSONDecoder().decode(T.self, from: try await sendRaw(path, method: method))
+    }
+
+    private func sendRaw(_ path: String, method: String) async throws -> Data {
         var request = URLRequest(url: baseURL.appendingPathComponent(path))
         request.httpMethod = method
         request.setValue("application/json", forHTTPHeaderField: "Accept")
@@ -91,7 +107,26 @@ public struct OpenDotaClient: Sendable {
         if let http = response as? HTTPURLResponse, !(200..<300).contains(http.statusCode) {
             throw OpenDotaError.httpStatus(http.statusCode)
         }
-        return try JSONDecoder().decode(T.self, from: data)
+        return data
+    }
+}
+
+/// A downloaded match and the response body it was decoded from.
+public struct MatchResponse: Sendable, Hashable {
+    public let detail: MatchDetail
+    /// The OpenDota JSON exactly as received.
+    public let rawJSON: Data
+
+    public init(detail: MatchDetail, rawJSON: Data) {
+        self.detail = detail
+        self.rawJSON = rawJSON
+    }
+}
+
+extension MatchDetail {
+    /// Decodes a `GET /matches/{id}` response body, e.g. one kept in the match store.
+    public init(openDotaJSON data: Data) throws {
+        self = try JSONDecoder().decode(MatchDetailDTO.self, from: data).match
     }
 }
 
@@ -126,6 +161,7 @@ struct PlayerDTO: Decodable {
 
     let profile: Profile?
     let rank_tier: Int?
+    let leaderboard_rank: Int?
 }
 
 struct RecentMatchDTO: Decodable {
@@ -143,9 +179,49 @@ struct RecentMatchDTO: Decodable {
     let gold_per_min: Int?
     let xp_per_min: Int?
     let last_hits: Int?
+    let hero_damage: Int?
+    let tower_damage: Int?
+    let hero_healing: Int?
+    let leaver_status: Int?
+    let party_size: Int?
+    let average_rank: Int?
+    let lane_role: Int?
+    let is_roaming: Bool?
+    /// Parser version; set once OpenDota has parsed the match.
+    let version: Int?
 
     /// Player slots 0–127 are Radiant, 128–255 are Dire.
     var isRadiant: Bool { player_slot < 128 }
+
+    func playerMatch(accountID: Int64, fetchedAt: Date) -> PlayerMatch {
+        PlayerMatch(
+            accountID: accountID,
+            matchID: match_id,
+            startTime: Date(timeIntervalSince1970: start_time),
+            duration: duration,
+            gameModeID: game_mode,
+            lobbyTypeID: lobby_type,
+            heroID: hero_id,
+            playerSlot: player_slot,
+            didWin: radiant_win.map { $0 == isRadiant },
+            kills: kills,
+            deaths: deaths,
+            assists: assists,
+            lastHits: last_hits,
+            goldPerMinute: gold_per_min,
+            xpPerMinute: xp_per_min,
+            heroDamage: hero_damage,
+            towerDamage: tower_damage,
+            heroHealing: hero_healing,
+            leaverStatus: leaver_status,
+            partySize: party_size,
+            averageRank: average_rank,
+            laneRole: lane_role,
+            isRoaming: is_roaming,
+            isParsed: version != nil,
+            fetchedAt: fetchedAt
+        )
+    }
 
     var match: Match {
         Match(
@@ -199,6 +275,10 @@ struct MatchDetailDTO: Decodable {
         let item_neutral2: Int?
         let aghanims_scepter: Int?
         let aghanims_shard: Int?
+        let leaver_status: Int?
+        let party_size: Int?
+        let lane_role: Int?
+        let is_roaming: Bool?
 
         var player: MatchPlayer {
             MatchPlayer(
@@ -224,7 +304,11 @@ struct MatchDetailDTO: Decodable {
                 neutralItem: item_neutral ?? 0,
                 neutralEnchantment: item_neutral2 ?? 0,
                 hasScepter: (aghanims_scepter ?? 0) > 0,
-                hasShard: (aghanims_shard ?? 0) > 0
+                hasShard: (aghanims_shard ?? 0) > 0,
+                leaverStatus: leaver_status,
+                partySize: party_size,
+                laneRole: lane_role,
+                isRoaming: is_roaming
             )
         }
     }

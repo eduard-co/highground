@@ -116,6 +116,12 @@ public struct MatchPlayer: Sendable, Hashable, Codable, Identifiable {
     public let neutralEnchantment: Int
     public let hasScepter: Bool
     public let hasShard: Bool
+    /// OpenDota `leaver_status`: 0 stayed; anything else left or disconnected.
+    public let leaverStatus: Int?
+    public let partySize: Int?
+    /// Parsed matches only. A lane (1–4), not a position.
+    public let laneRole: Int?
+    public let isRoaming: Bool?
 
     public var id: Int { slot }
 
@@ -142,7 +148,11 @@ public struct MatchPlayer: Sendable, Hashable, Codable, Identifiable {
         neutralItem: Int = 0,
         neutralEnchantment: Int = 0,
         hasScepter: Bool = false,
-        hasShard: Bool = false
+        hasShard: Bool = false,
+        leaverStatus: Int? = nil,
+        partySize: Int? = nil,
+        laneRole: Int? = nil,
+        isRoaming: Bool? = nil
     ) {
         self.slot = slot
         self.accountID = accountID
@@ -167,6 +177,10 @@ public struct MatchPlayer: Sendable, Hashable, Codable, Identifiable {
         self.neutralEnchantment = neutralEnchantment
         self.hasScepter = hasScepter
         self.hasShard = hasShard
+        self.leaverStatus = leaverStatus
+        self.partySize = partySize
+        self.laneRole = laneRole
+        self.isRoaming = isRoaming
     }
 
     public var team: MatchDetail.Team { slot < 128 ? .radiant : .dire }

@@ -1,8 +1,14 @@
 # Caching plan: OpenDota player and match data
 
-Status: plan only, not built yet (written 2026-12-13, updated the same day
-with Eduard's decisions). The only related piece built so far is the
-match page's parse status and Parse button (`MatchParser`).
+Status (2026-12-13): **C1 built** (task 002): the `Matches` store with all
+six models from match-database-design.md §2, `MatchRepository`, store on
+fetch, open from the store, best-copy lookup and a dedup pass at launch.
+C3's code is in place behind `MatchStoreSync.isEnabled` (off) until the
+iCloud container exists. Differences from the text below: the match store
+is a second `ModelContainer` rather than a second configuration of one
+container (its migration plan then covers only its own models), and
+`MatchRepository` lives in HighgroundCore so it's unit-tested and ports to
+Android. C2, C4, C5 and the rest of C3 are not built.
 
 Goal: the app asks OpenDota for something once and keeps it, so screens open
 instantly, work offline and don't use up OpenDota's free limits. Match

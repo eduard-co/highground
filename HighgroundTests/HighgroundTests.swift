@@ -24,7 +24,7 @@ struct DebugAccountTests {
     }
 
     @Test func noAccountMeansNoLoad() async {
-        let model = MatchesModel(accountID: nil)
+        let model = MatchesModel(repository: .inMemory(), accountID: nil)
         await model.load()
         guard case .noAccount = model.state else {
             Issue.record("Expected .noAccount, got \(model.state)")

@@ -4,27 +4,40 @@ import SwiftUI
 /// One match: result, score, and both teams' scoreboards. The player whose
 /// account the app is showing is highlighted.
 struct MatchDetailView: View {
-    @State private var model: MatchDetailModel
+    @State private var model: MatchDetailModel?
+    @Environment(\.matchRepository) private var repository
+    private let matchID: Int64
     private let gameData: GameData
 
     init(matchID: Int64, gameData: GameData = .bundled) {
-        _model = State(initialValue: MatchDetailModel(matchID: matchID))
+        self.matchID = matchID
         self.gameData = gameData
     }
 
     var body: some View {
-        content
+        Group {
+            if let model {
+                content(model)
+            } else {
+                ProgressView().frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+        }
             .background(Theme.stone.ignoresSafeArea())
             .navigationTitle("Match")
             #if os(iOS)
             .navigationBarTitleDisplayMode(.inline)
             #endif
-            .task { await model.load() }
-            .onDisappear { model.cancelParse() }
+            .task {
+                guard let repository else { return }
+                let model = model ?? MatchDetailModel(matchID: matchID, repository: repository)
+                self.model = model
+                await model.load()
+            }
+            .onDisappear { model?.cancelParse() }
     }
 
     @ViewBuilder
-    private var content: some View {
+    private func content(_ model: MatchDetailModel) -> some View {
         switch model.state {
         case .loading:
             ProgressView("Loading match…")
@@ -38,11 +51,11 @@ struct MatchDetailView: View {
                 Button("Try Again") { Task { await model.load() } }
             }
         case .loaded(let match):
-            scoreboard(match)
+            scoreboard(match, model: model)
         }
     }
 
-    private func scoreboard(_ match: MatchDetail) -> some View {
+    private func scoreboard(_ match: MatchDetail, model: MatchDetailModel) -> some View {
         let me = match.player(accountID: model.accountID)
         return List {
             Section {

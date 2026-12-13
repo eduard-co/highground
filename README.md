@@ -16,7 +16,8 @@ Not affiliated with or endorsed by Valve Corporation.
 - `Highground/`: the SwiftUI app target
 - `HighgroundTests/`: app tests
 - `HighgroundCore/`: pure-Swift package with the models, OpenDota client,
-  stats engine, trends and the `Coach` protocol
+  match store rules (`MatchStore`, `CachePolicy`, `MatchRepository`), stats
+  engine, trends and the `Coach` protocol
 - `docs/`: architecture (incl. the hero database and game data), game data
   plan, coach spec
 - `scripts/`: `update-game-data.sh`, run by hand each Dota patch
@@ -51,6 +52,20 @@ writes `manifest.json` (patch, dotaconstants version, date). If a download
 fails, nothing changes. `gameModeNames.json` there is hand-edited and kept.
 Then run the tests, check the diff and commit. Shipping Valve's art publicly
 needs a rules check first (PLAN.md section 7).
+
+## Match store
+
+Everything downloaded from OpenDota is kept forever in its own SwiftData
+store (`Matches.store`, models in `Highground/Data/MatchStoreSchema.swift`),
+separate from the local hero store. Screens read through `MatchRepository`:
+stored copy first, then OpenDota, then the store. The same store holds the
+player's own records (match notes and ratings, MMR checkpoints, conduct
+summaries) and profile snapshots. Models follow CloudKit's rules (no unique
+constraints, everything optional or defaulted, no relationships) and sit in a
+`VersionedSchema`: once synced to production, only add fields. iCloud sync is
+built but off: `MatchStoreSync.isEnabled` in
+`Highground/Data/MatchStoreContainer.swift` (setup steps in
+`tasks/002-match-store.md`).
 
 ## Platforms
 

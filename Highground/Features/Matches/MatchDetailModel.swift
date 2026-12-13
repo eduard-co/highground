@@ -2,8 +2,10 @@ import Foundation
 import HighgroundCore
 import Observation
 
-/// Loads one match from OpenDota (`GET /matches/{id}`) for the match screen,
-/// and can ask OpenDota to parse it.
+/// One match for the match screen. Shows the stored copy straight away (it
+/// opens with no network), refreshes it from OpenDota while it can still
+/// change, and can ask OpenDota to parse it. Everything goes through the
+/// `MatchRepository`, which stores what it downloads.
 @Observable
 final class MatchDetailModel {
     enum State {
@@ -26,26 +28,30 @@ final class MatchDetailModel {
     let matchID: Int64
     /// The account to highlight in the scoreboard.
     let accountID: Int64?
-    private let client: OpenDotaClient
-    private let parser: MatchParser
+    private let repository: MatchRepository
     private var parseTask: Task<Void, Never>?
 
     init(
         matchID: Int64,
-        accountID: Int64? = AppConfig.pinnedAccountID,
-        client: OpenDotaClient = OpenDotaClient(),
-        parser: MatchParser? = nil
+        repository: MatchRepository,
+        accountID: Int64? = AppConfig.pinnedAccountID
     ) {
         self.matchID = matchID
+        self.repository = repository
         self.accountID = accountID
-        self.client = client
-        self.parser = parser ?? MatchParser(client: client)
     }
 
     func load() async {
-        if case .loaded = state {} else { state = .loading }
+        if case .loaded = state {
+        } else if let stored = repository.storedMatch(id: matchID) {
+            state = .loaded(stored)
+        } else {
+            state = .loading
+        }
+        // A parsed match with a result never changes, so it isn't fetched again.
+        guard repository.needsRefresh(matchID: matchID) else { return }
         do {
-            state = .loaded(try await client.match(id: matchID))
+            state = .loaded(try await repository.fetchMatch(id: matchID, accountID: accountID))
         } catch is CancellationError {
             // The screen went away; keep whatever is shown.
         } catch {
@@ -60,9 +66,9 @@ final class MatchDetailModel {
     func requestParse() {
         guard parseRequest != .parsing else { return }
         parseRequest = .parsing
-        parseTask = Task { [weak self, parser, matchID] in
+        parseTask = Task { [weak self, repository, matchID, accountID] in
             do {
-                let parsed = try await parser.parse(matchID: matchID)
+                let parsed = try await repository.parseMatch(id: matchID, accountID: accountID)
                 self?.state = .loaded(parsed)
                 self?.parseRequest = .idle
             } catch is CancellationError {
