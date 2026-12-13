@@ -80,6 +80,7 @@ different tint) so the two installs are easy to tell apart.
 - `ASSETCATALOG_COMPILER_APPICON_NAME` is now `AppIcon-Dev` for Debug and
   `AppIcon` for Release. The empty `AppIcon.appiconset` was removed so the
   `.icon` files are the only icon source.
+- Commit: 53c6c08.
 - Verified: `xcodebuild build` passes for iOS Simulator and macOS, Debug and
   Release, with no icon warnings; built Info.plists name the right icon.
 - Placeholder only; a proper icon can come later (maybe from a designer).
