@@ -81,4 +81,4 @@ there appear by themselves.
   `scripts/check-xcode-navigator.sh` passes, and fails with a probe folder.
   `HighgroundCore` stays as the local package only (no duplicate folder ref);
   the check script counts its `packages` path as shown. Checking the navigator
-  in the Xcode window is left to Eduard. No `" 2"` duplicates found.
+  in the Xcode window is left to Eduard. No `" 2"` duplicates found. Commit: aa6e8be.
