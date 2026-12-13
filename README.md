@@ -15,10 +15,25 @@ Not affiliated with or endorsed by Valve Corporation.
 - `HighgroundTests/`: app tests
 - `HighgroundCore/`: pure-Swift package with the models, OpenDota client,
   stats engine, trends and the `Coach` protocol
-- `docs/`: architecture (incl. the hero database) and coach spec
+- `docs/`: architecture (incl. the hero database and game data), game data
+  plan, coach spec
+- `scripts/`: `update-game-data.sh`, run by hand each Dota patch
 
-Tabs: Matches, Heroes (all heroes grouped by attribute, searchable),
-Trends, Coach, Settings.
+Tabs: Matches (tap a match for its scoreboard), Heroes (all heroes grouped by
+attribute, searchable), Trends, Coach, Settings.
+
+## Game data
+
+Items, game modes, lobby types and patches ship inside the app as trimmed
+OpenDota constants JSON (`HighgroundCore/Sources/HighgroundCore/Resources/GameData`).
+After a Dota patch, refresh them and commit:
+
+```bash
+scripts/update-game-data.sh
+```
+
+The script rewrites the files and `manifest.json` (patch, dotaconstants
+version, date). `gameModeNames.json` there is hand-edited and left alone.
 
 ## Build configurations
 

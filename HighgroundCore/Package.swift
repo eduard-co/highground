@@ -15,7 +15,11 @@ let package = Package(
         .library(name: "HighgroundCore", targets: ["HighgroundCore"]),
     ],
     targets: [
-        .target(name: "HighgroundCore"),
+        .target(
+            name: "HighgroundCore",
+            // Game data bundled with the app; refresh with scripts/update-game-data.sh.
+            resources: [.copy("Resources/GameData")]
+        ),
         .testTarget(
             name: "HighgroundCoreTests",
             dependencies: ["HighgroundCore"],

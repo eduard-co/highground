@@ -10,6 +10,9 @@ struct MatchesView: View {
             .background(Theme.stone.ignoresSafeArea())
             .navigationTitle("Matches")
             .task { await model.load() }
+            .navigationDestination(for: Match.self) { match in
+                MatchDetailView(matchID: match.id)
+            }
     }
 
     @ViewBuilder
@@ -46,7 +49,9 @@ struct MatchesView: View {
             }
             Section("Recent matches") {
                 ForEach(model.matches) { match in
-                    MatchRow(match: match, hero: heroCatalog.hero(id: match.heroID))
+                    NavigationLink(value: match) {
+                        MatchRow(match: match, hero: heroCatalog.hero(id: match.heroID))
+                    }
                 }
             }
         }

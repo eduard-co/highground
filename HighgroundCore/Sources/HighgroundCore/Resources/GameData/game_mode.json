@@ -1,0 +1,132 @@
+{
+  "0": {
+    "balanced": true,
+    "id": 0,
+    "name": "game_mode_unknown"
+  },
+  "1": {
+    "balanced": true,
+    "id": 1,
+    "name": "game_mode_all_pick"
+  },
+  "10": {
+    "balanced": false,
+    "id": 10,
+    "name": "game_mode_tutorial"
+  },
+  "11": {
+    "balanced": false,
+    "id": 11,
+    "name": "game_mode_mid_only"
+  },
+  "12": {
+    "balanced": true,
+    "id": 12,
+    "name": "game_mode_least_played"
+  },
+  "13": {
+    "balanced": false,
+    "id": 13,
+    "name": "game_mode_limited_heroes"
+  },
+  "14": {
+    "balanced": false,
+    "id": 14,
+    "name": "game_mode_compendium_matchmaking"
+  },
+  "15": {
+    "balanced": false,
+    "id": 15,
+    "name": "game_mode_custom"
+  },
+  "16": {
+    "balanced": true,
+    "id": 16,
+    "name": "game_mode_captains_draft"
+  },
+  "17": {
+    "balanced": true,
+    "id": 17,
+    "name": "game_mode_balanced_draft"
+  },
+  "18": {
+    "balanced": false,
+    "id": 18,
+    "name": "game_mode_ability_draft"
+  },
+  "19": {
+    "balanced": false,
+    "id": 19,
+    "name": "game_mode_event"
+  },
+  "2": {
+    "balanced": true,
+    "id": 2,
+    "name": "game_mode_captains_mode"
+  },
+  "20": {
+    "balanced": false,
+    "id": 20,
+    "name": "game_mode_all_random_death_match"
+  },
+  "21": {
+    "balanced": false,
+    "id": 21,
+    "name": "game_mode_1v1_mid"
+  },
+  "22": {
+    "balanced": true,
+    "id": 22,
+    "name": "game_mode_all_draft"
+  },
+  "23": {
+    "balanced": false,
+    "id": 23,
+    "name": "game_mode_turbo"
+  },
+  "24": {
+    "balanced": false,
+    "id": 24,
+    "name": "game_mode_mutation"
+  },
+  "25": {
+    "balanced": false,
+    "id": 25,
+    "name": "game_mode_coaches_challenge"
+  },
+  "3": {
+    "balanced": true,
+    "id": 3,
+    "name": "game_mode_random_draft"
+  },
+  "4": {
+    "balanced": true,
+    "id": 4,
+    "name": "game_mode_single_draft"
+  },
+  "5": {
+    "balanced": true,
+    "id": 5,
+    "name": "game_mode_all_random"
+  },
+  "6": {
+    "balanced": false,
+    "id": 6,
+    "name": "game_mode_intro"
+  },
+  "7": {
+    "balanced": false,
+    "id": 7,
+    "name": "game_mode_diretide"
+  },
+  "8": {
+    "balanced": false,
+    "id": 8,
+    "name": "game_mode_reverse_captains_mode"
+  },
+  "9": {
+    "balanced": false,
+    "id": 9,
+    "name": "game_mode_greeviling"
+  }
+}

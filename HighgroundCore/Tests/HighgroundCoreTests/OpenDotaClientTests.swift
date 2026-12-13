@@ -69,6 +69,43 @@ import Testing
             == "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png")
     }
 
+    @Test func decodesMatchDetail() async throws {
+        let log = RequestLog()
+        let match = try await client(serving: "9141245212.match", record: log).match(id: 9141245212)
+        #expect(await log.urls.map(\.?.path) == ["/api/matches/9141245212"])
+
+        #expect(match.id == 9141245212)
+        #expect(match.radiantWin == false)
+        #expect(match.winner == .dire)
+        #expect(match.radiantScore == 5 && match.direScore == 20)
+        #expect(match.duration == 873)
+        #expect(match.gameModeID == 23 && match.gameMode == .turbo)
+        #expect(match.patchID == 61)
+        #expect(match.players.count == 10)
+        #expect(match.players(on: .radiant).map(\.slot) == [0, 1, 2, 3, 4])
+        #expect(match.players(on: .dire).map(\.slot) == [128, 129, 130, 131, 132])
+
+        let me = try #require(match.player(accountID: 47868590))
+        #expect(me.team == .radiant)
+        #expect(me.personaName == "Mr. Weenus")
+        #expect(me.heroID == 4)
+        #expect(me.kills == 0 && me.deaths == 3 && me.assists == 3)
+        #expect(me.netWorth == 9182)
+        #expect(me.goldPerMinute == 675 && me.xpPerMinute == 860)
+        #expect(me.lastHits == 52 && me.denies == 0)
+        #expect(me.level == 13)
+        #expect(me.items == [158, 21, 75, 218, 244, 50])
+        #expect(me.backpack == [17, 0, 0])
+        #expect(me.neutralItem == 1638 && me.neutralEnchantment == 1584)
+        #expect(me.hasScepter == false)
+        #expect(match.didWin(me.team) == false)
+
+        // Hidden profiles have no account id.
+        #expect(match.players[0].isAnonymous)
+        #expect(match.player(accountID: nil) == nil)
+        #expect(match.netWorth(of: .radiant) == 5202 + 7767 + 962 + 12104 + 9182)
+    }
+
     @Test func throwsOnHTTPError() async {
         let client = OpenDotaClient { request in
             (Data(), HTTPURLResponse(url: request.url!, statusCode: 429, httpVersion: nil, headerFields: nil)!)

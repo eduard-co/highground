@@ -18,7 +18,9 @@ Highground (app target)            SwiftUI views, theming, SwiftData, Foundation
 - The AI sits behind the `Coach` protocol. The iOS implementation (in the app
   target) uses Foundation Models.
 - Code computes the stats; the model only explains them.
-- Hero and item data come from OpenDota constants at runtime, never hard-coded.
+- Game data is never a Swift literal. Heroes come from OpenDota constants at
+  runtime (for now); items, game modes, lobby types and patches are OpenDota
+  constants JSON bundled in `HighgroundCore` (see "Game data" below).
 - Every StatsEngine calculation gets a golden fixture in
   `HighgroundCore/Tests/HighgroundCoreTests/Fixtures`.
 
@@ -26,7 +28,18 @@ Highground (app target)            SwiftUI views, theming, SwiftData, Foundation
 
 `MatchesModel` (app) asks `OpenDotaClient` (core) for the player profile and
 the last 20 matches, and the Matches tab lists them. Hero details come from
-the hero database below. The client takes an injectable transport, so core
+the hero database below.
+
+Tapping a match opens `MatchDetailView`. `MatchDetailModel` fetches
+`GET /matches/{id}` through `OpenDotaClient.match(id:)`, decoded into
+`MatchDetail` (result, score, duration, mode, lobby, patch) with ten
+`MatchPlayer`s (hero, name, level, K/D/A, net worth, GPM/XPM, LH/DN, damage,
+six item slots, backpack, neutral item and enchantment). Raw ids stay raw;
+the view resolves heroes through `HeroCatalog` and items, modes and patch
+through `GameData`. The Debug account's player is highlighted in gold with a
+"You" tag, and the result reads Victory/Defeat from that player's side
+(otherwise "Radiant/Dire Victory"). Not fetched or shown yet: skill builds,
+purchase logs, graphs (these need parsed matches) and the backpack. The client takes an injectable transport, so core
 tests decode saved OpenDota responses from `Fixtures/` instead of hitting the
 network.
 
@@ -56,6 +69,32 @@ Heroes live in the app's SwiftData store and are the base later features
   strength red, agility green, intelligence blue, universal purple. Show a
   hero with `HeroName`, which applies it.
 
+## Game data
+
+`HighgroundCore.GameData` is an immutable, in-memory snapshot of the
+reference data screens look things up in. Today it holds items (`Item`: id,
+key, name, cost, quality, components, icon path), game modes, lobby types and
+patches. The full plan, including what moves here next (heroes, abilities,
+rank medals), is in [game-data-plan.md](game-data-plan.md).
+
+- **Files:** `HighgroundCore/Sources/HighgroundCore/Resources/GameData/`,
+  shipped as a package resource and read with `Bundle.module`.
+  `items.json`, `game_mode.json`, `lobby_type.json` and `patch.json` keep
+  OpenDota's shape minus unused fields. `manifest.json` records the patch,
+  dotaconstants version, update date and format version.
+  `gameModeNames.json` is our own table for keys that don't tidy into a good
+  name (e.g. `game_mode_all_draft` → "All Pick"); other keys are tidied
+  (`game_mode_turbo` → "Turbo").
+- **Loading:** `GameData.bundled` decodes the files once, on first use.
+  Nothing fetches. Lookups for unknown ids return `nil` and screens show a
+  placeholder ("#123" on an item icon, "Mode #45"). Item slot id 0 means empty.
+- **Updating:** `scripts/update-game-data.sh` (curl + jq) downloads the
+  constants, trims them and writes the manifest. Run it after each patch,
+  run `swift test`, commit.
+- **Tests:** `GameDataTests` decodes trimmed copies in
+  `Fixtures/constants/` and checks that the real bundle loads.
+- **Icons** load from the Steam CDN at `Item.imageURL`, like hero portraits.
+
 ## Folders
 
 | Path | What |
@@ -66,4 +105,6 @@ Heroes live in the app's SwiftData store and are the base later features
 | `Highground/Theme` | Colours and shared styling (incl. attribute colours, `HeroName`) |
 | `HighgroundTests` | App-level tests (Swift Testing) |
 | `HighgroundCore` | The pure-Swift package and its tests |
+| `HighgroundCore/Sources/HighgroundCore/Resources/GameData` | Bundled game data JSON |
+| `scripts` | `update-game-data.sh` |
 | `docs` | Specs shared with the Android port |

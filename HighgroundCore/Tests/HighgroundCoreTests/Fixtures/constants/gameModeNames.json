@@ -1,0 +1,7 @@
+{
+  "_comment": "Highground's own display names for OpenDota keys that don't tidy well. Not touched by scripts/update-game-data.sh; review each major patch.",
+  "game_mode_all_draft": "All Pick",
+  "game_mode_unknown": "Unknown mode",
+  "lobby_type_normal": "Unranked",
+  "lobby_type_ranked": "Ranked"
+}

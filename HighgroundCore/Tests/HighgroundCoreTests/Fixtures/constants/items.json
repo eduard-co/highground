@@ -1,0 +1,65 @@
+{
+  "black_king_bar": {
+    "components": [
+      "mithril_hammer",
+      "ogre_axe"
+    ],
+    "cost": 4050,
+    "dname": "Black King Bar",
+    "id": 116,
+    "img": "/apps/dota2/images/dota_react/items/black_king_bar.png",
+    "qual": "epic"
+  },
+  "desolator": {
+    "components": [
+      "mithril_hammer",
+      "mithril_hammer",
+      "blight_stone"
+    ],
+    "cost": 3500,
+    "dname": "Desolator",
+    "id": 168,
+    "img": "/apps/dota2/images/dota_react/items/desolator.png",
+    "qual": "artifact"
+  },
+  "enhancement_alert": {
+    "components": null,
+    "cost": 0,
+    "dname": "Alert",
+    "id": 1584,
+    "img": "/apps/dota2/images/dota_react/items/enhancement_alert.png",
+    "qual": null
+  },
+  "imp_claw": {
+    "components": null,
+    "cost": 0,
+    "dname": "Imp Claw",
+    "id": 334,
+    "img": "/apps/dota2/images/dota_react/items/imp_claw.png",
+    "qual": null
+  },
+  "mithril_hammer": {
+    "components": null,
+    "cost": 1600,
+    "dname": "Mithril Hammer",
+    "id": 8,
+    "img": "/apps/dota2/images/dota_react/items/mithril_hammer.png",
+    "qual": "component"
+  },
+  "ogre_axe": {
+    "components": null,
+    "cost": 1000,
+    "dname": "Ogre Axe",
+    "id": 21,
+    "img": "/apps/dota2/images/dota_react/items/ogre_axe.png",
+    "qual": "component"
+  },
+  "recipe_black_king_bar": {
+    "components": null,
+    "cost": 1450,
+    "dname": "Black King Bar Recipe",
+    "id": 115,
+    "img": "/apps/dota2/images/dota_react/items/recipe.png",
+    "qual": null
+  }
+}

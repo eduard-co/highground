@@ -1,0 +1,82 @@
+{
+  "0": {
+    "balanced": true,
+    "id": 0,
+    "name": "lobby_type_normal"
+  },
+  "1": {
+    "balanced": true,
+    "id": 1,
+    "name": "lobby_type_practice"
+  },
+  "10": {
+    "balanced": true,
+    "id": 10,
+    "name": "lobby_type_local_bots"
+  },
+  "11": {
+    "balanced": true,
+    "id": 11,
+    "name": "lobby_type_spectator"
+  },
+  "12": {
+    "balanced": false,
+    "id": 12,
+    "name": "lobby_type_event"
+  },
+  "13": {
+    "balanced": true,
+    "id": 13,
+    "name": "lobby_type_gauntlet"
+  },
+  "14": {
+    "balanced": false,
+    "id": 14,
+    "name": "lobby_type_new_player"
+  },
+  "15": {
+    "balanced": false,
+    "id": 15,
+    "name": "lobby_type_featured"
+  },
+  "2": {
+    "balanced": true,
+    "id": 2,
+    "name": "lobby_type_tournament"
+  },
+  "3": {
+    "balanced": false,
+    "id": 3,
+    "name": "lobby_type_tutorial"
+  },
+  "4": {
+    "balanced": false,
+    "id": 4,
+    "name": "lobby_type_coop_bots"
+  },
+  "5": {
+    "balanced": true,
+    "id": 5,
+    "name": "lobby_type_ranked_team_mm"
+  },
+  "6": {
+    "balanced": true,
+    "id": 6,
+    "name": "lobby_type_ranked_solo_mm"
+  },
+  "7": {
+    "balanced": true,
+    "id": 7,
+    "name": "lobby_type_ranked"
+  },
+  "8": {
+    "balanced": false,
+    "id": 8,
+    "name": "lobby_type_1v1_mid"
+  },
+  "9": {
+    "balanced": true,
+    "id": 9,
+    "name": "lobby_type_battle_cup"
+  }
+}

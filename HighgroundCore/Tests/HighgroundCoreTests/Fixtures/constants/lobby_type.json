@@ -1,0 +1,12 @@
+{
+  "0": {
+    "balanced": true,
+    "id": 0,
+    "name": "lobby_type_normal"
+  },
+  "7": {
+    "balanced": true,
+    "id": 7,
+    "name": "lobby_type_ranked"
+  }
+}

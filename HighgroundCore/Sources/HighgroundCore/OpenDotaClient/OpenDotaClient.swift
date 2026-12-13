@@ -48,6 +48,12 @@ public struct OpenDotaClient: Sendable {
         return dtos.map(\.match)
     }
 
+    /// `GET /matches/{match_id}`: both teams and every player.
+    public func match(id: Int64) async throws -> MatchDetail {
+        let dto: MatchDetailDTO = try await get("matches/\(id)")
+        return dto.match
+    }
+
     /// `GET /constants/heroes`, keyed by hero id.
     public func heroes() async throws -> [Int: Hero] {
         let dtos: [String: HeroDTO] = try await get("constants/heroes")
@@ -122,6 +128,90 @@ struct RecentMatchDTO: Decodable {
             goldPerMinute: gold_per_min,
             xpPerMinute: xp_per_min,
             lastHits: last_hits
+        )
+    }
+}
+
+struct MatchDetailDTO: Decodable {
+    struct PlayerDTO: Decodable {
+        let player_slot: Int
+        let account_id: Int64?
+        let personaname: String?
+        let rank_tier: Int?
+        let hero_id: Int
+        let level: Int?
+        let kills: Int?
+        let deaths: Int?
+        let assists: Int?
+        let last_hits: Int?
+        let denies: Int?
+        let net_worth: Int?
+        let gold_per_min: Int?
+        let xp_per_min: Int?
+        let hero_damage: Int?
+        let tower_damage: Int?
+        let hero_healing: Int?
+        let item_0, item_1, item_2, item_3, item_4, item_5: Int?
+        let backpack_0, backpack_1, backpack_2: Int?
+        let item_neutral: Int?
+        let item_neutral2: Int?
+        let aghanims_scepter: Int?
+        let aghanims_shard: Int?
+
+        var player: MatchPlayer {
+            MatchPlayer(
+                slot: player_slot,
+                accountID: account_id,
+                personaName: personaname,
+                rankTier: rank_tier,
+                heroID: hero_id,
+                level: level,
+                kills: kills ?? 0,
+                deaths: deaths ?? 0,
+                assists: assists ?? 0,
+                lastHits: last_hits,
+                denies: denies,
+                netWorth: net_worth,
+                goldPerMinute: gold_per_min,
+                xpPerMinute: xp_per_min,
+                heroDamage: hero_damage,
+                towerDamage: tower_damage,
+                heroHealing: hero_healing,
+                items: [item_0, item_1, item_2, item_3, item_4, item_5].map { $0 ?? 0 },
+                backpack: [backpack_0, backpack_1, backpack_2].map { $0 ?? 0 },
+                neutralItem: item_neutral ?? 0,
+                neutralEnchantment: item_neutral2 ?? 0,
+                hasScepter: (aghanims_scepter ?? 0) > 0,
+                hasShard: (aghanims_shard ?? 0) > 0
+            )
+        }
+    }
+
+    let match_id: Int64
+    let radiant_win: Bool?
+    let radiant_score: Int?
+    let dire_score: Int?
+    let duration: Int?
+    let start_time: TimeInterval?
+    let game_mode: Int?
+    let lobby_type: Int?
+    let patch: Int?
+    let region: Int?
+    let players: [PlayerDTO]
+
+    var match: MatchDetail {
+        MatchDetail(
+            id: match_id,
+            radiantWin: radiant_win,
+            radiantScore: radiant_score ?? 0,
+            direScore: dire_score ?? 0,
+            duration: duration ?? 0,
+            startTime: start_time.map(Date.init(timeIntervalSince1970:)) ?? .distantPast,
+            gameModeID: game_mode ?? 0,
+            lobbyTypeID: lobby_type ?? 0,
+            patchID: patch,
+            regionID: region,
+            players: players.map(\.player)
         )
     }
 }

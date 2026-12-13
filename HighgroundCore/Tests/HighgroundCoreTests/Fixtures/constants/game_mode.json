@@ -1,0 +1,22 @@
+{
+  "0": {
+    "balanced": true,
+    "id": 0,
+    "name": "game_mode_unknown"
+  },
+  "1": {
+    "balanced": true,
+    "id": 1,
+    "name": "game_mode_all_pick"
+  },
+  "22": {
+    "balanced": true,
+    "id": 22,
+    "name": "game_mode_all_draft"
+  },
+  "23": {
+    "balanced": false,
+    "id": 23,
+    "name": "game_mode_turbo"
+  }
+}
