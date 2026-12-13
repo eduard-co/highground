@@ -65,6 +65,20 @@ Personal tool first; product decision later. Android is a separate, later port.
 - Use guided generation (structured output) so every review has the same shape:
   strengths, mistakes, 3 action items.
 
+### Devices without Apple Intelligence (decided 2026-12-13, not built yet)
+
+AI features are simply hidden on iPhones that can't run Apple Intelligence.
+- Gate on `SystemLanguageModel.default.availability`, in one place.
+- **Device not eligible** → hide the AI features entirely (Coach tab, match
+  summaries, "Analyse match" button). No error, no upsell.
+- **Eligible but Apple Intelligence is turned off, or the model is still
+  downloading** → don't hide; show a short hint (turn it on in Settings / try
+  again shortly).
+- Everything non-AI (matches, heroes, stats, benchmarks, trends) works on
+  every device.
+- Later option: a Claude-backed `Coach` (the protocol is already swappable)
+  as an opt-in fallback on non-eligible devices.
+
 ---
 
 ## 3. Architecture (built for a later Android port)
