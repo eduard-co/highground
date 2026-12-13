@@ -2,14 +2,15 @@
 
 Status: plan, not implemented (except heroes, see "What exists today").
 Written 2026-12-13, against dotaconstants 10.10.0 (published 2026-12-10,
-current patch 7.42, OpenDota patch id 61).
+current patch 7.42, OpenDota patch id 61). Updated 2026-12-13 with Eduard's
+decision: **game data ships inside the app only**, updated by hand each patch.
 
 This is the plan for the reference database inside Highground: the static
 and semi-static Dota 2 data (heroes, items, abilities, talents, facets, game
 modes, patches and so on) that match screens, the stats engine, benchmarks,
 trends and the coach all look things up in. It covers where the data comes
-from, how it is modelled in `HighgroundCore`, how the app stores it, how it is
-versioned and refreshed, and in what order to build it.
+from, how it is modelled in `HighgroundCore`, how it ships with the app, how
+it is updated each patch, and in what order to build it.
 
 Per-match and per-player data (matches, player profiles, parsed logs) is a
 separate store. It only *references* this data by id or key, see section 5.
@@ -22,22 +23,28 @@ separate store. It only *references* this data by id or key, see section 5.
    (`hero_id`, `item_0`, `game_mode`, ability ids) and string keys
    (`purchase_log` item names). Stored matches keep the raw ids. Names, costs
    and icons are always resolved through the game data at read time, so a
-   refresh fixes every screen and no match needs rewriting.
+   game data update fixes every screen and no match needs rewriting.
 2. **Data, not code.** Nothing Valve can change in a patch is a Swift literal.
    The only hand-written tables are ones Valve hasn't changed in years (rank
    medal names) and Highground's own judgements (e.g. "this item is a support
    item"), and both live in JSON files, not in code.
 3. **Core owns the shapes, the app owns the storage.** `HighgroundCore` defines
    plain value types, decoders for the dotaconstants JSON shape, and a single
-   immutable `GameData` snapshot with lookup functions. The app stores it in
-   SwiftData and hands a `GameData` to the stats engine. The Kotlin port
+   immutable `GameData` snapshot with lookup functions. The app loads it from
+   the bundled files and hands a `GameData` to the stats engine. The Kotlin port
    reuses the same JSON, the same decoders (translated) and the same fixtures.
 4. **One snapshot per calculation.** The stats engine takes a `GameData` value
    as an argument. It never fetches, so every calculation is reproducible from
    fixtures.
-5. **Never lose working data.** A failed or partial refresh keeps the previous
-   data. The new snapshot replaces the old one only once every catalog it
-   needs has decoded.
+5. **Bundled only, no runtime dependency.** Game data ships in the app and is
+   never downloaded at runtime (Eduard, 2026-12-13). The app works with
+   OpenDota's constants service down. Only match and player data come from
+   OpenDota at runtime. Patches land every few weeks, so the update is a
+   manual step: run a script, check the summary, commit, ship a build
+   (section 7).
+6. **One seam for a later server.** Loading goes through a `GameDataSource`
+   protocol, so a self-hosted data server (a maybe-later, if the app makes
+   money) can replace the bundle without touching anything else (7.4).
 
 ---
 
@@ -57,22 +64,28 @@ Built by the hero-database work (2026-12-13), and this plan builds on it:
   upserts by id and deletes heroes OpenDota stopped listing.
 - `Item` exists in Core as a stub (`id`, `name`).
 
-The pattern (Core value type → DTO in `OpenDotaClient` → `@Model` record with
-scalar indexed fields + JSON blob for nested data → `@Observable` catalog →
-`CatalogSyncState` row) is the template for every other catalog below.
+The Core `Hero` model, its attribute grouping and colours, and the Heroes tab
+stay as they are. What changes with the bundled-only decision is where heroes
+come from: when phase G1 is built, `HeroCatalog` stops downloading
+`/constants/heroes` daily and reads heroes from the bundled game data instead.
+`HeroRecord` and `CatalogSyncState` are then no longer needed for game data
+(section 6); the daily-refresh and format-version logic go away with them.
 
 ---
 
 ## 3. Sources
 
+All sources below are read **at update time by the script** (section 7), on
+Eduard's Mac, never by the app at runtime.
+
 ### 3.1 OpenDota constants (primary)
 
 `GET https://api.opendota.com/api/constants/{resource}` serves the files of the
 [`odota/dotaconstants`](https://github.com/odota/dotaconstants) package
-(`build/*.json`). No key, counts against the normal rate limit. The package is
-also on npm (`dotaconstants`), which is a handy way to pull a full snapshot
-for bundling and fixtures, and its version number is a cheap "did anything
-change" signal (see 7.2).
+(`build/*.json`). No key, counts against the normal rate limit. The same files
+are on npm (`dotaconstants`, version 10.10.0 as of 2026-12-10), which is the
+fallback if the API is down when updating, and whose version number shows
+whether anything changed since the last update.
 
 Resources and their shape as of 10.10.0:
 
@@ -111,8 +124,10 @@ Not in dotaconstants, so handled elsewhere:
 
 ### 3.2 OpenDota aggregates (semi-static)
 
-These change continuously rather than per patch, so they're cached with a
-shorter lifetime and kept apart from constants:
+These change continuously rather than per patch. Under the bundled-only
+decision they're snapshotted by the same update script each patch (128
+benchmark calls, throttled, take a few minutes), so they age by a few weeks
+at most between updates. Which of them to use is decision 2.
 
 | Endpoint | What | Use |
 |---|---|---|
@@ -225,12 +240,13 @@ public struct GameData: Sendable {
 }
 ```
 
-Each catalog can be missing (e.g. abilities not downloaded yet). Lookups
+Each catalog can be missing (e.g. abilities before phase G2 bundles them). Lookups
 return `nil` and callers show a placeholder ("Hero #138") rather than failing.
 
 Decoders for each dotaconstants file live in Core (`GameData/Decoding/`),
-taking `Data` and returning entities. `OpenDotaClient` gains one generic
-`constants(_ resource: String) -> Data` call plus typed wrappers. Keeping the
+taking `Data` and returning entities. The app never calls `/constants` at
+runtime; `OpenDotaClient.heroes()` stays only as long as `HeroCatalog` uses it
+(until G1). Keeping the
 decoders in Core means the app, the tests and the Kotlin port all read the
 same raw JSON the same way.
 
@@ -247,7 +263,7 @@ keys so they survive id changes:
   **boots**. Needed for "gold spent on support items" and "core item timings".
   `qual` and cost get most of the way; the file holds the exceptions.
 
-These are reviewed each major patch (a checklist item, see 7.4).
+These are reviewed in each per-patch update (section 7.2, step 4).
 
 ---
 
@@ -273,114 +289,103 @@ Rules for the match store (built in the data phase, weeks 2–3):
   resolved names, costs or images on a match.
 - Store `patchID` on every match (from `patch`, or derived from `start_time`
   when only the summary is available). Trends and benchmarks split on it.
-- When a match references an id the game data doesn't have (new hero or item
-  the day a patch lands), trigger a forced refresh of that catalog and show a
-  placeholder meanwhile.
+- When a match references an id the bundled data doesn't have (a new hero or
+  item between a patch and the next app build), show a placeholder ("Hero
+  #138") and, when the match's patch is newer than the bundled one, a small
+  "game data is out of date" note. It's a reminder to run the update, not an
+  error.
 
 ---
 
-## 6. App storage (SwiftData)
+## 6. Where the data lives
 
-Two kinds of storage, following the hero pattern where it pays off:
+**In the repo, as JSON.** The bundled files go in `HighgroundCore` as package
+resources (`Sources/HighgroundCore/Resources/GameData/`), loaded with
+`Bundle.module`, which is Foundation-only and fine for the Kotlin rule. One
+copy then serves the app, the Core tests and, by copying the folder, the
+Android port.
 
-**Records for catalogs the UI browses and searches.** `HeroRecord` (exists)
-and a new `ItemRecord` (unique `id`, unique `key`, indexed `qualityRaw`,
-`name`, `cost`, `components` as `[String]`, nested details as a JSON blob).
-Abilities could follow later if an ability browser is wanted.
-
-**Raw payloads for everything else.** One generic model:
-
-```swift
-@Model final class CatalogPayload {
-    @Attribute(.unique) var catalog: String   // "abilities", "hero_abilities", "game_mode"…
-    @Attribute(.externalStorage) var json: Data   // the response body as received
-}
+```
+Resources/GameData/
+  manifest.json          source versions, patch, generated date, format version
+  heroes.json  items.json  item_ids.json  hero_abilities.json
+  abilities.json  ability_ids.json  aghs_desc.json
+  game_mode.json  lobby_type.json  region.json  cluster.json
+  patch.json  permanent_buffs.json  xp_level.json
+  benchmarks.json  hero_stats.json       (G3, per decision 2)
+  patchnotes.json                        (G4, recent patches only)
+  rankMedals.json  gameModeNames.json  itemCategories.json   (ours, hand-edited)
 ```
 
-Abilities (2 MB), hero kits, patches and the small lookup tables are only
-ever needed whole, in memory, by the snapshot. Storing the body as received
-means no per-field schema to migrate, and Core's decoders do the work. This
-also makes "format version" bumps for these catalogs free: the stored JSON is
-re-decoded rather than re-downloaded.
+The script trims what we never read (ability lore, item lore, old patch
+notes), so `abilities.json` drops well under its 2 MB raw size. The files keep
+dotaconstants' shape apart from removed fields, so the decoders and the
+fixtures don't care whether a file came from the bundle or the API.
 
-**Sync state.** Generalise the existing `CatalogSyncState` (one row per
-catalog) with two fields: `sourceVersion` (dotaconstants version or patch
-name the data came from) and `etag` (if OpenDota sends one). Adding optional
-fields is a lightweight SwiftData migration.
+**In memory at runtime.** `GameData.bundled()` decodes the files once at
+launch, off the main thread, into the immutable snapshot (section 4.3). An
+`@Observable` `GameDataStore` in the app holds it and puts it in the
+environment; `HeroCatalog` becomes a thin view over it (heroes grouped by
+attribute, search), and an `ItemCatalog` does the same for items. The data
+is read-only and a few MB, so there's no reason to copy it into SwiftData.
 
-**One entry point.** A `GameDataStore` (`@Observable`, app target) owns the
-catalogs (`HeroCatalog` stays as is and becomes one of them), runs refreshes,
-and publishes the current `GameData` snapshot. Views keep using
-`HeroCatalog` / an `ItemCatalog` from the environment; the stats engine and
-coach take `gameDataStore.snapshot`.
-
-**Separate store files.** Put game data in its own SwiftData configuration
-(`GameData.store`) and match/player data in another (`Highground.store`).
-Game data can always be re-downloaded, so its store keeps today's "delete and
-rebuild if it won't open" behaviour from `HighgroundApp.makeContainer()`.
-Match data can't always be re-fetched cheaply (parse requests, rate limits),
-so its store gets a real migration plan. This resolves the comment in
-`makeContainer()` before the match store exists.
+**SwiftData is for match and player data only.** Once game data leaves
+SwiftData, `HeroRecord` and `CatalogSyncState` can be removed, and the store
+holds only data that can't be re-created for free (fetched matches, parse
+results). So `HighgroundApp.makeContainer()`'s "delete and rebuild" fallback
+should become a real SwiftData migration plan at the same time as the match
+store is added.
 
 ---
 
-## 7. Versioning and refresh
+## 7. Versioning and updating
 
-### 7.1 Three kinds of version
+### 7.1 Versions
 
-1. **Format version** (per catalog, ours): bumped when our model or decoder
-   changes. Exists today in `CatalogSyncState`.
-2. **Source version**: which patch / dotaconstants release the data reflects.
-   Shown in Settings ("Game data: 7.42a, updated 2 days ago").
-3. **Patch id on each match**, so results can be grouped per patch.
+1. **Game data version**: `manifest.json` records the dotaconstants version,
+   the newest patch including letter patches (e.g. `7.42a`, read from the
+   newest `patchnotes` key), the date the script ran, and a `formatVersion`
+   that's bumped when our trimming or file layout changes. Settings shows it
+   ("Game data: 7.42a, 13 Dec 2026").
+2. **Patch id on each match**, so stats and trends split per patch and the
+   app can tell when a match is newer than the bundled data (section 5).
 
-### 7.2 When to refresh
+### 7.2 The per-patch update (manual, every few weeks)
 
-| Catalog group | Trigger |
-|---|---|
-| Heroes, items, item ids, game modes, lobby types, regions, buffs, xp | daily check, as `HeroCatalog` does today (all small) |
-| Abilities, ability ids, hero kits, aghs | when the patch changes, plus a weekly re-download to catch letter patches |
-| Patch list | daily (5 KB); a new entry triggers a refresh of everything |
-| Patch notes | when the patch changes, and only once phase G4 exists |
-| Benchmarks, heroStats | per hero on first use, then weekly |
-| Any catalog | immediately when a match references an unknown id |
-| All | pull-to-refresh in Settings → Game data |
+One script, `scripts/update-game-data.sh` (or a small Swift command in the
+package), run on the Mac when a patch drops:
 
-Letter patches (7.42a, 7.42b) change items and abilities but don't appear in
-`/constants/patch`. Options for spotting them, cheapest first: the weekly
-re-download above (recommended to start); conditional requests if OpenDota
-returns `ETag`s (check when building); or the npm registry's
-`dotaconstants/latest` version as the change signal (one more host).
+1. Download each constants resource from OpenDota (`/constants/{name}`),
+   falling back to the `dotaconstants` npm package if the API is down.
+2. From G3: download benchmarks for every hero and `heroStats`, throttled to
+   stay under ~60 requests/minute.
+3. Trim unused fields, write the files and `manifest.json`.
+4. Print a summary of what changed: new or removed heroes and items, item
+   cost changes, new items missing from `itemCategories.json`, new facets.
+5. Run `swift test --package-path HighgroundCore`. Golden fixtures that use
+   their own trimmed copies keep passing; a test that decodes the full
+   bundle catches shape changes from dotaconstants.
 
-### 7.3 Order and atomicity
+Then: review the summary, update `itemCategories.json` if needed, commit,
+and ship a build (TestFlight for now). Letter patches (7.42a) are worth an
+update too, since they change item and ability numbers; the patch list
+doesn't show them but `patchnotes` and the npm version do.
 
-Refresh catalogs independently and in parallel (rate limit: ~60/min, so
-one call each is fine). Each catalog saves only when its payload decodes.
-The `GameData` snapshot is rebuilt after a refresh round, from whatever is
-stored. Hero kit / ability mismatches across catalogs (one refreshed, one
-failed) degrade to `nil` lookups, never crashes.
+### 7.3 Between updates
 
-### 7.4 Each major patch (manual checklist)
+Nothing fetches. New heroes or items from a patch that isn't bundled yet show
+as placeholders (section 5). Stats that depend on costs or benchmarks use the
+bundled numbers until the next update, which is acceptable for a few weeks.
 
-- Glance at the item categories file for new support items.
-- Re-run the golden fixtures with fresh constants; refresh fixtures if a
-  calculation legitimately changed (e.g. an item's cost).
-- Update the bundled snapshot (7.5).
+### 7.4 Later: our own data server
 
-### 7.5 Bundled vs fetched
-
-Recommended: **bundle a snapshot, then fetch.** Ship the dotaconstants files
-the app uses (heroes, items, item ids, hero kits, ability ids, abilities,
-game modes, lobby types, regions, clusters, patches, buffs, xp; about 3 MB
-uncompressed) as app resources. On first launch they seed the store, so match
-screens work offline and before the first download. Fetched data always
-replaces them. A script (`scripts/update-game-data.sh`) pulls the latest
-dotaconstants from npm into the bundle and the test fixtures in one go.
-
-This sits fine with "never hard-coded": the snapshot is data that gets
-replaced, not literals the code depends on. The alternative, fetch-only, is
-what exists today for heroes; it's simpler but shows "No heroes yet" until the
-first download succeeds.
+If the app makes money and manual builds per patch become a burden, a small
+server can host the same folder (same files, same `manifest.json`). The app
+then gets a `RemoteGameDataSource` that checks the server's manifest, downloads
+newer files, and falls back to the bundle. Because the format and the
+`GameDataSource` seam are already there, that's an addition, not a redesign.
+The same server would also be where API keys live if the app goes public
+(PLAN.md decision gate).
 
 ---
 
@@ -417,15 +422,17 @@ to the cloud model for weekly reviews.
 
 Phase numbers are for this plan; they slot into PLAN.md's roadmap as noted.
 
-**G0: Heroes** (in progress, separate thread). Hero model, store, Heroes tab.
+**G0: Heroes** (done 2026-12-13). Hero model, SwiftData store with daily OpenDota refresh, Heroes tab. The refresh moves to bundled data in G1.
 
 **G1: Match essentials** (PLAN weeks 2–3, with the match store)
 - Core: full `Item`, `GameModeInfo`, `LobbyTypeInfo`, `Region`, `Patch`,
   `PermanentBuff`, `RankMedal`; decoders; `GameData` snapshot with the G1
   catalogs; `rankMedals.json`, `gameModeNames.json`.
-- App: `ItemRecord` + `ItemCatalog`; `CatalogPayload`; extended
-  `CatalogSyncState`; `GameDataStore`; split store files.
-- Bundled snapshot + update script (if decision 1 is "bundle").
+- Bundled data folder, `manifest.json`, `GameDataSource` + `GameData.bundled()`,
+  and the update script (steps 1, 3–5).
+- App: `GameDataStore`; `HeroCatalog` reads from the bundle instead of
+  downloading daily; remove `HeroRecord`/`CatalogSyncState`; `ItemCatalog`.
+  SwiftData migration plan arrives with the match store.
 - Fixtures: trimmed copies of each constants file.
 
 **G2: Builds** (PLAN weeks 2–3, match detail)
@@ -436,17 +443,17 @@ Phase numbers are for this plan; they slot into PLAN.md's roadmap as noted.
 
 **G3: Stats inputs** (PLAN weeks 4–5)
 - `itemCategories.json`; `buildCost`, `level(forXP:)`, item timing helpers.
-- Benchmarks client + cache (`BenchmarkRecord` per hero, weekly), `heroStats`.
+- Benchmarks and `heroStats` added to the update script and bundle (step 2).
 - Golden fixtures for every calculation that touches game data.
 
 **G4: Coach context** (PLAN weeks 6–7)
-- Patch notes: download once per patch, keep only lines for heroes and items
-  Eduard plays, feed to weekly reviews ("Lion's Finger damage was reduced
+- Patch notes: bundle the last few patches' notes, and feed the lines for the
+  heroes and items in the reviewed matches to weekly reviews ("Lion's Finger damage was reduced
   in 7.42a").
 
 **Not planned:** chat wheel, lore, countries, order types, player colours,
 skillshots, neutral creep abilities. Easy to add later through
-`CatalogPayload` if a feature wants them.
+the update script if a feature wants them.
 
 ---
 
@@ -466,20 +473,24 @@ skillshots, neutral creep abilities. Easy to add later through
 
 ---
 
-## 11. Decisions needed
+## 11. Decisions
 
-1. **Bundle a snapshot or fetch only?** Recommended: bundle (section 7.5).
-2. **Benchmark source for the stats engine.** Recommended: OpenDota
+1. **Bundle or fetch? Decided 2026-12-13:** bundle only, update by hand each
+   patch; maybe our own data server later if the app makes money.
+2. **Benchmark source for the stats engine.** Open. Recommended: OpenDota
    `/benchmarks` plus Eduard's own history (and own history first for Turbo),
    with STRATZ only if that proves too coarse.
-3. **Historical accuracy.** Old matches will show current-patch item names
-   and costs. Recommended: accept it, and split stats by patch instead of
-   keeping old constants.
+3. **Historical accuracy.** Open. Old matches will show current-patch item
+   names and costs. Recommended: accept it, and split stats by patch instead of
+   keeping old game data.
 
 ## 12. Risks
 
-- OpenDota constants occasionally lag a patch by a day or two. The
-  unknown-id refresh and placeholders cover it.
+- Game data is only as fresh as the last build. Forgetting an update leaves
+  placeholders for new heroes and items and stale costs; the "out of date"
+  note on newer matches is the reminder.
+- OpenDota constants occasionally lag a patch by a day or two, so run the
+  update a couple of days after a patch, or again after a letter patch.
 - dotaconstants shapes drift (the neutral item `tier` field is already gone).
   Decoders treat every field as optional and the fixtures catch changes.
 - Valve asset terms for item and ability icons, same as hero portraits
