@@ -1,0 +1,10 @@
+COLOUR KEY,,,Result  Win · Loss      Rating shades from red (low) to green (high).,,,,,,,
+MATCH,,,OUTCOME,SCORE,,STORY,BUILD,ACTION,SOURCE,
+Date,Match,Hero,Result,Rating,Kill participation,What happened,Items,Next match,Data,Season
+8 Oct 2025,8500561993,Necrophos,Win,7.0,40%,"Won 42–10 on kills in 24:47. You had 6 kills, 4 deaths and 11 assists (40% kill participation).",No item data (replay not parsed),Backfilled without a written review.,Exact OpenDota figures 31 Oct 2026 • rating from scoring rule • replay not parsed,Autumn 2025
+8 Oct 2025,8500580677,Leshrac,Loss,3.5,50%,"Lost 24–43 on kills in 25:34. You had 4 kills, 11 deaths and 8 assists.",No item data (replay not parsed),Backfilled without a written review.,Exact OpenDota figures 31 Oct 2026 • rating from scoring rule • replay not parsed,Autumn 2025
+14 Dec 2025,8604117112,Lich,Win,8.0,56%,"Won 48–34 on kills in 29:58. The team led by 2,578 gold at 5:00.",Magic Wand 0:09 → Aether Lens 4:37,"Item review: an example generated item review. These are recommendations.",Parsed data read 10 Dec 2026 • exact OpenDota totals,Winter 2025
+3 Oct 2026,9027664217,Razor,Loss,4.0,64%,"Sample written review, with a comma and ""quotes"".
+Second line of the same note.",Power Treads 5:33 → Satanic 17:19,Sample written advice for the next match.,Prior parsed review • totals may be rounded,Autumn 2026
+3 Oct 2026,9027895376,Drow Ranger,Loss,,50%,Another sample written review.,Power Treads 4:58,,Prior parsed review • totals may be rounded,Autumn 2026
+,,,,,,,,,,

@@ -2,7 +2,7 @@
 
 - id: 003
 - title: Import the Google Sheets tracker history (Debug builds only)
-- status: todo
+- status: done
 - depends_on: [002]
 - touches: [HighgroundCore/Sources/HighgroundCore/ (importer), HighgroundCore/Tests/ (fixtures), Highground/Features/Settings/ (Debug-only button), scripts/ (export helper, if used)]
 - created: 2026-12-13
@@ -52,3 +52,39 @@ those matches back to October 2025.
 ## Notes
 - Needs task 002's models. If the OpenDota pacing (caching-plan C4) isn't built,
   the backfill can be its own follow-up task.
+
+### Done 2026-12-13
+
+- **Core** (`HighgroundCore/Sources/HighgroundCore/TrackerImport/`, all
+  `#if DEBUG`): `CSV` reader (quotes, commas, line breaks), `TrackerImport`
+  (finds each table by its header row, so the title rows Google exports above
+  it don't matter; reads Review Notes, MMR + reference values, Conduct Hub,
+  Seasons; Turbo/Ranked from the file name), `TrackerImporter` (idempotent:
+  annotations by account × match, MMR by date + label, conduct by window end
+  + date; `.manual` records never overwritten), `TrackerBackfill` (one
+  `/players/{id}/matches` call for summaries, then details one at a time every
+  1.5 s, back-off 60/120/300 s on HTTP 429, resumable from the store),
+  `TrackerParity` (games/wins per tracker and season vs the sheet rows and
+  Seasons tab, plus per-match result/hero differences).
+  `OpenDotaClient.playerMatches(accountID:days:)` added (not Debug-only;
+  C2's gap fill can use it).
+- **App:** `Highground/Features/Settings/TrackerImportView.swift`
+  (`#if DEBUG`), linked from Settings → Debug. Picks the CSVs, imports,
+  keeps a copy of the parsed files in Application Support/TrackerImport so
+  the backfill and parity survive relaunches.
+- **Sheet layout checked** read-only via the Sheets connector: Turbo Review
+  Notes has 782 rows; 178 carry a personal rating, 480 + 122 are rule-rated
+  backfills, 171 parsed rows have generated text, 10 "Prior parsed review"
+  rows have written text. All 43 Ranked rows have written text.
+- **Tests:** 13 new on anonymised fixtures (`Fixtures/tracker/`); 53 pass.
+  Built Debug (iOS Simulator, macOS) and Release; the Release app has no
+  TrackerImport/TrackerBackfill/TrackerParity symbols or strings.
+- **Not run:** the real import and backfill (needs Eduard's CSV exports and a
+  Debug run, which threads don't do). Season parity is therefore only proven
+  on fixtures until Eduard runs it.
+- **To run it:** in each tracker, File → Download → Comma-separated values
+  for Review Notes, Conduct Hub and Seasons (plus MMR in Ranked); keep the
+  file names Google gives. Settings → Debug → Import tracker history →
+  choose all files → Fetch match list → Fetch match details (~20 min).
+- Highlights tab (pinned matches, "why it stood out") is not imported; the
+  design lists it as computed + optional manual pins.

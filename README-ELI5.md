@@ -59,7 +59,13 @@ Five sections:
   agility (green), intelligence (blue) and universal (purple). Those colours
   are used for heroes everywhere in the app. You can search, show only melee
   or ranged heroes, and tap a hero to see its roles and base stats.
-- **Trends, Coach, Settings:** placeholders for now.
+- **Trends, Coach, Settings:** placeholders for now. In the Dev build only,
+  Settings has **Import tracker history**: it reads CSV exports of your two
+  Google Sheets trackers (your own ratings, written reviews, MMR and conduct
+  history), saves them in the app, then downloads every tracked game from
+  OpenDota back to October 2025, slowly enough to stay inside OpenDota's free
+  limits, and checks the totals per season match the sheets. The real build
+  doesn't contain it.
 
 On iPhone the sections are a tab bar at the bottom; on iPad and Mac they're
 a sidebar.

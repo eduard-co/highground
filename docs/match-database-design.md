@@ -403,6 +403,15 @@ One-time, idempotent, Debug-only:
 
 ---
 
+**Built (task 003, Debug only):** `HighgroundCore/Sources/HighgroundCore/TrackerImport/`
+(CSV reader, `TrackerImport` parser, `TrackerImporter`, `TrackerBackfill`,
+`TrackerParity`) and Settings → Debug → Import tracker history. Rules as
+implemented: a rating is personal unless the Data column says "scoring rule";
+"What happened" is skipped when it opens with the generated "Won/Lost N–M"
+line; "Next match" is skipped when it is the backfill placeholder or the
+generated "Item review:" text; manual app edits are never overwritten. The
+whole folder is `#if DEBUG`, so Release builds don't contain it.
+
 ## 8. Build order (fits caching-plan C1–C5)
 
 - **D1 (with C1):** `PlayerMatch` and `StoredMatch` extra fields; `averageRank`

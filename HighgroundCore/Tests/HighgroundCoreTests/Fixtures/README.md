@@ -18,3 +18,8 @@ manifest), in the same shape `scripts/update-game-data.sh` writes.
 `9140669722.match.json`: a parsed match (`version` 22, `od_data.has_parsed`),
 trimmed to the fields the match decoder reads (parsed timelines and logs
 removed; the full response is ~350 KB).
+
+`tracker/`: small anonymised CSV exports in the shape of Eduard's two Google
+Sheets trackers (Review Notes, MMR, Conduct Hub, Seasons), for the Debug-only
+tracker import (task 003). Real match ids and layout, sample text. The real
+exports are never committed.
