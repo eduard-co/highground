@@ -97,6 +97,11 @@ a sidebar.
 
 ## Still open
 
+- **Saving matches on the device** ([plan](docs/caching-plan.md)): each
+  match is saved the first time it's downloaded so OpenDota isn't asked
+  again. Open question: keep your own matches forever (recommended) or
+  delete everything after 30 days.
+
 - **What to compare your games against** ("benchmarks"): OpenDota's numbers,
   your own past games, or both.
 - **Old matches after a patch:** they'll show today's item names and prices;

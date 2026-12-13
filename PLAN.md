@@ -126,7 +126,8 @@ Goal: prove Apple's models give useful Dota advice before building the app.
 - [ ] Manual account ID entry (Steam login later)
 - [ ] Fetch recent matches + match details from OpenDota
 - [ ] Request parsing for unparsed matches, poll until ready
-- [ ] SwiftData storage
+- [ ] SwiftData storage, cache-first: see [docs/caching-plan.md](docs/caching-plan.md)
+      (matches cached on first fetch, refresh rules, rate limits, offline)
 - [ ] Cache hero/item constants
 - [ ] Screens: match list, match detail
 
@@ -198,7 +199,8 @@ Native shell, branded content.
 
 - Quality of Apple's models for nuanced Dota coaching — answered by the Week 1 spike.
 - On-device 4K context is tight — keep prompts lean, compute everything in code.
-- OpenDota rate limits — fine for personal use; revisit if public.
+- OpenDota rate limits — fine for personal use with the cache in
+  [docs/caching-plan.md](docs/caching-plan.md); revisit if public.
 - Patch changes — rely on OpenDota constants, avoid hard-coded game data.
 - Valve IP rules for hero art — check before public launch.
 - Competition (Dotabuff, STRATZ, Dota Plus) — differentiate on coaching, not stats.
