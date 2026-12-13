@@ -126,7 +126,8 @@ Goal: prove Apple's models give useful Dota advice before building the app.
 - [ ] Manual account ID entry (Steam login later)
 - [ ] Fetch recent matches + match details from OpenDota
 - [ ] Request parsing for unparsed matches, poll until ready
-- [ ] SwiftData storage, cache-first: see [docs/caching-plan.md](docs/caching-plan.md)
+- [ ] SwiftData storage, cache-first, history kept forever and synced via the
+      user's iCloud (CloudKit): see [docs/caching-plan.md](docs/caching-plan.md)
       (matches cached on first fetch, refresh rules, rate limits, offline)
 - [ ] Cache hero/item constants
 - [ ] Screens: match list, match detail

@@ -96,13 +96,17 @@ a sidebar.
 - **No Apple Intelligence on a device?** Hide the AI features, keep the rest.
 - **Game data:** packed into the app (data and pictures), updated by hand
   each patch with one script that refreshes everything at once.
+- **Match history (planned, not built yet):** every match is saved the first
+  time it's downloaded, so OpenDota isn't asked again, and kept forever
+  from the day the app is installed. It's stored in your own iCloud, so
+  iPhone, iPad and Mac share one history ([plan](docs/caching-plan.md)).
 
 ## Still open
 
-- **Saving matches on the device** ([plan](docs/caching-plan.md)): each
-  match is saved the first time it's downloaded so OpenDota isn't asked
-  again. Open question: keep your own matches forever (recommended) or
-  delete everything after 30 days.
+- **Saving matches** ([plan](docs/caching-plan.md)): still open is whether
+  to cap how much is stored, whether to download every new match
+  automatically, and whether to fetch games from before the app was
+  installed.
 
 - **What to compare your games against** ("benchmarks"): OpenDota's numbers,
   your own past games, or both.
