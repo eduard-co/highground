@@ -55,27 +55,6 @@ public struct OpenDotaClient: Sendable {
         return dtos.map { $0.playerMatch(accountID: accountID, fetchedAt: fetchedAt) }
     }
 
-    /// `GET /players/{account_id}/matches`: every match of the account (all
-    /// modes, `significant=0`), or those of the last `days` days, as summary
-    /// rows like the recent list's. One call, however many matches.
-    public func playerMatches(accountID: Int64, days: Int? = nil, fetchedAt: Date = .now) async throws -> [PlayerMatch] {
-        var query = [URLQueryItem(name: "significant", value: "0")]
-        if let days { query.append(URLQueryItem(name: "date", value: String(days))) }
-        // A projection replaces OpenDota's default field list, so every field
-        // the row needs is named.
-        query += Self.playerMatchesFields.map { URLQueryItem(name: "project", value: $0) }
-        let data = try await sendRaw("players/\(accountID)/matches", method: "GET", query: query)
-        let dtos = try JSONDecoder().decode([RecentMatchDTO].self, from: data)
-        return dtos.map { $0.playerMatch(accountID: accountID, fetchedAt: fetchedAt) }
-    }
-
-    static let playerMatchesFields = [
-        "match_id", "player_slot", "radiant_win", "hero_id", "start_time", "duration",
-        "game_mode", "lobby_type", "kills", "deaths", "assists", "gold_per_min",
-        "xp_per_min", "last_hits", "hero_damage", "tower_damage", "hero_healing",
-        "leaver_status", "party_size", "average_rank", "version",
-    ]
-
     /// `GET /matches/{match_id}`: both teams and every player.
     public func match(id: Int64) async throws -> MatchDetail {
         try await matchResponse(id: id).detail
@@ -120,10 +99,8 @@ public struct OpenDotaClient: Sendable {
         try JSONDecoder().decode(T.self, from: try await sendRaw(path, method: method))
     }
 
-    private func sendRaw(_ path: String, method: String, query: [URLQueryItem] = []) async throws -> Data {
-        var url = baseURL.appendingPathComponent(path)
-        if !query.isEmpty { url.append(queryItems: query) }
-        var request = URLRequest(url: url)
+    private func sendRaw(_ path: String, method: String) async throws -> Data {
+        var request = URLRequest(url: baseURL.appendingPathComponent(path))
         request.httpMethod = method
         request.setValue("application/json", forHTTPHeaderField: "Accept")
         let (data, response) = try await transport(request)

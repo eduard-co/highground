@@ -5,6 +5,7 @@ import Foundation
 /// are found by account × match (annotations), by date and label (MMR), or by
 /// window end and date (conduct), and updated instead of duplicated. Anything
 /// the user entered in the app (`source == .manual`) is never overwritten.
+/// Match-list rows are added only for matches the store has no row for.
 @MainActor
 public enum TrackerImporter {
     public struct Counts: Sendable, Hashable {
@@ -13,15 +14,19 @@ public enum TrackerImporter {
         public var unchanged = 0
         /// Left alone because the app's copy was entered by hand.
         public var keptManual = 0
+        /// Match rows left alone because the store already had one.
+        public var alreadyStored = 0
 
         public var description: String {
             var parts = ["\(inserted) new", "\(updated) updated", "\(unchanged) unchanged"]
             if keptManual > 0 { parts.append("\(keptManual) kept (edited in the app)") }
+            if alreadyStored > 0 { parts.append("\(alreadyStored) already stored") }
             return parts.joined(separator: ", ")
         }
     }
 
     public struct Report: Sendable, Hashable {
+        public var matches = Counts()
         public var annotations = Counts()
         public var checkpoints = Counts()
         public var conduct = Counts()
@@ -30,6 +35,13 @@ public enum TrackerImporter {
     @discardableResult
     public static func apply(_ data: TrackerImport, to store: any MatchStore, accountID: Int64, now: Date) throws -> Report {
         var report = Report()
+
+        let storedIDs = Set(try store.playerMatches(accountID: accountID, limit: nil).map(\.matchID))
+        let rows = data.playerMatches(accountID: accountID, fetchedAt: now)
+        let newRows = rows.filter { !storedIDs.contains($0.matchID) }
+        try store.save(newRows)
+        report.matches.inserted = newRows.count
+        report.matches.alreadyStored = rows.count - newRows.count
 
         for incoming in data.annotations {
             let existing = try store.annotation(accountID: accountID, matchID: incoming.matchID)

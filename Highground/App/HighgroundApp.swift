@@ -25,7 +25,7 @@ struct HighgroundApp: App {
                 .task { matchRepository.removeDuplicates() }
                 #if DEBUG
                 // Tracker history bundled into Debug builds (task 003).
-                .task { await DebugTrackerSeed.run(repository: matchRepository) }
+                .task { DebugTrackerSeed.run(repository: matchRepository) }
                 #endif
                 .task { await heroCatalog.refresh() }
                 // Dark on every platform (the Info.plist key only covers iOS).

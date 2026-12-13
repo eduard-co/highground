@@ -53,46 +53,63 @@ those matches back to October 2025.
 - Needs task 002's models. If the OpenDota pacing (caching-plan C4) isn't built,
   the backfill can be its own follow-up task.
 
-### Done 2026-12-13, reworked the same day
+### Done 2026-12-13 (reworked three times the same day)
 
-First version (commit 75f8591) put an "Import tracker history" screen in
-Debug Settings that read CSVs you picked. Eduard didn't want a button: the
-data should be files in the project folder, compiled into Debug builds only.
-Reworked:
+1. First version (75f8591): a Debug Settings screen that imported CSVs you
+   picked. Eduard: no button; the data should be files in the project folder,
+   compiled into Debug only.
+2. Second version (485ce05): bundled JSON records plus a background OpenDota
+   download of match details. Eduard: never download anything; bundle all
+   the data, "full to the brim", and do the sheet conversion yourself (no
+   CSV exports from him).
+3. A third attempt bundled OpenDota JSON per match, fetched once. Eduard: the
+   Debug data comes only from the sheets; nothing touches OpenDota. The
+   fetched files and the fetch script were deleted and never committed.
 
-- **Data files:** `Highground/DebugData/TrackerHistory/tracker-*.json`
-  (tracked matches, reviews, MMR, conduct, seasons, OpenDota match list,
-  manifest). Visible in Xcode under Highground/. Release excludes them
-  (`EXCLUDED_SOURCE_FILE_NAMES` = `DebugData tracker-*.json` for Release on
-  the Highground target; checked: the Release app has no tracker files or
-  symbols, the Debug iOS and macOS apps have all seven files).
-- **Regenerate:** `scripts/update-tracker-data.py <folder of CSV exports>`
-  (Google's "Dota 2 Turbo Tracker - Review Notes.csv" names). It applies the
-  keep rules (personal ratings only; no generated text: "Won/Lost N–M"
-  summaries, "Item review:" tips, the backfill placeholder, and any text on
-  rule-rated rows; Ranked season from the Seasons dates) and makes one
-  OpenDota `/players/{id}/matches` call, keeping tracked All Pick/Ranked/Turbo
-  rows. The 2026-12-13 bundle was built from the sheets read through the
-  Google Sheets connector (read-only).
-- **App:** `Highground/Data/DebugTrackerSeed.swift` (`#if DEBUG`) runs at
-  launch: applies the bundle when its `generatedAt` changed (idempotent, app
-  edits kept), stores the 825 match rows, then fetches missing full details
-  in the background (1 every 1.5 s, back-off on 429, resumes next launch).
-  No UI. The import screen and the Swift CSV reader are gone.
+Final shape:
+
+- **Sheets only, nothing is downloaded.** All files are in
+  `Highground/DebugData/TrackerHistory/` (visible in Xcode, Debug only):
+  - `tracker-sheet-<turbo|ranked>-<tab>.json`: every tab of both trackers
+    (Match Log, Review Notes, Seasons, Hero Lab, Highlights, Conduct Hub,
+    MMR, Dashboard, Chart Data, Guide and the Ranked "Old …" tabs), every
+    cell as displayed.
+  - `tracker-tracked-matches.json`: every Match Log row of both trackers
+    (825), typed: date, hero, result, side, position, length, K/D/A, last
+    hits, denies, net worth, GPM, XPM, hero and building damage, healing,
+    Turbo lobby medal, Ranked team kills, season.
+  - `tracker-reviews.json`, `tracker-mmr.json`, `tracker-conduct.json`,
+    `tracker-seasons.json`, `tracker-manifest.json`: the other records.
+- **Release excludes it:** `EXCLUDED_SOURCE_FILE_NAMES` = `DebugData
+  tracker-*.json` for Release on the Highground target. The Release app has no
+  tracker files or tracker code.
+- **App:** `Highground/Data/DebugTrackerSeed.swift` (`#if DEBUG`). At launch,
+  when the bundle changed, it writes the Match Log games as the account's
+  match-list rows (Turbo = mode 23/lobby 0, Ranked = 22/7; hero by name from
+  the bundled game data; start time = the sheet's day at noon Bucharest plus
+  a minute per earlier game that day) and the reviews, MMR and conduct.
+  Idempotent; app edits are kept and a match row already stored is never
+  replaced. No UI, no network. Opening a match screen still loads its full
+  scoreboard the normal way, which is ordinary app behaviour, not seeding.
 - **Core** (`TrackerImport/`, `#if DEBUG`): `TrackerHistory` (reads the
-  JSON, stable record ids), `TrackerImporter`, `TrackerBackfill`,
-  `TrackerParity`. `OpenDotaClient.playerMatches(accountID:days:)` stays.
-- **Data (2026-12-13):** 825 tracked (782 Turbo, 43 Ranked), 220 reviews
-  (206 personal ratings), 24 MMR rows (2 reference values), 77 conduct
-  summaries, 12 season rows. OpenDota listed all 825; all are Turbo (23/0)
-  or Ranked (22/7).
-- **Parity proven** in `swift test` on the real bundle: games and wins per
-  tracker and season equal the sheet rows and both Seasons tabs, and every
-  match's result and hero agree with OpenDota. 48 tests pass. Debug (iOS,
-  macOS) and Release compile.
-- **Full match details are not bundled:** 345 of the 825 are parsed (about
-  250 KB each, 47 KB gzipped), the rest about 19 KB: roughly 95 MB raw or
-  18 MB gzipped, too much for plain files in the repo. The app fetches them
-  in the background instead (~20 minutes the first time). Bundling them
-  compressed is possible if Eduard wants details offline from the first
-  launch.
+  files, stable record ids), `TrackerImport.playerMatches`,
+  `TrackerImporter`. Removed: the CSV reader, the import screen,
+  `TrackerBackfill`, `TrackerParity` (OpenDota comparison), and the
+  `/players/{id}/matches` client call.
+- **Regenerating (no exports needed):** Claude reads both sheets read-only
+  with the Google Sheets connector (`get_spreadsheet`, includeGridData,
+  fields `sheets.properties.title` + `sheets.data.rowData.values.formattedValue`)
+  and runs `scripts/update-tracker-data.py --turbo <dump> --ranked <dump>`
+  (or with no arguments to rebuild from the bundled tab files).
+- **Keep rules for reviews:** personal ratings only (not "scoring rule"); no
+  generated text ("Won/Lost N–M" summaries, "Item review:" tips, the backfill
+  placeholder, any text on rule-rated rows, the Match Log "Highlight" text).
+  The raw tab files keep everything.
+- **Parity, sheets only:** the script stops if the Match Log and Review
+  Notes tabs disagree on games, heroes or results; test
+  `matchLogMatchesTheSeasonsTab` checks games and wins per tracker and season
+  against both Seasons tabs and that every game becomes a match-list row.
+  47 core tests pass; Debug (iOS, macOS) and Release compile; the Release
+  app has 0 tracker files.
+- **Not used yet:** the sheet's Position column is in the typed file but
+  not stored (the store's position field is for edits made in the app).

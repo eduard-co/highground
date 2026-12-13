@@ -5,10 +5,12 @@ import Foundation
 // docs/match-database-design.md §7). Debug builds only: a Release build
 // compiles none of this and ships none of the data.
 //
-// The data is plain JSON in Highground/DebugData/TrackerHistory/, written by
-// scripts/update-tracker-data.py from the sheets. The script applies the
-// rules for what is kept (personal ratings, hand-written text, MMR, conduct;
-// no generated text, no guessed ratings); this file only reads the result.
+// The data is plain JSON in Highground/DebugData/TrackerHistory/, taken from
+// the two sheets alone: every tab as displayed (tracker-sheet-*.json), and the
+// records the app stores, written by scripts/update-tracker-data.py: every
+// Match Log row, personal ratings and hand-written review text (no generated
+// text, no guessed ratings), MMR, conduct and season totals. Nothing here
+// contacts OpenDota or downloads anything.
 
 /// Which tracker a match came from.
 public enum TrackerKind: String, Sendable, Hashable, Codable, CaseIterable {
@@ -17,16 +19,36 @@ public enum TrackerKind: String, Sendable, Hashable, Codable, CaseIterable {
     public var title: String { self == .turbo ? "Turbo" : "Ranked" }
 }
 
-/// A match listed in a tracker, as the sheet records it. Used to know which
-/// matches to fetch and to check the app's numbers against the sheet; the
-/// app's own match data comes from OpenDota.
+/// A row of a tracker's Match Log tab, as the sheet records it.
 public struct TrackedMatch: Sendable, Hashable, Codable, Identifiable {
     public var matchID: Int64
     public var tracker: TrackerKind
-    /// The sheet's date (start of that Europe/Bucharest day).
+    /// The sheet's date (start of that Europe/Bucharest day). The sheets
+    /// don't record the time of day.
     public var date: Date?
     public var heroName: String?
     public var didWin: Bool?
+    public var isRadiant: Bool?
+    /// Turbo: the lobby's medal as a rank tier (Herald V = 15).
+    public var medalRankTier: Int?
+    /// The position Eduard played (1–5).
+    public var position: Int?
+    /// Seconds.
+    public var duration: Int?
+    public var kills: Int?
+    public var deaths: Int?
+    public var assists: Int?
+    public var lastHits: Int?
+    public var denies: Int?
+    public var netWorth: Int?
+    public var goldPerMinute: Int?
+    public var xpPerMinute: Int?
+    public var heroDamage: Int?
+    public var buildingDamage: Int?
+    public var healing: Int?
+    /// Ranked only: "Team kills (own–enemy)".
+    public var teamKills: Int?
+    public var enemyKills: Int?
     /// Dota Plus season label ("Autumn 2025").
     public var season: String?
 
@@ -39,6 +61,26 @@ public struct TrackedMatch: Sendable, Hashable, Codable, Identifiable {
         self.heroName = heroName
         self.didWin = didWin
         self.season = season
+    }
+
+    /// The match as a row of the account's match list, from the sheet's
+    /// numbers alone. `startTime` is needed because the sheet has only the
+    /// day. `nil` when the sheet lacks the hero, length or K/D/A.
+    public func playerMatch(accountID: Int64, startTime: Date, heroID: Int?, fetchedAt: Date) -> PlayerMatch? {
+        guard let heroID, let duration, let kills, let deaths, let assists else { return nil }
+        let isTurbo = tracker == .turbo
+        return PlayerMatch(
+            accountID: accountID, matchID: matchID, startTime: startTime, duration: duration,
+            patchID: GameData.bundled.patch(at: startTime)?.id,
+            gameModeID: isTurbo ? 23 : 22, lobbyTypeID: isTurbo ? 0 : 7,
+            heroID: heroID, playerSlot: isRadiant == false ? 128 : 0, didWin: didWin,
+            kills: kills, deaths: deaths, assists: assists,
+            lastHits: lastHits, denies: denies, netWorth: netWorth,
+            goldPerMinute: goldPerMinute, xpPerMinute: xpPerMinute,
+            heroDamage: heroDamage, towerDamage: buildingDamage, heroHealing: healing,
+            teamKills: teamKills, enemyKills: enemyKills,
+            averageRank: medalRankTier, isParsed: false, fetchedAt: fetchedAt
+        )
     }
 }
 
@@ -59,6 +101,7 @@ public struct SheetSeasonTotal: Sendable, Hashable, Codable {
 
 /// Everything the trackers hold that the app keeps, ready for the store.
 public struct TrackerImport: Sendable, Hashable {
+    /// Every Match Log row of both trackers.
     public var trackedMatches: [TrackedMatch] = []
     /// Only matches with something personal (a rating or written text).
     public var annotations: [MatchAnnotation] = []
@@ -72,6 +115,35 @@ public struct TrackerImport: Sendable, Hashable {
 
     public func tracked(_ kind: TrackerKind) -> [TrackedMatch] {
         trackedMatches.filter { $0.tracker == kind }
+    }
+
+    /// The Match Log rows as match-list rows. The sheets have dates only, so
+    /// each match starts at noon Bucharest time plus a minute per earlier
+    /// match that day (by match id), which keeps the list in play order.
+    /// Rows whose hero isn't in the bundled game data are left out.
+    public func playerMatches(
+        accountID: Int64,
+        fetchedAt: Date,
+        heroID: (String) -> Int? = { TrackerImport.heroID(named: $0) }
+    ) -> [PlayerMatch] {
+        var perDay: [Date: Int] = [:]
+        return trackedMatches.sorted { $0.matchID < $1.matchID }.compactMap { match in
+            guard let day = match.date, let hero = match.heroName else { return nil }
+            let order = perDay[day, default: 0]
+            perDay[day] = order + 1
+            let start = day.addingTimeInterval(12 * 3600 + Double(order) * 60)
+            return match.playerMatch(accountID: accountID, startTime: start, heroID: heroID(hero), fetchedAt: fetchedAt)
+        }
+    }
+
+    private static let heroIDsByName: [String: Int] = Dictionary(
+        GameData.bundled.heroes.values.map { ($0.localizedName.lowercased(), $0.id) },
+        uniquingKeysWith: { first, _ in first }
+    )
+
+    /// A hero's id from the name the sheets use ("Necrophos").
+    public static func heroID(named name: String) -> Int? {
+        heroIDsByName[name.lowercased()]
     }
 
     /// What identifies a conduct summary across re-imports.
@@ -90,18 +162,14 @@ public struct TrackerHistory: Sendable {
 
     public static let fileNames = [
         "tracker-manifest", "tracker-tracked-matches", "tracker-reviews", "tracker-mmr",
-        "tracker-conduct", "tracker-seasons", "tracker-opendota-matches",
+        "tracker-conduct", "tracker-seasons",
     ]
 
     public let manifest: Manifest
     public let data: TrackerImport
-    /// OpenDota summary rows of the tracked matches (one
-    /// `/players/{id}/matches` call made by the script), so the match list
-    /// works before any detail is downloaded.
-    public let summaryRows: [PlayerMatch]
 
     /// Reads the files. `url` finds a file by name (without `.json`).
-    public init(url: (String) -> URL?, importedAt: Date) throws {
+    public init(url: @escaping @Sendable (String) -> URL?, importedAt: Date) throws {
         func read<T: Decodable>(_ name: String, as type: T.Type) throws -> T {
             guard let file = url(name) else { throw CocoaError(.fileNoSuchFile, userInfo: [NSFilePathErrorKey: name]) }
             return try JSONDecoder().decode(T.self, from: Data(contentsOf: file))
@@ -110,9 +178,7 @@ public struct TrackerHistory: Sendable {
         let account = manifest.accountID
 
         var data = TrackerImport()
-        data.trackedMatches = try read("tracker-tracked-matches", as: [TrackedDTO].self).map {
-            TrackedMatch(matchID: $0.matchID, tracker: $0.tracker, date: $0.date.flatMap(Self.day), heroName: $0.hero, didWin: $0.won, season: $0.season)
-        }
+        data.trackedMatches = try read("tracker-tracked-matches", as: [TrackedDTO].self).map(\.match)
         data.annotations = try read("tracker-reviews", as: [ReviewDTO].self).map {
             MatchAnnotation(
                 accountID: account, matchID: $0.matchID, rating: $0.rating,
@@ -145,12 +211,6 @@ public struct TrackerHistory: Sendable {
             SheetSeasonTotal(tracker: $0.tracker, season: $0.season, games: $0.games, wins: $0.wins)
         }
         self.data = data
-
-        summaryRows = try read("tracker-opendota-matches", as: [RecentMatchDTO].self).map { dto in
-            var row = dto.playerMatch(accountID: account, fetchedAt: importedAt)
-            row.patchID = GameData.bundled.patch(at: row.startTime)?.id
-            return row
-        }
     }
 
     /// The sheets use Europe/Bucharest local dates.
@@ -195,7 +255,46 @@ public struct TrackerHistory: Sendable {
         let date: String?
         let hero: String?
         let won: Bool?
+        let side: String?
+        let medalRankTier: Int?
+        let position: Int?
+        let duration: Int?
+        let kills: Int?
+        let deaths: Int?
+        let assists: Int?
+        let lastHits: Int?
+        let denies: Int?
+        let netWorth: Int?
+        let goldPerMinute: Int?
+        let xpPerMinute: Int?
+        let heroDamage: Int?
+        let buildingDamage: Int?
+        let healing: Int?
+        let teamKills: Int?
+        let enemyKills: Int?
         let season: String?
+
+        var match: TrackedMatch {
+            var m = TrackedMatch(matchID: matchID, tracker: tracker, date: date.flatMap(TrackerHistory.day), heroName: hero, didWin: won, season: season)
+            m.isRadiant = side.map { $0 == "radiant" }
+            m.medalRankTier = medalRankTier
+            m.position = position
+            m.duration = duration
+            m.kills = kills
+            m.deaths = deaths
+            m.assists = assists
+            m.lastHits = lastHits
+            m.denies = denies
+            m.netWorth = netWorth
+            m.goldPerMinute = goldPerMinute
+            m.xpPerMinute = xpPerMinute
+            m.heroDamage = heroDamage
+            m.buildingDamage = buildingDamage
+            m.healing = healing
+            m.teamKills = teamKills
+            m.enemyKills = enemyKills
+            return m
+        }
     }
 
     private struct ReviewDTO: Decodable {

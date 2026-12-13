@@ -61,12 +61,12 @@ Five sections:
   or ranged heroes, and tap a hero to see its roles and base stats.
 - **Trends, Coach, Settings:** placeholders for now.
 
-In the Dev build only, your two Google Sheets trackers come built in: your
-ratings, written reviews, MMR and conduct history, and the list of every
-tracked game since October 2025 are loaded on first launch with nothing to
-tap. The full details of those games then download quietly in the
-background (about 20 minutes the first time). The real build doesn't
-contain any of it.
+In the Dev build only, your two Google Sheets trackers come built in, all of
+them: every tab of both sheets, all 825 games from the Match Log tabs (so
+the match list is full of your games since October 2025), your ratings,
+written reviews, MMR and conduct history. It all comes from the sheets
+alone, loaded on first launch with nothing to tap and nothing to download.
+The real build doesn't contain any of it.
 
 On iPhone the sections are a tab bar at the bottom; on iPad and Mac they're
 a sidebar.

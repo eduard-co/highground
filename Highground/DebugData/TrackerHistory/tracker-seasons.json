@@ -1,53 +1,5 @@
 [
  {
-  "tracker": "ranked",
-  "season": "Autumn 2025",
-  "start": "2025-09-01",
-  "end": "2025-12-11",
-  "games": 0,
-  "wins": 0
- },
- {
-  "tracker": "ranked",
-  "season": "Winter 2025",
-  "start": "2025-12-12",
-  "end": "2026-03-05",
-  "games": 0,
-  "wins": 0
- },
- {
-  "tracker": "ranked",
-  "season": "Spring 2026",
-  "start": "2026-03-06",
-  "end": "2026-06-04",
-  "games": 0,
-  "wins": 0
- },
- {
-  "tracker": "ranked",
-  "season": "Summer 2026",
-  "start": "2026-06-05",
-  "end": "2026-09-08",
-  "games": 23,
-  "wins": 12
- },
- {
-  "tracker": "ranked",
-  "season": "Autumn 2026",
-  "start": "2026-09-09",
-  "end": "2026-12-03",
-  "games": 11,
-  "wins": 8
- },
- {
-  "tracker": "ranked",
-  "season": "Winter 2026",
-  "start": "2026-12-04",
-  "end": null,
-  "games": 9,
-  "wins": 3
- },
- {
   "tracker": "turbo",
   "season": "Autumn 2025",
   "start": "2025-09-01",
@@ -94,5 +46,53 @@
   "end": null,
   "games": 24,
   "wins": 6
+ },
+ {
+  "tracker": "ranked",
+  "season": "Autumn 2025",
+  "start": "2025-09-01",
+  "end": "2025-12-11",
+  "games": 0,
+  "wins": 0
+ },
+ {
+  "tracker": "ranked",
+  "season": "Winter 2025",
+  "start": "2025-12-12",
+  "end": "2026-03-05",
+  "games": 0,
+  "wins": 0
+ },
+ {
+  "tracker": "ranked",
+  "season": "Spring 2026",
+  "start": "2026-03-06",
+  "end": "2026-06-04",
+  "games": 0,
+  "wins": 0
+ },
+ {
+  "tracker": "ranked",
+  "season": "Summer 2026",
+  "start": "2026-06-05",
+  "end": "2026-09-08",
+  "games": 23,
+  "wins": 12
+ },
+ {
+  "tracker": "ranked",
+  "season": "Autumn 2026",
+  "start": "2026-09-09",
+  "end": "2026-12-03",
+  "games": 11,
+  "wins": 8
+ },
+ {
+  "tracker": "ranked",
+  "season": "Winter 2026",
+  "start": "2026-12-04",
+  "end": null,
+  "games": 9,
+  "wins": 3
  }
 ]

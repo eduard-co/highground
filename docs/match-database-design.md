@@ -408,18 +408,26 @@ One-time, idempotent, Debug-only:
 
 ---
 
-**Built (task 003, Debug only):** the trackers' data is bundled as JSON
-files in `Highground/DebugData/TrackerHistory/` (Release excludes them) and
-seeded into the match store on Debug launch with no UI
-(`Highground/Data/DebugTrackerSeed.swift`; Core `TrackerImport/`). Rebuild
-the files with `scripts/update-tracker-data.py`. Rules as implemented: a
-rating is personal unless the Data column says "scoring rule"; no text is
-kept from rule-rated rows; "What happened" is dropped when it opens with the
-generated "Won/Lost N–M" line; "Next match" is dropped when it is the
-backfill placeholder or the generated "Item review:" text (§9 decision 5);
-app edits are never overwritten. Full match details are fetched in the
-background, not bundled (~95 MB). Season parity holds on the real data
-(test `bundledOpenDotaRowsMatchTheSheets`).
+**Built (task 003, Debug only):** everything is bundled in
+`Highground/DebugData/TrackerHistory/` (Release excludes it) and comes from
+the two sheets alone: every tab as displayed, every Match Log game as a
+typed row (stored as the account's match-list rows: hero, result, side,
+length, K/D/A, economy, damage, Turbo lobby medal, Ranked team kills), and
+the derived records. Debug builds seed the store from it on launch with no
+UI; nothing in the tracker data, its tests or the seeding contacts OpenDota
+(`Highground/Data/DebugTrackerSeed.swift`; Core `TrackerImport/`). The
+sheets have dates only, so a game's start time is noon Bucharest time plus
+a minute per earlier game that day. A match row already in the store is
+never replaced. Claude regenerates the files from the sheets through the
+Google Sheets connector with `scripts/update-tracker-data.py`; nobody
+exports anything. Review keep rules: a rating is personal unless the Data
+column says "scoring rule"; no text from rule-rated rows; "What happened"
+dropped when it opens with the generated "Won/Lost N–M" line; "Next match"
+dropped when it is the backfill placeholder or the generated "Item review:"
+text (§9 decision 5); app edits are never overwritten. Parity is checked on
+the sheets themselves: the script stops if Match Log and Review Notes
+disagree, and a test checks Match Log games and wins per season against the
+Seasons tabs (`matchLogMatchesTheSeasonsTab`).
 
 ## 8. Build order (fits caching-plan C1–C5)
 
