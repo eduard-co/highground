@@ -5,6 +5,18 @@ import Foundation
 public struct OpenDotaClient: Sendable {
     public static let defaultBaseURL = URL(string: "https://api.opendota.com/api")!
 
+    /// Host for the image and icon paths in OpenDota constants.
+    public static let assetBaseURL = URL(string: "https://cdn.cloudflare.steamstatic.com")!
+
+    /// Resolves an asset path from OpenDota constants (e.g. a hero `img`).
+    /// OpenDota adds a trailing "?" cache-buster, which is dropped.
+    public static func assetURL(for path: String) -> URL? {
+        var trimmed = path
+        while trimmed.hasSuffix("?") { trimmed.removeLast() }
+        guard !trimmed.isEmpty else { return nil }
+        return URL(string: trimmed, relativeTo: assetBaseURL)?.absoluteURL
+    }
+
     /// Sends a request and returns the body and response. Swap it out in tests.
     public typealias Transport = @Sendable (URLRequest) async throws -> (Data, URLResponse)
 
@@ -41,11 +53,7 @@ public struct OpenDotaClient: Sendable {
         let dtos: [String: HeroDTO] = try await get("constants/heroes")
         var heroes: [Int: Hero] = [:]
         for dto in dtos.values {
-            heroes[dto.id] = Hero(
-                id: dto.id,
-                localizedName: dto.localized_name,
-                primaryAttribute: Hero.Attribute(rawValue: dto.primary_attr) ?? .universal
-            )
+            heroes[dto.id] = dto.hero
         }
         return heroes
     }
@@ -120,6 +128,63 @@ struct RecentMatchDTO: Decodable {
 
 struct HeroDTO: Decodable {
     let id: Int
+    let name: String
     let localized_name: String
     let primary_attr: String
+    let attack_type: String?
+    let roles: [String]?
+    let aliases: [String]?
+    let img: String?
+    let icon: String?
+    let base_health: Double?
+    let base_health_regen: Double?
+    let base_mana: Double?
+    let base_mana_regen: Double?
+    let base_armor: Double?
+    let base_mr: Double?
+    let base_attack_min: Double?
+    let base_attack_max: Double?
+    let base_str: Double?
+    let base_agi: Double?
+    let base_int: Double?
+    let str_gain: Double?
+    let agi_gain: Double?
+    let int_gain: Double?
+    let attack_range: Double?
+    let projectile_speed: Double?
+    let attack_rate: Double?
+    let base_attack_time: Double?
+    let attack_point: Double?
+    let move_speed: Double?
+    let turn_rate: Double?
+    let day_vision: Double?
+    let night_vision: Double?
+    let legs: Int?
+
+    var hero: Hero {
+        Hero(
+            id: id,
+            name: name,
+            localizedName: localized_name,
+            primaryAttribute: Hero.Attribute(rawValue: primary_attr) ?? .universal,
+            attackType: attack_type.flatMap(Hero.AttackType.init(rawValue:)),
+            roles: roles ?? [],
+            aliases: aliases ?? [],
+            imagePath: img,
+            iconPath: icon,
+            stats: Hero.Stats(
+                health: base_health, healthRegen: base_health_regen,
+                mana: base_mana, manaRegen: base_mana_regen,
+                armor: base_armor, magicResist: base_mr,
+                attackDamageMin: base_attack_min, attackDamageMax: base_attack_max,
+                strength: base_str, agility: base_agi, intelligence: base_int,
+                strengthGain: str_gain, agilityGain: agi_gain, intelligenceGain: int_gain,
+                attackRange: attack_range, projectileSpeed: projectile_speed,
+                attackRate: attack_rate, baseAttackTime: base_attack_time, attackPoint: attack_point,
+                moveSpeed: move_speed, turnRate: turn_rate,
+                dayVision: day_vision, nightVision: night_vision,
+                legs: legs
+            )
+        )
+    }
 }

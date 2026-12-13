@@ -15,7 +15,10 @@ Not affiliated with or endorsed by Valve Corporation.
 - `HighgroundTests/`: app tests
 - `HighgroundCore/`: pure-Swift package with the models, OpenDota client,
   stats engine, trends and the `Coach` protocol
-- `docs/`: architecture and coach spec
+- `docs/`: architecture (incl. the hero database) and coach spec
+
+Tabs: Matches, Heroes (all heroes grouped by attribute, searchable),
+Trends, Coach, Settings.
 
 ## Build configurations
 
@@ -42,8 +45,11 @@ and show an "add your account" placeholder.
 Open `Highground.xcodeproj` and run the `Highground` scheme, or:
 
 ```bash
-xcodebuild test -project Highground.xcodeproj -scheme Highground -destination 'platform=iOS Simulator,name=iPhone 18 Pro'
+xcodebuild test -project Highground.xcodeproj -scheme Highground -destination 'platform=iOS Simulator,name=iPhone 15 Pro Max'
 ```
+
+The iPhone 15 Pro Max simulator is set up with Apple Intelligence; use it
+for builds, runs and tests.
 
 Core package tests run on the Mac, no simulator needed:
 

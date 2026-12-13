@@ -2,7 +2,8 @@ import Foundation
 import HighgroundCore
 import Observation
 
-/// Loads the player's profile, recent matches and hero names from OpenDota.
+/// Loads the player's profile and recent matches from OpenDota.
+/// Hero details come from `HeroCatalog`.
 @Observable
 final class MatchesModel {
     enum State {
@@ -15,7 +16,6 @@ final class MatchesModel {
     private(set) var state: State
     private(set) var player: Player?
     private(set) var matches: [Match] = []
-    private(set) var heroes: [Int: Hero] = [:]
 
     let accountID: Int64?
     private let client: OpenDotaClient
@@ -35,15 +35,11 @@ final class MatchesModel {
         do {
             async let player = client.player(accountID: accountID)
             async let matches = client.recentMatches(accountID: accountID)
-            async let heroes = client.heroes()
-            (self.player, self.matches, self.heroes) = try await (player, matches, heroes)
+            (self.player, self.matches) = try await (player, matches)
             state = .loaded
         } catch {
             state = .failed(error.localizedDescription)
         }
     }
 
-    func heroName(for match: Match) -> String {
-        heroes[match.heroID]?.localizedName ?? "Hero \(match.heroID)"
-    }
 }

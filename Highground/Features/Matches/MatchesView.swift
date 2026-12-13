@@ -3,6 +3,7 @@ import SwiftUI
 
 struct MatchesView: View {
     @State private var model = MatchesModel()
+    @Environment(HeroCatalog.self) private var heroCatalog
 
     var body: some View {
         content
@@ -45,7 +46,7 @@ struct MatchesView: View {
             }
             Section("Recent matches") {
                 ForEach(model.matches) { match in
-                    MatchRow(match: match, heroName: model.heroName(for: match))
+                    MatchRow(match: match, hero: heroCatalog.hero(id: match.heroID))
                 }
             }
         }
@@ -80,7 +81,7 @@ private struct PlayerHeader: View {
 
 private struct MatchRow: View {
     let match: Match
-    let heroName: String
+    let hero: Hero?
 
     var body: some View {
         HStack {
@@ -90,8 +91,7 @@ private struct MatchRow: View {
                 .clipShape(.capsule)
 
             VStack(alignment: .leading, spacing: 2) {
-                Text(heroName)
-                    .font(.headline)
+                HeroName(hero: hero, heroID: match.heroID)
                 Text("\(match.gameMode.label) · \(Duration.seconds(match.duration).formatted(.time(pattern: .minuteSecond)))")
                     .font(.caption)
                     .foregroundStyle(.secondary)
@@ -108,7 +108,7 @@ private struct MatchRow: View {
             }
         }
         .accessibilityElement(children: .combine)
-        .accessibilityLabel("\(match.didWin ? "Win" : "Loss"), \(heroName), \(match.kills) kills, \(match.deaths) deaths, \(match.assists) assists")
+        .accessibilityLabel("\(match.didWin ? "Win" : "Loss"), \(hero?.localizedName ?? "Hero \(match.heroID)"), \(match.kills) kills, \(match.deaths) deaths, \(match.assists) assists")
     }
 }
 
@@ -124,4 +124,5 @@ private extension GameMode {
 
 #Preview {
     NavigationStack { MatchesView() }
+        .previewEnvironment()
 }

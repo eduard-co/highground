@@ -3,13 +3,14 @@ import SwiftUI
 /// The app's top-level tabs. The tab bar is standard SwiftUI so it gets
 /// Liquid Glass from the system (PLAN.md section 5).
 enum AppTab: String, CaseIterable, Identifiable {
-    case matches, trends, coach, settings
+    case matches, heroes, trends, coach, settings
 
     var id: Self { self }
 
     var title: LocalizedStringKey {
         switch self {
         case .matches: "Matches"
+        case .heroes: "Heroes"
         case .trends: "Trends"
         case .coach: "Coach"
         case .settings: "Settings"
@@ -19,6 +20,7 @@ enum AppTab: String, CaseIterable, Identifiable {
     var systemImage: String {
         switch self {
         case .matches: "list.bullet.rectangle"
+        case .heroes: "person.3"
         case .trends: "chart.line.uptrend.xyaxis"
         case .coach: "sparkles"
         case .settings: "gearshape"
@@ -46,6 +48,7 @@ struct RootView: View {
     private func screen(for tab: AppTab) -> some View {
         switch tab {
         case .matches: MatchesView()
+        case .heroes: HeroesView()
         case .trends: TrendsView()
         case .coach: CoachView()
         case .settings: SettingsView()
@@ -55,4 +58,5 @@ struct RootView: View {
 
 #Preview {
     RootView()
+        .previewEnvironment()
 }

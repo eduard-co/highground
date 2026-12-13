@@ -1,3 +1,4 @@
+import HighgroundCore
 import SwiftUI
 
 /// Content-layer palette: stone / gold / deep red (PLAN.md section 5).
@@ -11,10 +12,52 @@ enum Theme {
     static let radiant = Color(red: 0.36, green: 0.69, blue: 0.29)
     static let dire = Color(red: 0.76, green: 0.20, blue: 0.16)
 
-    // Hero attribute colours.
-    static let strength = Color(red: 0.80, green: 0.25, blue: 0.20)
-    static let agility = Color(red: 0.30, green: 0.70, blue: 0.30)
-    static let intelligence = Color(red: 0.25, green: 0.55, blue: 0.85)
+    // Hero attribute colours. Use `Hero.Attribute.color` rather than these directly.
+    static let strength = Color(red: 0.90, green: 0.32, blue: 0.25)
+    static let agility = Color(red: 0.36, green: 0.78, blue: 0.36)
+    static let intelligence = Color(red: 0.33, green: 0.62, blue: 0.95)
+    static let universal = Color(red: 0.74, green: 0.56, blue: 0.95)
+}
+
+extension Hero.Attribute {
+    /// The one place attribute colours are chosen. Every view that shows a
+    /// hero colours it with this.
+    var color: Color {
+        switch self {
+        case .strength: Theme.strength
+        case .agility: Theme.agility
+        case .intelligence: Theme.intelligence
+        case .universal: Theme.universal
+        }
+    }
+
+    var title: LocalizedStringKey {
+        switch self {
+        case .strength: "Strength"
+        case .agility: "Agility"
+        case .intelligence: "Intelligence"
+        case .universal: "Universal"
+        }
+    }
+}
+
+/// A hero's name in its attribute colour, with a small attribute dot.
+/// Falls back to "Hero <id>" in grey while the hero database is loading.
+struct HeroName: View {
+    let hero: Hero?
+    var heroID: Int = 0
+    var font: Font = .headline
+
+    var body: some View {
+        HStack(spacing: 6) {
+            Circle()
+                .fill(hero?.primaryAttribute.color ?? .secondary)
+                .frame(width: 8, height: 8)
+            Text(hero?.localizedName ?? "Hero \(heroID)")
+                .font(font)
+                .foregroundStyle(hero?.primaryAttribute.color ?? .secondary)
+        }
+    }
 }
 
 /// Shared empty state used by placeholder screens until features land.

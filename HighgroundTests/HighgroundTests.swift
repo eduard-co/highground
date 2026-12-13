@@ -5,7 +5,7 @@ import HighgroundCore
 @MainActor
 struct HighgroundTests {
     @Test func appTabsCoverThePlan() {
-        #expect(AppTab.allCases == [.matches, .trends, .coach, .settings])
+        #expect(AppTab.allCases == [.matches, .heroes, .trends, .coach, .settings])
     }
 
     @Test func coreIsLinked() {

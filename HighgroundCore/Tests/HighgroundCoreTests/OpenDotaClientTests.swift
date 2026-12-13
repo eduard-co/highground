@@ -49,8 +49,24 @@ import Testing
 
     @Test func decodesHeroes() async throws {
         let heroes = try await client(serving: "heroes").heroes()
+        #expect(heroes.count == 6)
         #expect(heroes[4]?.localizedName == "Bloodseeker")
+        #expect(heroes[1]?.name == "npc_dota_hero_antimage")
+        #expect(heroes[1]?.attackType == .melee)
+        #expect(heroes[5]?.attackType == .ranged)
+        #expect(heroes[1]?.roles.contains("Carry") == true)
+        #expect(heroes[2]?.primaryAttribute == .strength)
         #expect(heroes[1]?.primaryAttribute == .agility)
+        #expect(heroes[5]?.primaryAttribute == .intelligence)
+        #expect(heroes[40]?.primaryAttribute == .universal)
+
+        let antiMage = try #require(heroes[1])
+        #expect(antiMage.aliases.contains("am"))
+        #expect(antiMage.stats.moveSpeed == 315)
+        #expect(antiMage.stats.agilityGain == 2.8)
+        #expect(antiMage.stats.legs == 2)
+        #expect(antiMage.imageURL?.absoluteString
+            == "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/dota_react/heroes/antimage.png")
     }
 
     @Test func throwsOnHTTPError() async {
