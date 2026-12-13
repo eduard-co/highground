@@ -1,59 +1,72 @@
-# Computes the app icon glyph geometry (rotation, shard gaps, centering) and
-# writes SVG transform matrices. Usage: python3 scripts/app-icon-geometry.py 3 out.json
-# then put each matrix on the matching <path> in Highground/AppIcon*.icon/Assets.
+#!/usr/bin/env python3
+"""Builds the app icon glyph from geometry and writes the layer SVGs.
 
-import math, json
-blade=[(225,307),(296,273),(322,284),(390,334),(402,355),(432,365),(975,735),(907,925),(810,925)]
-top=[(675,347),(815,275),(900,320),(872,475)]
-bot=[(307,675),(500,883),(320,925),(225,842)]
-def ang(a,b): return math.degrees(math.atan2(b[1]-a[1],b[0]-a[0]))
-left=ang((225,307),(810,925)); right=ang((432,365),(975,735)); axis=(left+right)/2
-def centroid(P):
-    A=cx=cy=0
-    for i in range(len(P)):
-        x0,y0=P[i];x1,y1=P[(i+1)%len(P)];c=x0*y1-x1*y0;A+=c;cx+=(x0+x1)*c;cy+=(y0+y1)*c
-    A/=2;return abs(A),cx/(6*A),cy/(6*A)
-def rot(P,th,c):
-    t=math.radians(th);co,si=math.cos(t),math.sin(t)
-    return [(c[0]+(x-c[0])*co-(y-c[1])*si, c[1]+(x-c[0])*si+(y-c[1])*co) for x,y in P]
-def mv(P,dx,dy): return [(x+dx,y+dy) for x,y in P]
-def segdist(p,a,b):
-    ax,ay=a;bx,by=b;px,py=p;dx,dy=bx-ax,by-ay;t=max(0,min(1,((px-ax)*dx+(py-ay)*dy)/(dx*dx+dy*dy)));return math.hypot(px-ax-t*dx,py-ay-t*dy)
-def gap(A,B):
-    return min(min(segdist(p,Q[i],Q[(i+1)%len(Q)]) for p in P for i in range(len(Q))) for P,Q in((A,B),(B,A)))
-print(f"blade edges {left:.1f} / {right:.1f}, axis {axis:.1f} deg")
-_,bcx,bcy=centroid(blade)
-import sys; th=float(sys.argv[1])
-B=rot(blade,th,(bcx,bcy)); Tp=rot(top,th,(bcx,bcy)); Bt=rot(bot,th,(bcx,bcy)); T0,B0=Tp[0],Bt[0]
-u=(1/math.sqrt(2),1/math.sqrt(2)); n=(1/math.sqrt(2),-1/math.sqrt(2))
-# blade reference point along axis: midpoint of blade extent along u
-proj=lambda p,v:p[0]*v[0]+p[1]*v[1]
-bu=[proj(p,u) for p in B]; amid=(min(bu)+max(bu))/2
-for it in range(20):
-    gt,gb=gap(B,Tp),gap(B,Bt); g=(gt+gb)/2
-    Tp=mv(Tp,*(c*(g-gt) for c in n)); Bt=mv(Bt,*(-c*(g-gb) for c in n))
-    _,tx,ty=centroid(Tp); _,bx,by=centroid(Bt)
-    at,ab=proj((tx,ty),u),proj((bx,by),u)
-    err=(at-amid)+(ab-amid)   # point symmetry along axis
-    Tp=mv(Tp,*(-c*err/2 for c in u)); Bt=mv(Bt,*(-c*err/2 for c in u))
-print(f"gaps {gap(B,Tp):.1f} {gap(B,Bt):.1f}, along-axis offsets {at-amid:.1f} {ab-amid:.1f}")
-# fit & center: target glyph size 726 (current), center on 512 with optical nudge
-allp=B+Tp+Bt; xs=[p[0] for p in allp]; ys=[p[1] for p in allp]
-w,h=max(xs)-min(xs),max(ys)-min(ys); s=726/max(w,h); cx,cy=(max(xs)+min(xs))/2,(max(ys)+min(ys))/2
-tot=mx=my=0
-for P in (B,Tp,Bt):
-    a,x,y=centroid(P);tot+=a;mx+=a*x;my+=a*y
-mx/=tot;my/=tot
-# optical center: halfway between box center and mass center
-ox,oy=cx+(mx-cx)/3,cy+(my-cy)/3
-dT=(Tp[0][0]-T0[0],Tp[0][1]-T0[1]); dB=(Bt[0][0]-B0[0],Bt[0][1]-B0[1])
-f=lambda P:[(512+(x-ox)*s,512+(y-oy)*s) for x,y in P]
-B,Tp,Bt=f(B),f(Tp),f(Bt)
-allp=B+Tp+Bt; xs=[p[0] for p in allp]; ys=[p[1] for p in allp]
-print(f"scale {s:.3f}, margins L{min(xs):.0f} T{min(ys):.0f} R{1024-max(xs):.0f} B{1024-max(ys):.0f}, gaps {gap(B,Tp):.1f} {gap(B,Bt):.1f}")
-t=math.radians(th);co,si=math.cos(t),math.sin(t)
-def M(dx,dy):
-    # x' = 512 + s*(R(x-c)+c + d - o)
-    e=512+s*(bcx-co*bcx+si*bcy+dx-ox); f_=512+s*(bcy-si*bcx-co*bcy+dy-oy)
-    return f"matrix({s*co:.5f} {s*si:.5f} {-s*si:.5f} {s*co:.5f} {e:.2f} {f_:.2f})"
-json.dump({"rot":th,"blade":M(0,0),"shard-top":M(*dT),"shard-bottom":M(*dB)},open(sys.argv[2],"w"))
+The blade is a straight wedge whose centerline lies exactly on the 45°
+diagonal through the icon center, with square (perpendicular) ends. The
+two shards are the same trapezoid mirrored across that centerline, each
+with its inner edge parallel to the blade edge it faces and the same gap.
+So the whole mark is mirror-symmetric about the diagonal, except the small
+notch near the blade's tip (kept from the logo's character).
+
+Usage: python3 scripts/app-icon-geometry.py   (rewrites both .icon folders)
+"""
+import math, os
+
+C = 512.0            # icon center (1024pt canvas)
+L = 800.0            # blade length along the axis
+W0, W1 = 84.0, 236.0 # blade width at tip and at the wide end
+GAP = 128.0          # blade edge to shard inner edge
+B1, B2, H = 236.0, 92.0, 150.0  # shard inner base, outer base, height
+NOTCH_AT, NOTCH = 150.0, 13.0   # notch distance from tip, step size
+TIP_R = 26.0         # rounding of the tip's upper corner
+SHIFT = -37.6        # slide along the axis toward the tip so the four margins match
+SCALE = 1.068        # overall size: about 150pt of empty space on each side
+
+s2 = math.sqrt(2)
+def P(U, N):  # axis coords -> canvas; U along the diagonal (down-right), N toward top-right
+    U += SHIFT
+    return (C + SCALE * (U + N) / s2, C + SCALE * (U - N) / s2)
+
+U0, U1 = -L / 2, L / 2
+h = lambda U: W0 / 2 + (W1 - W0) / 2 * (U - U0) / L
+k = (W1 - W0) / 2 / L                    # dh/dU
+e = (1 / math.hypot(1, k), k / math.hypot(1, k))        # upper-edge direction in (U,N)
+m = (-e[1], e[0])                                       # outward normal of upper edge
+
+def fmt(pts): return " ".join(f"{x:.2f} {y:.2f}" for x, y in pts)
+
+def blade_path():
+    un = U0 + NOTCH_AT
+    tipU = (U0, h(U0) + NOTCH)              # upper tip corner (rounded)
+    a = P(U0, -h(U0)); b = P(U1, -h(U1)); c = P(U1, h(U1)); d = P(un, h(un))
+    n1 = P(un - 10, h(un - 10) + NOTCH)
+    # rounded corner at the tip's upper end
+    t_in = P(tipU[0] + TIP_R, h(U0 + TIP_R) + NOTCH)   # along the upper edge
+    t_corner = P(*tipU)
+    t_out = P(U0, tipU[1] - TIP_R)                      # along the square tip
+    return (f"M{a[0]:.2f} {a[1]:.2f} L{b[0]:.2f} {b[1]:.2f} L{c[0]:.2f} {c[1]:.2f} "
+            f"L{d[0]:.2f} {d[1]:.2f} L{n1[0]:.2f} {n1[1]:.2f} L{t_in[0]:.2f} {t_in[1]:.2f} "
+            f"Q{t_corner[0]:.2f} {t_corner[1]:.2f} {t_out[0]:.2f} {t_out[1]:.2f} Z")
+
+def shard(sign):
+    # base centered across from the blade's middle (U=0), offset GAP from the edge
+    base = (0 + m[0] * GAP, h(0) + m[1] * GAP)
+    pts = []
+    for along, out in ((-B1 / 2, 0), (B1 / 2, 0), (B2 / 2, H), (-B2 / 2, H)):
+        U = base[0] + e[0] * along + m[0] * out
+        N = base[1] + e[1] * along + m[1] * out
+        pts.append(P(U, sign * N))
+    return "M" + " L".join(f"{x:.2f} {y:.2f}" for x, y in pts) + " Z", pts
+
+def svg(d):
+    return ('<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" '
+            f'viewBox="0 0 1024 1024"><path d="{d}" fill="#FFFFFF"/></svg>\n')
+
+if __name__ == "__main__":
+    root = os.path.join(os.path.dirname(__file__), "..", "Highground")
+    top, tp = shard(+1); bot, bp = shard(-1)
+    for icon in ("AppIcon.icon", "AppIcon-Dev.icon"):
+        for name, d in (("blade", blade_path()), ("shard-top", top), ("shard-bottom", bot)):
+            open(os.path.join(root, icon, "Assets", name + ".svg"), "w").write(svg(d))
+    print("axis angle 45.000°, upper edge %.2f°, lower edge %.2f°" % (45 - math.degrees(math.atan(k)), 45 + math.degrees(math.atan(k))))
+    xs = [p[0] for p in tp + bp]; print("shards x %.0f..%.0f" % (min(xs), max(xs)))

@@ -106,3 +106,15 @@ different tint) so the two installs are easy to tell apart.
   (`scripts/app-icon-geometry.py` recomputes it). Refraction is off: it's the
   likely cause of a vertical band Eduard saw under the blade in Xcode's
   preview (ictool renders don't show the band, so check Xcode).
+- Follow-up 3 (2026-12-13): still looked crooked; Eduard's point was the
+  uneven empty space around the mark. The glyph is now built from geometry by
+  `scripts/app-icon-geometry.py` (rerun it to regenerate both icons' SVGs):
+  the blade is a straight wedge centred on the exact 45° diagonal with square
+  ends, the shards are one trapezoid mirrored across that diagonal (inner edges
+  parallel to the blade, equal gaps), and size/offset are set so the empty
+  space is equal on all four sides. Measured on ictool renders (design
+  generation 27, the same renderer Xcode 27 uses): margins L150 T149 R150 B150
+  of 1024, blade centreline 45.4° through the diagonal. Blade/shard shadows
+  lowered to 0.35. The vertical darker band from Xcode's preview did not show up in any
+  ictool render; it lined up with the blade's shadow under the old flat end
+  cap, which no longer exists. The Dev label moved left so it clears the blade.

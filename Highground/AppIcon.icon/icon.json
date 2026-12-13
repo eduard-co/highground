@@ -69,7 +69,7 @@
       "name": "Blade",
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.55
+        "opacity": 0.35
       },
       "specular": true,
       "translucency": {
@@ -151,7 +151,7 @@
       },
       "shadow": {
         "kind": "neutral",
-        "opacity": 0.45
+        "opacity": 0.35
       },
       "specular": true,
       "translucency": {
