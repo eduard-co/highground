@@ -289,6 +289,9 @@ Rules for the match store (built in the data phase, weeks 2–3):
   resolved names, costs or images on a match.
 - Store `patchID` on every match (from `patch`, or derived from `start_time`
   when only the summary is available). Trends and benchmarks split on it.
+- Resolve a match's ids against **the game data of its own patch** (by
+  `patchID`), falling back to the nearest older bundled patch, then to the
+  newest. See docs/match-database-design.md §10 (decision 3, per-patch data).
 - When a match references an id the bundled data doesn't have (a new hero or
   item between a patch and the next app build), show a placeholder ("Hero
   #138") and, when the match's patch is newer than the bundled one, a small
@@ -501,9 +504,12 @@ the update script if a feature wants them.
 2. **Benchmark source for the stats engine.** Open. Recommended: OpenDota
    `/benchmarks` plus Eduard's own history (and own history first for Turbo),
    with STRATZ only if that proves too coarse.
-3. **Historical accuracy.** Open. Old matches will show current-patch item
-   names and costs. Recommended: accept it, and split stats by patch instead of
-   keeping old game data.
+3. **Historical accuracy. Decided 2026-12-13 (Eduard):** game data is kept
+   **per patch**. A match from an old patch shows heroes, items and abilities
+   as they were in that patch (tapping a hero in an old match opens that
+   patch's stats). This replaces the earlier "show current names on old
+   matches" recommendation. Design: docs/match-database-design.md §10;
+   the bundle starts with the last 5 patches (tasks 004 and 005).
 
 ## 12. Risks
 
