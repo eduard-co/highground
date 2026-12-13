@@ -53,7 +53,7 @@ those matches back to October 2025.
 - Needs task 002's models. If the OpenDota pacing (caching-plan C4) isn't built,
   the backfill can be its own follow-up task.
 
-### Done 2026-12-13
+### Done 2026-12-13 (commit 75f8591)
 
 - **Core** (`HighgroundCore/Sources/HighgroundCore/TrackerImport/`, all
   `#if DEBUG`): `CSV` reader (quotes, commas, line breaks), `TrackerImport`
