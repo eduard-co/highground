@@ -65,11 +65,7 @@ private struct PlayerHeader: View {
 
     var body: some View {
         HStack(spacing: 12) {
-            AsyncImage(url: player.avatarURL) { image in
-                image.resizable().scaledToFill()
-            } placeholder: {
-                Color.secondary.opacity(0.2)
-            }
+            CachedRemoteImage(url: player.avatarURL)
             .frame(width: 48, height: 48)
             .clipShape(.rect(cornerRadius: 8))
 
@@ -94,6 +90,8 @@ private struct MatchRow: View {
                 .fill(match.didWin ? Theme.radiant : Theme.dire)
                 .frame(width: 4)
                 .clipShape(.capsule)
+
+            HeroPortrait(hero: hero, width: 56)
 
             VStack(alignment: .leading, spacing: 2) {
                 HeroName(hero: hero, heroID: match.heroID)

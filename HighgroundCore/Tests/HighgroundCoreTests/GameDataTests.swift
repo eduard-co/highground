@@ -91,5 +91,34 @@ import Testing
         #expect(data.item(key: "black_king_bar") != nil)
         #expect(data.gameMode(id: 23)?.name == "Turbo")
         #expect(data.patch(id: data.manifest.patchID)?.name == data.manifest.patch)
+        #expect(data.heroes.count > 100)
+        #expect(data.hero(id: 1)?.localizedName == "Anti-Mage")
+    }
+
+    /// Every hero portrait and icon, and nearly every item icon, is bundled.
+    @Test func bundledImages() throws {
+        let data = GameData.bundled
+        let bkb = try #require(data.item(key: "black_king_bar"))
+        let icon = try #require(bkb.bundledImageURL)
+        #expect(icon.lastPathComponent == "black_king_bar.png")
+        #expect(FileManager.default.fileExists(atPath: icon.path))
+
+        let antiMage = try #require(data.hero(id: 1))
+        #expect(antiMage.bundledImageURL?.lastPathComponent == "antimage.jpg")
+        #expect(antiMage.bundledIconURL?.pathComponents.suffix(2) == ["icons", "antimage.png"])
+
+        #expect(data.heroes.values.allSatisfy { $0.bundledImageURL != nil && $0.bundledIconURL != nil })
+        let withImages = data.items.values.filter { $0.imagePath != nil }
+        let missing = withImages.filter { $0.bundledImageURL == nil }
+        // A handful of retired items have no image on the CDN.
+        #expect(missing.count < 10, "Missing icons: \(missing.map(\.key))")
+        #expect(data.manifest.imageCount ?? 0 > 600)
+    }
+
+    @Test func assetPaths() {
+        #expect(GameAssets.relativePath(for: "/apps/dota2/images/dota_react/items/bkb.png?t=1") == "items/bkb.png")
+        #expect(GameAssets.relativePath(for: "/apps/dota2/images/dota_react/heroes/icons/am.png?") == "heroes/icons/am.png")
+        #expect(GameAssets.relativePath(for: "/somewhere/else.png") == nil)
+        #expect(GameAssets.bundledURL(forPath: "/apps/dota2/images/dota_react/items/not_real.png") == nil)
     }
 }

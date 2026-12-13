@@ -1,13 +1,15 @@
 {
   "constantsVersion": "10.10.0",
   "files": [
+    "heroes.json",
     "items.json",
     "game_mode.json",
     "lobby_type.json",
     "patch.json"
   ],
-  "formatVersion": 1,
+  "formatVersion": 2,
+  "imageCount": 686,
   "patch": "7.42",
   "patchID": 61,
-  "updatedAt": "2026-12-13T19:27:32Z"
+  "updatedAt": "2026-12-13T19:36:40Z"
 }

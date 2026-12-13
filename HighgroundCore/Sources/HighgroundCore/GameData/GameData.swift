@@ -1,15 +1,16 @@
 import Foundation
 
 /// An immutable snapshot of the game data screens and calculations look
-/// things up in: items, game modes, lobby types and patches.
+/// things up in: heroes, items, game modes, lobby types and patches.
 ///
 /// The data is trimmed OpenDota constants JSON bundled in this package
 /// (`Resources/GameData`), refreshed by hand each patch with
 /// `scripts/update-game-data.sh`. It is loaded into memory once; nothing here
 /// fetches. Unknown ids return `nil`, and callers show a placeholder such as
-/// "Item #123". Heroes still come from the app's `HeroCatalog` for now.
+/// "Item #123". Images for heroes and items are bundled too (`GameAssets`).
 public struct GameData: Sendable {
     public let manifest: Manifest
+    public let heroes: [Int: Hero]
     public let items: [Int: Item]
     public let itemsByKey: [String: Item]
     public let gameModes: [Int: GameModeInfo]
@@ -19,12 +20,14 @@ public struct GameData: Sendable {
 
     public init(
         manifest: Manifest,
+        heroes: [Hero] = [],
         items: [Item],
         gameModes: [GameModeInfo],
         lobbyTypes: [LobbyTypeInfo],
         patches: [Patch]
     ) {
         self.manifest = manifest
+        self.heroes = Dictionary(heroes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.items = Dictionary(items.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.itemsByKey = Dictionary(items.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
         self.gameModes = Dictionary(gameModes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
@@ -40,10 +43,14 @@ public struct GameData: Sendable {
         public let updatedAt: Date
         /// Bumped by the update script when trimming or file layout changes.
         public let formatVersion: Int
+        /// Images bundled with this data (missing in format 1).
+        public let imageCount: Int?
         public let files: [String]
     }
 
     // MARK: Lookups
+
+    public func hero(id: Int) -> Hero? { heroes[id] }
 
     /// The item in a match slot. OpenDota uses 0 for an empty slot.
     public func item(id: Int) -> Item? {
@@ -153,6 +160,7 @@ extension GameData {
         }
         try self.init(
             manifest: file("manifest.json"),
+            heroes: file("heroes.json"),
             items: file("items.json"),
             gameModes: file("game_mode.json"),
             lobbyTypes: file("lobby_type.json"),
@@ -163,7 +171,15 @@ extension GameData {
 
     /// Decodes OpenDota constants JSON, full or trimmed by the update script.
     /// `names` is Highground's own key → display name table (`gameModeNames.json`).
-    public init(manifest: Data, items: Data, gameModes: Data, lobbyTypes: Data, patches: Data, names: Data? = nil) throws {
+    public init(
+        manifest: Data,
+        heroes: Data? = nil,
+        items: Data,
+        gameModes: Data,
+        lobbyTypes: Data,
+        patches: Data,
+        names: Data? = nil
+    ) throws {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .custom { decoder in
             let string = try decoder.singleValueContainer().decode(String.self)
@@ -171,6 +187,7 @@ extension GameData {
             throw DecodingError.dataCorrupted(.init(codingPath: decoder.codingPath, debugDescription: "Bad date \(string)"))
         }
         let names = try names.map { try JSONDecoder().decode([String: String].self, from: $0) } ?? [:]
+        let heroes = try heroes.map { try decoder.decode([String: HeroDTO].self, from: $0).values.map(\.hero) } ?? []
         let items = try decoder.decode([String: ItemDTO].self, from: items)
             .compactMap { key, dto in dto.item(key: key) }
         let gameModes = try decoder.decode([String: ModeDTO].self, from: gameModes).values
@@ -181,6 +198,7 @@ extension GameData {
             .map { Patch(id: $0.id, name: $0.name, releasedAt: $0.date) }
         self.init(
             manifest: try decoder.decode(Manifest.self, from: manifest),
+            heroes: heroes,
             items: items,
             gameModes: gameModes,
             lobbyTypes: lobbyTypes,

@@ -7,6 +7,8 @@ import SwiftData
 /// hero constants. Views read `heroes` / `hero(id:)`; call `refresh()` on
 /// launch. It downloads when the store is empty, older than `maxAge`, or
 /// written by an older `formatVersion`; otherwise it uses what's stored.
+/// Until the first download succeeds (e.g. first launch offline) it shows
+/// the heroes bundled with the app's game data.
 @Observable
 final class HeroCatalog {
     /// Bump when `HeroRecord` gains fields that need a fresh download.
@@ -18,6 +20,8 @@ final class HeroCatalog {
     private(set) var syncedAt: Date?
     private(set) var isRefreshing = false
     private(set) var lastError: String?
+    /// True while showing the bundled heroes because nothing is stored yet.
+    private(set) var usesBundledHeroes = false
 
     private let context: ModelContext
     private let client: OpenDotaClient
@@ -30,13 +34,13 @@ final class HeroCatalog {
         loadFromStore()
     }
 
-    func hero(id: Int) -> Hero? { heroes[id] }
+    func hero(id: Int) -> Hero? { heroes[id] ?? GameData.bundled.hero(id: id) }
 
     /// Heroes grouped by primary attribute, each group sorted by name.
     var byAttribute: [Hero.Attribute: [Hero]] { Hero.groupedByAttribute(heroes.values) }
 
     var needsRefresh: Bool {
-        guard !heroes.isEmpty, let state = syncState() else { return true }
+        guard !heroes.isEmpty, !usesBundledHeroes, let state = syncState() else { return true }
         return state.formatVersion < Self.formatVersion
             || now().timeIntervalSince(state.syncedAt) > Self.maxAge
     }
@@ -62,6 +66,12 @@ final class HeroCatalog {
         let records = (try? context.fetch(FetchDescriptor<HeroRecord>())) ?? []
         heroes = Dictionary(uniqueKeysWithValues: records.map { ($0.id, $0.hero) })
         syncedAt = syncState()?.syncedAt
+        if heroes.isEmpty {
+            heroes = GameData.bundled.heroes
+            usesBundledHeroes = true
+        } else {
+            usesBundledHeroes = false
+        }
     }
 
     /// Upserts by hero id and removes heroes OpenDota no longer lists.

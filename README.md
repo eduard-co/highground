@@ -24,16 +24,24 @@ attribute, searchable), Trends, Coach, Settings.
 
 ## Game data
 
-Items, game modes, lobby types and patches ship inside the app as trimmed
-OpenDota constants JSON (`HighgroundCore/Sources/HighgroundCore/Resources/GameData`).
-After a Dota patch, refresh them and commit:
+Heroes, items, game modes, lobby types and patches ship inside the app as
+trimmed OpenDota constants JSON, together with every hero portrait, hero icon
+and item icon (`HighgroundCore/Sources/HighgroundCore/Resources/GameData`), so
+the app's game screens work offline. Player avatars aren't bundled; the app
+keeps the last downloaded copy on the device.
+
+**Each patch, update everything at once.** One run refreshes all data and all
+images together and replaces the whole folder; nothing is updated piecemeal:
 
 ```bash
 scripts/update-game-data.sh
 ```
 
-The script rewrites the files and `manifest.json` (patch, dotaconstants
-version, date). `gameModeNames.json` there is hand-edited and left alone.
+It prints the patch, counts, size and any images the CDN didn't have, and
+writes `manifest.json` (patch, dotaconstants version, date). If a download
+fails, nothing changes. `gameModeNames.json` there is hand-edited and kept.
+Then run the tests, check the diff and commit. Shipping Valve's art publicly
+needs a rules check first (PLAN.md section 7).
 
 ## Platforms
 

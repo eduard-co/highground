@@ -315,7 +315,20 @@ Resources/GameData/
   benchmarks.json  hero_stats.json       (G3, per decision 2)
   patchnotes.json                        (G4, recent patches only)
   rankMedals.json  gameModeNames.json  itemCategories.json   (ours, hand-edited)
+  images/items/*.png              item icons (88×64)
+  images/heroes/*.jpg             hero portraits (256×144, stored as JPEG)
+  images/heroes/icons/*.png       hero minimap icons (32×32)
 ```
+
+**Images are bundled too** (Eduard, 2026-12-13), so every screen works
+offline. The script downloads each image path named in `heroes.json` and
+`items.json` from Valve's CDN and stores it under `images/` with the CDN path
+after `/apps/dota2/images/dota_react/`. `GameAssets` in Core maps an
+`img`/`icon` path to the bundled file; the app falls back to the CDN only for
+an image that isn't bundled. About 690 images, roughly 9 MB on disk. Player
+avatars are per-user, so they aren't bundled; the app keeps the last
+downloaded copy in its Caches folder. Shipping Valve's art publicly needs the
+rules check in PLAN.md section 7.
 
 The script trims what we never read (ability lore, item lore, old patch
 notes), so `abilities.json` drops well under its 2 MB raw size. The files keep
@@ -352,14 +365,22 @@ store is added.
 
 ### 7.2 The per-patch update (manual, every few weeks)
 
-One script, `scripts/update-game-data.sh` (or a small Swift command in the
-package), run on the Mac when a patch drops:
+**Rule: every update refreshes everything** (Eduard, 2026-12-13). One run of
+the script re-downloads all data files and all images and replaces the whole
+bundled folder, so data and images always come from the same patch. Nothing
+is updated piecemeal. The run stages everything in a temporary folder and
+swaps it in only when all data files downloaded, so a failed run changes
+nothing. The hand-edited files (`gameModeNames.json`, later `rankMedals.json`
+and `itemCategories.json`) are carried over untouched.
+
+One script, `scripts/update-game-data.sh`, run on the Mac when a patch drops:
 
 1. Download each constants resource from OpenDota (`/constants/{name}`),
    falling back to the `dotaconstants` npm package if the API is down.
 2. From G3: download benchmarks for every hero and `heroStats`, throttled to
    stay under ~60 requests/minute.
-3. Trim unused fields, write the files and `manifest.json`.
+3. Trim unused fields, download every image named in the data, write the
+   files and `manifest.json`.
 4. Print a summary of what changed: new or removed heroes and items, item
    cost changes, new items missing from `itemCategories.json`, new facets.
 5. Run `swift test --package-path HighgroundCore`. Golden fixtures that use

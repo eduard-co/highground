@@ -167,7 +167,8 @@ private struct PlayerRow: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
-            HStack(alignment: .firstTextBaseline) {
+            HStack(alignment: .center, spacing: 10) {
+                HeroPortrait(hero: heroCatalog.hero(id: player.heroID), width: 56)
                 VStack(alignment: .leading, spacing: 2) {
                     HStack(spacing: 6) {
                         HeroName(hero: heroCatalog.hero(id: player.heroID), heroID: player.heroID)
@@ -252,7 +253,7 @@ private struct ItemsRow: View {
     }
 }
 
-/// An item icon from the bundled game data. Empty slots are a dim box;
+/// An item icon, bundled with the app (works offline). Empty slots are a dim box;
 /// ids the data doesn't know yet show as "#123".
 private struct ItemIcon: View {
     let itemID: Int
@@ -266,12 +267,8 @@ private struct ItemIcon: View {
         Group {
             if itemID == 0 {
                 Color.secondary.opacity(0.12)
-            } else if let url = item?.imageURL {
-                AsyncImage(url: url) { image in
-                    image.resizable().scaledToFill()
-                } placeholder: {
-                    Color.secondary.opacity(0.25)
-                }
+            } else if let item {
+                GameImage(item: item)
             } else {
                 Text("#\(itemID)")
                     .font(.system(size: 9).monospacedDigit())

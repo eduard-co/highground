@@ -18,9 +18,11 @@ Highground (app target)            SwiftUI views, theming, SwiftData, Foundation
 - The AI sits behind the `Coach` protocol. The iOS implementation (in the app
   target) uses Foundation Models.
 - Code computes the stats; the model only explains them.
-- Game data is never a Swift literal. Heroes come from OpenDota constants at
-  runtime (for now); items, game modes, lobby types and patches are OpenDota
-  constants JSON bundled in `HighgroundCore` (see "Game data" below).
+- Game data is never a Swift literal. Heroes, items, game modes, lobby types,
+  patches and their images are OpenDota constants and CDN images bundled in
+  `HighgroundCore` (see "Game data" below). Heroes are also still downloaded
+  daily into SwiftData for now; the bundled copy covers the first launch and
+  offline use.
 - Every StatsEngine calculation gets a golden fixture in
   `HighgroundCore/Tests/HighgroundCoreTests/Fixtures`.
 
@@ -72,9 +74,9 @@ Heroes live in the app's SwiftData store and are the base later features
 ## Game data
 
 `HighgroundCore.GameData` is an immutable, in-memory snapshot of the
-reference data screens look things up in. Today it holds items (`Item`: id,
-key, name, cost, quality, components, icon path), game modes, lobby types and
-patches. The full plan, including what moves here next (heroes, abilities,
+reference data screens look things up in. Today it holds heroes, items
+(`Item`: id, key, name, cost, quality, components, icon path), game modes,
+lobby types and patches. The full plan, including what moves here next (heroes, abilities,
 rank medals), is in [game-data-plan.md](game-data-plan.md).
 
 - **Files:** `HighgroundCore/Sources/HighgroundCore/Resources/GameData/`,
@@ -93,7 +95,16 @@ rank medals), is in [game-data-plan.md](game-data-plan.md).
   run `swift test`, commit.
 - **Tests:** `GameDataTests` decodes trimmed copies in
   `Fixtures/constants/` and checks that the real bundle loads.
-- **Icons** load from the Steam CDN at `Item.imageURL`, like hero portraits.
+- **Images:** item icons, hero portraits (JPEG) and hero minimap icons are
+  bundled under `images/`, mirroring the CDN path. `GameAssets.bundledURL`
+  maps an OpenDota `img`/`icon` path to the file; `Item.bundledImageURL`,
+  `Hero.bundledImageURL` and `Hero.bundledIconURL` wrap it. In the app,
+  `GameImage` / `HeroPortrait` (`Theme/GameImages.swift`) show the bundled
+  file and fall back to the CDN URL only if it's missing.
+- **Avatars:** `CachedRemoteImage` keeps each downloaded Steam avatar in
+  Caches/RemoteImages and shows that copy first (also offline).
+- **Updating is all or nothing:** one script run refreshes every data file
+  and image together (see the README).
 
 ## Folders
 
