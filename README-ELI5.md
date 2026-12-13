@@ -98,6 +98,20 @@ a sidebar.
 
 ## Decisions already made
 
+- **Which games count:** only All Pick, Ranked and Turbo. Other modes are
+  ignored.
+- **Refreshing:** the match list refreshes by itself when you open the app.
+  The app never asks OpenDota to analyse ("parse") a game on its own; only
+  the Parse button does.
+- **Other people's games** aren't kept forever; they can be cleared out.
+  Yours are kept forever.
+- **Ratings:** your own rating always wins. A calculated rating only shows
+  when all the numbers it needs are there; the app never fills in guesses.
+- **Comparing your games:** against both OpenDota's averages for your rank
+  and your own past games.
+- **Your tracker sheets:** your ratings, written reviews, MMR and conduct are
+  imported; the text the sheets wrote automatically is not (the app writes
+  its own).
 - **Old matches show their own patch:** a game from an older patch shows
   heroes, items and abilities as they were in that patch, not today's
   ([design](docs/match-database-design.md), tasks 004 and 005).
@@ -117,12 +131,10 @@ a sidebar.
 ## Still open
 
 - **Saving matches** ([plan](docs/caching-plan.md)): still open is whether
-  to cap how much is stored, whether to download every new match
-  automatically, and whether to fetch games from before the app was
-  installed.
-
-- **What to compare your games against** ("benchmarks"): OpenDota's numbers,
-  your own past games, or both.
+  to cap how much is stored, and whether each new game's full details are
+  downloaded before you open it.
+- **Typing in MMR and conduct:** maybe small forms later; for now they only
+  come from the tracker import.
 - **Valve's rules on using their art** (hero and item pictures) must be
   checked before the app goes public. The name can't include "Dota" or other
   Valve names, and the app will say it isn't affiliated with Valve.

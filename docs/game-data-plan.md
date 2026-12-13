@@ -501,9 +501,9 @@ the update script if a feature wants them.
 
 1. **Bundle or fetch? Decided 2026-12-13:** bundle only, update by hand each
    patch; maybe our own data server later if the app makes money.
-2. **Benchmark source for the stats engine.** Open. Recommended: OpenDota
-   `/benchmarks` plus Eduard's own history (and own history first for Turbo),
-   with STRATZ only if that proves too coarse.
+2. **Benchmark source for the stats engine. Decided 2026-12-13 (Eduard):
+   both** OpenDota's rank averages (`/benchmarks`) and Eduard's own history,
+   with own history first for Turbo; STRATZ only if that proves too coarse.
 3. **Historical accuracy. Decided 2026-12-13 (Eduard):** game data is kept
    **per patch**. A match from an old patch shows heroes, items and abilities
    as they were in that patch (tapping a hero in an old match opens that

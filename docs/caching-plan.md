@@ -28,6 +28,18 @@ the ones below.
    store synced through CloudKit's *private* database, so iPhone, iPad and
    Mac share one history. Only the user can read it, it counts against their
    iCloud storage (not ours), and we run no server.
+3. **Refresh the match list automatically, never parse automatically.**
+   Opening the app (and coming back to it) refreshes the match list. Parse
+   requests are only ever sent when the user taps Parse; the app never asks
+   OpenDota to parse on its own (task 009). This replaces the auto-parse part
+   of C4.
+4. **Only All Pick, Ranked and Turbo matches are tracked.** Other modes are
+   dropped at fetch, import and store (task 008).
+5. **Other people's matches are not kept forever.** "Keep forever" (1) covers
+   the user's own matches only. Matches opened from someone else's profile
+   are a cache that can be evicted or deleted (task 011).
+6. **While a parse is running, the match screen can't be left with Back**
+   (later; task 010), so a parse isn't abandoned halfway.
 
 ---
 
@@ -92,9 +104,8 @@ Rules:
   `MatchParser`'s refetch), write it to the store, before the screen renders.
 - **Open from the store first.** A final copy means no network call at all.
   A non-final copy shows immediately and refreshes only under the rules above.
-- **Parse requests:** the Parse button exists. A later step (C4) can request
-  parses automatically for your new unparsed matches, once per match, and
-  remember that it asked so other devices don't ask again (that flag syncs).
+- **Parse requests:** only from the Parse button. Decided 2026-12-13: the
+  app never requests parses automatically (decision 3 above).
 
 ## 4. Keeping the history complete from install
 
@@ -261,8 +272,8 @@ with the same match id. That's harmless because OpenDota sends the same data:
 - **C3 iCloud sync.** Turn on the private CloudKit database, capabilities and
   entitlements, dedup pass, iCloud status in Settings. Needs the Apple
   Developer account and the CloudKit container created.
-- **C4 Client hygiene and auto-parse.** Request sharing, pacing, 429
-  back-off, daily counter; automatic parse requests for new matches.
+- **C4 Client hygiene.** Request sharing, pacing, 429 back-off, daily
+  counter. (No automatic parse requests: decided 2026-12-13.)
 - **C5 Settings → Storage** and "Delete all match history".
 
 ## 11. Still open for Eduard
@@ -270,16 +281,13 @@ with the same match id. That's harmless because OpenDota sends the same data:
 1. **Size cap:** with "keep forever" and iCloud, is there any cap or
    trimming? Proposed: none for now; Settings shows the size, and if it ever
    matters, old matches can drop their raw JSON and keep the summary.
-2. **Auto-download details:** fetch full details (and request parses) for
-   every new match of yours automatically, so the coach and trends have them
-   without you opening each match? Up to ~20 calls when 20 new games appear.
-   Recommended: yes, after C4's pacing exists.
-3. **History from before install:** backfill older matches
-   (`/players/{id}/matches` lists them all in one call; details are one call
-   each, and replays older than ~2 weeks can't be parsed any more)? At ~2,000
-   calls a day without a key that's a slow trickle; a free OpenDota API key
-   helps. Recommended: summaries for everything (one call), details only on
-   demand; decide when trends are built.
-4. **Other people's matches** (opened from a friend's profile later): kept
-   forever too under decision 1, or only your own? Plan assumes all fetched
-   matches are kept.
+2. **Auto-download details:** decided in part (2026-12-13): the match *list*
+   refreshes automatically and parses are never requested automatically.
+   Whether full details of each new match are also downloaded without
+   opening it is not confirmed; until then details are fetched when a match
+   is opened.
+3. **History from before install:** for Eduard's own tracked games, the
+   Debug-only tracker import backfills back to Oct 2025 (task 003). For
+   other users: summaries for everything (one call), details only on demand;
+   decide when trends are built.
+4. ~~Other people's matches~~: decided, not kept forever (decision 5).
