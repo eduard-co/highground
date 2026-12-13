@@ -109,7 +109,7 @@ Final shape:
   Notes tabs disagree on games, heroes or results; test
   `matchLogMatchesTheSeasonsTab` checks games and wins per tracker and season
   against both Seasons tabs and that every game becomes a match-list row.
-  47 core tests pass; Debug (iOS, macOS) and Release compile; the Release
+  Commit 03f6713. 47 core tests pass; Debug (iOS, macOS) and Release compile; the Release
   app has 0 tracker files.
 - **Not used yet:** the sheet's Position column is in the typed file but
   not stored (the store's position field is for edits made in the app).
