@@ -48,7 +48,7 @@ designed in docs/match-database-design.md.
 - This is a large task; split C3 (iCloud) into its own task if it gets long.
 - Task 003 (tracker import) depends on this.
 
-### Done 2026-12-13
+### Done 2026-12-13 (commit a52d7ef)
 
 - **Core** (`HighgroundCore/Sources/HighgroundCore/MatchStore/`): value types
   `StoredMatch`, `PlayerMatch`, `MatchAnnotation`, `MMRCheckpoint`,
