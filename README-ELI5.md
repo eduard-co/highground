@@ -53,9 +53,10 @@ Five sections:
   Tap one to see the whole scoreboard: who won, the score, both teams, every
   player's hero, kills/deaths/assists, gold, experience, last hits and
   items. Your own row is highlighted in gold.
-- **Heroes:** every hero, grouped by strength (red), agility (green),
-  intelligence (blue) and universal (purple). Those colours are used for
-  heroes everywhere in the app.
+- **Heroes:** every hero as a grid of pictures, grouped by strength (red),
+  agility (green), intelligence (blue) and universal (purple). Those colours
+  are used for heroes everywhere in the app. You can search, show only melee
+  or ranged heroes, and tap a hero to see its roles and base stats.
 - **Trends, Coach, Settings:** placeholders for now.
 
 On iPhone the sections are a tab bar at the bottom; on iPad and Mac they're

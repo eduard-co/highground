@@ -21,8 +21,9 @@ Not affiliated with or endorsed by Valve Corporation.
   plan, coach spec
 - `scripts/`: `update-game-data.sh`, run by hand each Dota patch
 
-Tabs: Matches (tap a match for its scoreboard), Heroes (all heroes grouped by
-attribute, searchable), Trends, Coach, Settings.
+Tabs: Matches (tap a match for its scoreboard), Heroes (portrait grid grouped
+by attribute, searchable and filterable; tap a hero for its page), Trends,
+Coach, Settings.
 
 ## Game data
 

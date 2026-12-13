@@ -69,7 +69,15 @@ Heroes live in the app's SwiftData store and are the base later features
   Switch to a SwiftData migration plan once it holds user data.
 - **Colours:** `Hero.Attribute.color` in `Theme.swift` is the single source:
   strength red, agility green, intelligence blue, universal purple. Show a
-  hero with `HeroName`, which applies it.
+  hero with `HeroName`, which applies it; `AttributeBadge` is the small
+  coloured S/A/I/U circle.
+- **Heroes tab:** `HeroesView` is a portrait grid per attribute (adaptive
+  columns, so iPad and Mac show more per row), searchable by name, alias or
+  role, with a Melee/Ranged filter. Tapping a hero opens `HeroDetailView`:
+  portrait header with name, attribute and attack type, roles, attributes
+  with gain per level, defence, attack, mobility and vision. Stats are
+  OpenDota's base values (before attribute bonuses), shown as given rather
+  than recomputed, since the formulas change between patches.
 
 ## Game data
 
