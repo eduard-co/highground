@@ -1,0 +1,58 @@
+import SwiftUI
+
+/// The app's top-level tabs. The tab bar is standard SwiftUI so it gets
+/// Liquid Glass from the system (PLAN.md section 5).
+enum AppTab: String, CaseIterable, Identifiable {
+    case matches, trends, coach, settings
+
+    var id: Self { self }
+
+    var title: LocalizedStringKey {
+        switch self {
+        case .matches: "Matches"
+        case .trends: "Trends"
+        case .coach: "Coach"
+        case .settings: "Settings"
+        }
+    }
+
+    var systemImage: String {
+        switch self {
+        case .matches: "list.bullet.rectangle"
+        case .trends: "chart.line.uptrend.xyaxis"
+        case .coach: "sparkles"
+        case .settings: "gearshape"
+        }
+    }
+}
+
+struct RootView: View {
+    @State private var selection: AppTab = .matches
+
+    var body: some View {
+        TabView(selection: $selection) {
+            ForEach(AppTab.allCases) { tab in
+                Tab(tab.title, systemImage: tab.systemImage, value: tab) {
+                    NavigationStack {
+                        screen(for: tab)
+                    }
+                }
+            }
+        }
+        .tint(Theme.gold)
+    }
+
+    @ViewBuilder
+    private func screen(for tab: AppTab) -> some View {
+        switch tab {
+        case .matches: MatchesView()
+        case .trends: TrendsView()
+        case .coach: CoachView()
+        case .settings: SettingsView()
+        }
+    }
+}
+
+#Preview {
+    RootView()
+}
