@@ -473,6 +473,10 @@ my notes and ratings", since only those can't be re-downloaded.
 
 ## 10. Per-patch game data (decided 2026-12-13)
 
+**Built 2026-12-24 (task 004), starting at 7.42a.** Eduard chose to begin with
+the latest patch and add each new one, letter patches included, instead of
+filling in older ones.
+
 Eduard: everything is versioned per patch, so looking at an old match from
 an old patch and tapping one of its heroes shows that hero **as it was in
 that patch**. This supersedes game-data-plan decision 3 (which recommended
@@ -486,7 +490,11 @@ showing current names and costs on old matches).
 - **Game data becomes a set of snapshots, one per patch**, instead of one
   current snapshot. `GameData` (Core) gains a lookup:
   `GameData.snapshot(forPatchID:)` and `snapshot(at date:)`, with the rule
-  "exact patch, else the nearest older bundled patch, else the newest".
+  "exact patch (its newest bundled letter), else the nearest older bundled
+  patch, else the oldest bundled one". The last case is a match older than the
+  whole database, and the oldest patch is the closest to it. The snapshot says
+  whether it's an exact match (`isExactPatch`), so a screen can be honest
+  about it.
   `GameData.current` stays as the newest snapshot for screens with no match
   context (Heroes tab, Settings).
 - **Screens pass the patch down.** A match screen resolves heroes, items,
@@ -497,25 +505,30 @@ showing current names and costs on old matches).
 - **Stats engine:** item costs, components, XP table and hero attributes
   used for a match come from that match's patch, so old numbers stay right.
 - **Letter patches** (7.42a): OpenDota's `patch` list only has the main
-  patch ids. Snapshots are per main patch at first, taken at the patch's
-  last letter version; letter-level snapshots can come later if needed.
+  patch ids and gives no dates for letters. Each letter gets its own folder,
+  but a match only knows its main patch, so it uses the newest bundled letter
+  of that patch.
 
 ### Bundle layout
 
 ```
 GameData/
-  patches.json                 list of bundled patches: id, name, date, folder
-  patches/7.42/heroes.json …   one folder per patch, same files as today
-  patches/7.41/…
-  images/<hash or path>        shared; a patch only stores images that differ
-  manifest.json                per-patch source version and generated date
+  patches.json            bundled patches: folder, version, patchID, main patch date
+  patches/7.42a/          heroes, items, abilities, hero_abilities, aghs_desc,
+                          ability_ids, patchnotes, manifest (.json)
+  patches/<next>/ …
+  images/                 shared by all patches
+  game_mode.json  lobby_type.json  patch.json  gameModeNames.json    shared
 ```
 
-Images are shared across patches and only duplicated when the picture
-changed, to keep the app size down. `gameModeNames.json`, game modes, lobby
-types and seasons are not patch-specific and stay at the top level.
+Images are shared, one copy each. An image is kept as long as any bundled
+patch uses it. If a picture changes, the new one is shown for every patch and
+the update script lists it; keeping both versions wasn't worth the extra
+lookup.
 
 ### Where old data comes from
+
+Not planned for now (task 005 is blocked). Kept in case it's wanted later:
 
 OpenDota's `/constants` only serves the current patch. Old patches come
 from past versions of the `dotaconstants` package (the source of those
@@ -528,8 +541,10 @@ they stay current-only unless captured when a patch is live.
 ### Build order
 
 - **P1** Core: per-patch snapshot loading and lookup, `patchID` on every
-  match resolve, tests. Bundle still holds one patch (task 004).
-- **P2** Script and bundle: build the last 5 patches (task 005).
+  match resolve, tests. Done (task 004).
+- **P2** Script and bundle: one folder per patch from 7.42a on. Done (task
+  004). Older patches: not planned (task 005).
 - **P3** Screens pass the match's snapshot through (match page, hero page
-  from a match, stats engine).
+  from a match, stats engine). Match page done (task 004). A hero can't be
+  opened from a match yet, and the stats engine isn't built.
 

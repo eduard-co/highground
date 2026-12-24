@@ -1,6 +1,9 @@
 # Game data plan
 
-Status: plan, not implemented (except heroes, see "What exists today").
+Status: partly built. Since 2026-12-24 the app has a per-patch database
+starting at 7.42a: heroes, items, abilities, hero kits, patch notes and images
+(task 004; see "What exists today"). The rest of this document is the plan as
+written on 2026-12-13; where the two differ, "What exists today" is right.
 Written 2026-12-13, against dotaconstants 10.10.0 (published 2026-12-10,
 current patch 7.42, OpenDota patch id 61). Updated 2026-12-13 with Eduard's
 decision: **game data ships inside the app only**, updated by hand each patch.
@@ -50,26 +53,27 @@ separate store. It only *references* this data by id or key, see section 5.
 
 ## 2. What exists today
 
-Built by the hero-database work (2026-12-13), and this plan builds on it:
+Built in task 004 (2026-12-24); details in [architecture.md](architecture.md),
+"Game data":
 
-- `HighgroundCore/Models/Hero.swift`: `Hero` value type with `Attribute`
-  (`str/agi/int/all`), `AttackType`, roles, aliases, image paths, base `Stats`.
-  `Hero.groupedByAttribute(_:)`.
-- `OpenDotaClient.heroes()`: `GET /constants/heroes`, decoded via `HeroDTO`.
-- `Highground/Data/HeroRecord.swift`: SwiftData `HeroRecord` (unique `id`,
-  indexed `primaryAttributeRaw`, nested stats stored as a JSON blob) and
-  `CatalogSyncState` (one row per catalog: `syncedAt`, `formatVersion`).
-- `Highground/Data/HeroCatalog.swift`: `@Observable` catalog that loads from
-  the store, refreshes when empty, older than 24 h or on a format bump,
-  upserts by id and deletes heroes OpenDota stopped listing.
-- `Item` exists in Core as a stub (`id`, `name`).
+- **Bundle:** one folder per patch under `Resources/GameData/patches/`, listed
+  in `patches.json`, with shared game modes, lobby types, patch list and images.
+- **Core:** `Hero`, full `Item`, `Ability`, `HeroKit` (ability slots, talents
+  by tier, Scepter, Shard), `PatchNotes`, and `GameDataLibrary` for the lookup
+  by patch. This covers the data side of G1, G2 and the patch notes of G4.
+- **App:** `HeroCatalog` reads `GameData.current`; the match page uses its
+  match's patch. The daily hero download, `HeroRecord`, `CatalogSyncState` and
+  their store are gone.
 
-The Core `Hero` model, its attribute grouping and colours, and the Heroes tab
-stay as they are. What changes with the bundled-only decision is where heroes
-come from: when phase G1 is built, `HeroCatalog` stops downloading
-`/constants/heroes` daily and reads heroes from the bundled game data instead.
-`HeroRecord` and `CatalogSyncState` are then no longer needed for game data
-(section 6); the daily-refresh and format-version logic go away with them.
+Not built: regions, permanent buffs, XP table, rank medals, item categories,
+benchmarks and hero stats, screens for abilities and talents, decoding a
+match's skill build, and a `GameDataSource` protocol (`GameDataLibrary` takes a
+load function, which is the seam a server would use).
+
+Different from the sketches below: facets are left out, since the game no
+longer has them, and ability ids are a lookup table rather than a field on
+`Ability`. Ability icons aren't bundled, because no screen shows them yet and
+they'd add an estimated 10 to 20 MB.
 
 ---
 
@@ -245,8 +249,7 @@ return `nil` and callers show a placeholder ("Hero #138") rather than failing.
 
 Decoders for each dotaconstants file live in Core (`GameData/Decoding/`),
 taking `Data` and returning entities. The app never calls `/constants` at
-runtime; `OpenDotaClient.heroes()` stays only as long as `HeroCatalog` uses it
-(until G1). Keeping the
+runtime. Keeping the
 decoders in Core means the app, the tests and the Kotlin port all read the
 same raw JSON the same way.
 
@@ -291,7 +294,7 @@ Rules for the match store (built in the data phase, weeks 2–3):
   when only the summary is available). Trends and benchmarks split on it.
 - Resolve a match's ids against **the game data of its own patch** (by
   `patchID`), falling back to the nearest older bundled patch, then to the
-  newest. See docs/match-database-design.md §10 (decision 3, per-patch data).
+  oldest bundled one. See docs/match-database-design.md §10 (decision 3, per-patch data).
 - When a match references an id the bundled data doesn't have (a new hero or
   item between a patch and the next app build), show a placeholder ("Hero
   #138") and, when the match's patch is newer than the bundled one, a small
@@ -307,6 +310,9 @@ resources (`Sources/HighgroundCore/Resources/GameData/`), loaded with
 `Bundle.module`, which is Foundation-only and fine for the Kotlin rule. One
 copy then serves the app, the Core tests and, by copying the folder, the
 Android port.
+
+Planned layout as first sketched (flat). The built one has a folder per patch,
+see docs/match-database-design.md §10.
 
 ```
 Resources/GameData/
@@ -338,19 +344,15 @@ notes), so `abilities.json` drops well under its 2 MB raw size. The files keep
 dotaconstants' shape apart from removed fields, so the decoders and the
 fixtures don't care whether a file came from the bundle or the API.
 
-**In memory at runtime.** `GameData.bundled()` decodes the files once at
-launch, off the main thread, into the immutable snapshot (section 4.3). An
-`@Observable` `GameDataStore` in the app holds it and puts it in the
-environment; `HeroCatalog` becomes a thin view over it (heroes grouped by
-attribute, search), and an `ItemCatalog` does the same for items. The data
+**In memory at runtime.** `GameDataLibrary` decodes each patch once, when it's
+first needed, into the immutable snapshot (section 4.3). `HeroCatalog` is a
+thin view over the newest one (heroes grouped by attribute). The data
 is read-only and a few MB, so there's no reason to copy it into SwiftData.
 
-**SwiftData is for match and player data only.** Once game data leaves
-SwiftData, `HeroRecord` and `CatalogSyncState` can be removed, and the store
+**SwiftData is for match and player data only.** Since 2026-12-24 the store
 holds only data that can't be re-created for free (fetched matches, parse
-results). So `HighgroundApp.makeContainer()`'s "delete and rebuild" fallback
-should become a real SwiftData migration plan at the same time as the match
-store is added.
+results). It has a real SwiftData migration plan and is never deleted to
+recover from an error.
 
 ---
 
@@ -368,24 +370,28 @@ store is added.
 
 ### 7.2 The per-patch update (manual, every few weeks)
 
-**Rule: every update refreshes everything** (Eduard, 2026-12-13). One run of
-the script re-downloads all data files and all images and replaces the whole
-bundled folder, so data and images always come from the same patch. Nothing
-is updated piecemeal. The run stages everything in a temporary folder and
+Step-by-step guide: [UPDATING-GAME-DATA.md](UPDATING-GAME-DATA.md).
+
+**Rule: every update refreshes everything about the current patch** (Eduard,
+2026-12-13; per patch since 2026-12-24). One run of the script re-downloads
+all of that patch's data files and all images and writes that patch's folder.
+Nothing is updated piecemeal, and other patches' folders are never changed. The run stages everything in a temporary folder and
 swaps it in only when all data files downloaded, so a failed run changes
 nothing. The hand-edited files (`gameModeNames.json`, later `rankMedals.json`
 and `itemCategories.json`) are carried over untouched.
 
 One script, `scripts/update-game-data.sh`, run on the Mac when a patch drops:
 
-1. Download each constants resource from OpenDota (`/constants/{name}`),
-   falling back to the `dotaconstants` npm package if the API is down.
+1. Download each constants resource from OpenDota (`/constants/{name}`). (If
+   the API is down, the `dotaconstants` npm package has the same files; the
+   script doesn't fall back to it by itself.)
 2. From G3: download benchmarks for every hero and `heroStats`, throttled to
    stay under ~60 requests/minute.
 3. Trim unused fields, download every image named in the data, write the
    files and `manifest.json`.
-4. Print a summary of what changed: new or removed heroes and items, item
-   cost changes, new items missing from `itemCategories.json`, new facets.
+4. Print what changed against the previous bundled patch: new or removed
+   heroes, items and abilities, item cost changes, and how many descriptions
+   changed. Later: new items missing from `itemCategories.json`.
 5. Run `swift test --package-path HighgroundCore`. Golden fixtures that use
    their own trimmed copies keep passing; a test that decodes the full
    bundle catches shape changes from dotaconstants.
@@ -446,7 +452,9 @@ to the cloud model for weekly reviews.
 
 Phase numbers are for this plan; they slot into PLAN.md's roadmap as noted.
 
-**G0: Heroes** (done 2026-12-13). Hero model, SwiftData store with daily OpenDota refresh, Heroes tab. The refresh moves to bundled data in G1.
+**G0: Heroes** (done 2026-12-13). Hero model and Heroes tab. Bundled data since 2026-12-24.
+
+What's built of G1, G2 and G4 is listed in section 2.
 
 **G1: Match essentials** (PLAN weeks 2–3, with the match store)
 - Core: full `Item`, `GameModeInfo`, `LobbyTypeInfo`, `Region`, `Patch`,
@@ -509,7 +517,9 @@ the update script if a feature wants them.
    as they were in that patch (tapping a hero in an old match opens that
    patch's stats). This replaces the earlier "show current names on old
    matches" recommendation. Design: docs/match-database-design.md §10;
-   the bundle starts with the last 5 patches (tasks 004 and 005).
+   built in task 004. On 2026-12-24 Eduard chose to start with the latest
+   patch (7.42a) and add each new one, so older patches aren't bundled
+   (task 005).
 
 ## 12. Risks
 

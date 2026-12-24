@@ -2,7 +2,7 @@
 
 The plain-language version of this project. For the full details, see
 [README.md](README.md), [PLAN.md](PLAN.md) and the [docs](docs) folder.
-Last updated 13 December 2026.
+Last updated 24 December 2026.
 
 ## What is it?
 
@@ -27,11 +27,12 @@ Think of it as four pieces:
    profile needs "Expose Public Match Data" turned on.)
 
 2. **Knowing the game.** To show "Black King Bar" instead of "item 116", the
-   app needs a dictionary of every hero and item, with their pictures. That
-   dictionary (the **game data**) is packed inside the app, so it works with
-   no internet. When Valve releases a new patch, we run one script that
-   downloads everything again (all the data and all the pictures together),
-   then build a new version of the app.
+   app needs a dictionary of every hero, item and ability, with pictures of
+   the heroes and items. That dictionary (the **game data**) is packed inside
+   the app, so it works with no internet. It has one chapter per patch,
+   starting with 7.42a. When Valve releases a new patch, we run one script
+   that adds a new chapter, then build a new version of the app
+   ([how](docs/UPDATING-GAME-DATA.md)).
 
 3. **Doing the maths.** Plain code (not AI) works out the numbers: how your
    farm, deaths, items and so on compare with what's normal for that hero.
@@ -115,11 +116,13 @@ a sidebar.
   its own).
 - **Old matches show their own patch:** a game from an older patch shows
   heroes, items and abilities as they were in that patch, not today's
-  ([design](docs/match-database-design.md), tasks 004 and 005).
+  ([design](docs/match-database-design.md)). This works from 7.42a on; games
+  from before that use 7.42a's data, the oldest the app has.
 - **Platforms:** iPhone, iPad and Mac, using one shared app.
 - **No Apple Intelligence on a device?** Hide the AI features, keep the rest.
-- **Game data:** packed into the app (data and pictures), updated by hand
-  each patch with one script that refreshes everything at once.
+- **Game data:** packed into the app (data and pictures), one chapter per
+  patch, updated by hand with one script. We started with the latest patch
+  and add each new one; older patches aren't filled in.
 - **Match history:** every match is saved the first time it's downloaded,
   so OpenDota isn't asked again, and kept forever from the day the app is
   installed. Saved matches open with no internet, and the match list keeps

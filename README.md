@@ -18,8 +18,8 @@ Not affiliated with or endorsed by Valve Corporation.
 - `HighgroundCore/`: pure-Swift package with the models, OpenDota client,
   match store rules (`MatchStore`, `CachePolicy`, `MatchRepository`), stats
   engine, trends and the `Coach` protocol
-- `docs/`: architecture (incl. the hero database and game data), game data
-  plan, coach spec
+- `docs/`: architecture (incl. game data), game data plan, updating guide,
+  coach spec
 - `scripts/`: `update-game-data.sh`, run by hand each Dota patch
 
 Xcode's navigator shows every top-level file and folder (non-code folders are
@@ -34,30 +34,31 @@ Coach, Settings.
 
 ## Game data
 
-Heroes, items, game modes, lobby types and patches ship inside the app as
-trimmed OpenDota constants JSON, together with every hero portrait, hero icon
-and item icon (`HighgroundCore/Sources/HighgroundCore/Resources/GameData`), so
-the app's game screens work offline. Player avatars aren't bundled; the app
-keeps the last downloaded copy on the device.
+Heroes, items, abilities, talents, Aghanim's upgrades and patch notes ship
+inside the app as trimmed OpenDota constants JSON, one folder per Dota patch
+starting at 7.42a, together with every hero portrait, hero icon and item icon
+(`HighgroundCore/Sources/HighgroundCore/Resources/GameData`). The app never
+downloads game data, so its game screens work offline, and a match uses the
+data of its own patch when that patch is bundled. Player avatars aren't
+bundled; the app keeps the last downloaded copy on the device.
 
-**Each patch, update everything at once.** One run refreshes all data and all
-images together and replaces the whole folder; nothing is updated piecemeal:
+**Each patch, letter patches included,** add it to the database:
 
 ```bash
 scripts/update-game-data.sh
 ```
 
-It prints the patch, counts, size and any images the CDN didn't have, and
-writes `manifest.json` (patch, dotaconstants version, date). If a download
-fails, nothing changes. `gameModeNames.json` there is hand-edited and kept.
-Then run the tests, check the diff and commit. Shipping Valve's art publicly
+One run writes the current patch's folder and the shared files, leaves other
+patches alone and prints what changed. If the data can't be downloaded,
+nothing changes. Then follow the rest of
+[docs/UPDATING-GAME-DATA.md](docs/UPDATING-GAME-DATA.md). Shipping Valve's art publicly
 needs a rules check first (PLAN.md section 7).
 
 ## Match store
 
 Everything downloaded from OpenDota is kept forever in its own SwiftData
 store (`Matches.store`, models in `Highground/Data/MatchStoreSchema.swift`),
-separate from the local hero store. Screens read through `MatchRepository`:
+separate from the read-only game data. Screens read through `MatchRepository`:
 stored copy first, then OpenDota, then the store. The same store holds the
 player's own records (match notes and ratings, MMR checkpoints, conduct
 summaries) and profile snapshots. Models follow CloudKit's rules (no unique

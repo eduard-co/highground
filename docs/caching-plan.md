@@ -16,9 +16,8 @@ history is kept forever and synced through the user's own iCloud.
 
 Out of scope: game reference data (heroes, items, modes, images). It's
 bundled and updated by hand per patch ([game-data-plan.md](game-data-plan.md)).
-The one leftover is `HeroCatalog`'s daily `/constants/heroes` download, which
-phase G1 removes. Until then it is the only background OpenDota call besides
-the ones below.
+The app never downloads any of it (the old daily hero download was removed on
+2026-12-24).
 
 ## Decided (Eduard, 2026-12-13)
 
@@ -51,7 +50,6 @@ the ones below.
 | `GET /players/{id}/recentMatches` | Matches list | Same |
 | `GET /matches/{id}` | Match screen | **Every time a match is opened**, nothing kept |
 | `POST /request/{id}`, `GET /request/{job}` | Parse button | Only when tapped |
-| `GET /constants/heroes` | `HeroCatalog` | Once a day (goes away in G1) |
 | Steam avatars | Header, scoreboard | Already cached on disk (`CachedRemoteImage`) |
 
 `MatchesModel` and `MatchDetailModel` call `OpenDotaClient` directly and only
@@ -158,15 +156,12 @@ The app ends up with two kinds of data, kept apart as the game data plan says:
 | Data | Where | Synced |
 |---|---|---|
 | Game data (heroes, items, modes, images) | Bundled in the app, read-only | No; every device has it |
-| Hero records + `CatalogSyncState` (until G1 removes them) | Local SwiftData store, as today | No |
 | **Match history** (summaries, details, profile, parse flags) | **New SwiftData store, CloudKit private database** | **Yes** |
 | Freshness timestamps, call counter, avatars | UserDefaults / Caches | No |
 
-One `ModelContainer` with two `ModelConfiguration`s: the existing local one
-(`cloudKitDatabase: .none`) and a `Matches` one with
-`cloudKitDatabase: .private("iCloud.com.eduardco.Highground")`. Only the
-match store syncs. The local hero store keeps its "delete and rebuild" rule
-until G1 removes it; the match store never gets that treatment.
+One `ModelContainer` with a `Matches` configuration using
+`cloudKitDatabase: .private("iCloud.com.eduardco.Highground")`. The match
+store is never deleted and rebuilt to recover from an error.
 
 ### What a stored match holds
 

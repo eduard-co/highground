@@ -2,7 +2,7 @@
 
 - id: 004
 - title: Keep game data per patch (structure and lookup)
-- status: todo
+- status: done
 - depends_on: []
 - touches: [HighgroundCore/Sources/HighgroundCore/GameData/, HighgroundCore/Sources/HighgroundCore/Resources/GameData/ (move into patches/<name>/), HighgroundCore/Tests/, scripts/update-game-data.sh, Highground/Features/Matches/, Highground/Features/Heroes/HeroDetailView.swift, docs/UPDATING-GAME-DATA.md]
 - created: 2026-12-13
@@ -42,3 +42,19 @@ patch's version of the hero.
 ## Notes
 - Task 005 fills in older patches; task 002 (match store) is independent but both
   rely on `patchID` on matches.
+- **Done 2026-12-24** (commit 1bdd6bb; 60 core tests pass, app and app tests compile). Eduard: "integrate the data now, and we can start the
+  database with the latest patch and build from there with each subsequent
+  patch." The database starts at 7.42a, with a folder per patch, letters included.
+  - Covered: layout and `patches.json`; the update script (abilities, hero
+    kits, Aghanim's texts, patch notes, comparison with the previous patch);
+    Core types, tolerant decoders and `GameDataLibrary`; the match page uses
+    its match's patch; the daily hero download, its store code and
+    `OpenDotaClient.heroes()` are gone; docs/UPDATING-GAME-DATA.md.
+  - The last fallback is the *oldest* bundled patch, not the newest as in step
+    2: it's closer to a match older than the whole database.
+  - Not covered: opening a hero from a match (not possible in the app yet, so
+    `HeroDetailView` is unchanged and has no patch label); showing on a match
+    that its patch isn't bundled (`isExactPatch` is there, no screen uses it);
+    any ability or talent screen; ability icons.
+  - Old installs keep an unused `default.store` file (the former hero store).
+    It isn't deleted. The match store is `Matches.store`, untouched.
