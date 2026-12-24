@@ -24,7 +24,7 @@ public final class MatchRepository {
         client: OpenDotaClient = OpenDotaClient(),
         parser: MatchParser? = nil,
         now: @escaping @Sendable () -> Date = { .now },
-        patchID: @escaping @Sendable (Date) -> Int? = { GameData.bundled.patch(at: $0)?.id }
+        patchID: @escaping @Sendable (Date) -> Int? = { GameData.current.patch(at: $0)?.id }
     ) {
         self.store = store
         self.client = client

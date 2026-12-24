@@ -9,7 +9,7 @@ import SwiftUI
 /// below exist in the Apple Developer account and the project; see
 /// tasks/002-match-store.md for the steps. When on, Debug builds sync to
 /// CloudKit's development environment and TestFlight/App Store builds to
-/// production. Only the match store syncs; the hero store stays local.
+/// production. Only the match store syncs.
 enum MatchStoreSync {
     static let containerIdentifier = "iCloud.com.eduardco.Highground"
     static let isEnabled = false
@@ -24,10 +24,10 @@ enum MatchStoreContainer {
 
     /// Opens the `Matches` store (Matches.store in Application Support).
     ///
-    /// Unlike the hero store, this one is never deleted to recover from an
-    /// error: it holds ratings, notes, MMR and conduct records that can't be
-    /// downloaded again. If it can't be opened, the app runs on an empty
-    /// in-memory store for this launch and leaves the file untouched.
+    /// It is never deleted to recover from an error: it holds ratings, notes,
+    /// MMR and conduct records that can't be downloaded again. If it can't be
+    /// opened, the app runs on an empty in-memory store for this launch and
+    /// leaves the file untouched.
     static func make(inMemory: Bool = false) -> ModelContainer {
         let schema = Schema(versionedSchema: MatchesSchemaV1.self)
         let configuration = ModelConfiguration(

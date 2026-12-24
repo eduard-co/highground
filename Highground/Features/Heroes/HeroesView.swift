@@ -9,33 +9,27 @@ struct HeroesView: View {
     @State private var attackFilter: AttackFilter = .all
 
     var body: some View {
-        Group {
-            if catalog.heroes.isEmpty {
-                emptyState
-            } else {
-                grid
+        grid
+            .background(Theme.stone.ignoresSafeArea())
+            .navigationTitle("Heroes")
+            .navigationDestination(for: Hero.self) { hero in
+                HeroDetailView(hero: hero)
             }
-        }
-        .background(Theme.stone.ignoresSafeArea())
-        .navigationTitle("Heroes")
-        .navigationDestination(for: Hero.self) { hero in
-            HeroDetailView(hero: hero)
-        }
-        .toolbar {
-            ToolbarItem(placement: .primaryAction) {
-                Menu {
-                    Picker("Attack type", selection: $attackFilter) {
-                        ForEach(AttackFilter.allCases) { filter in
-                            Text(filter.title).tag(filter)
+            .toolbar {
+                ToolbarItem(placement: .primaryAction) {
+                    Menu {
+                        Picker("Attack type", selection: $attackFilter) {
+                            ForEach(AttackFilter.allCases) { filter in
+                                Text(filter.title).tag(filter)
+                            }
                         }
+                    } label: {
+                        Label("Filter", systemImage: attackFilter == .all
+                              ? "line.3.horizontal.decrease.circle"
+                              : "line.3.horizontal.decrease.circle.fill")
                     }
-                } label: {
-                    Label("Filter", systemImage: attackFilter == .all
-                          ? "line.3.horizontal.decrease.circle"
-                          : "line.3.horizontal.decrease.circle.fill")
                 }
             }
-        }
     }
 
     private var grid: some View {
@@ -58,30 +52,13 @@ struct HeroesView: View {
             .padding()
         }
         .searchable(text: $search, prompt: "Hero, alias or role")
-        .refreshable { await catalog.refresh(force: true) }
     }
 
     private var footer: some View {
-        Text("\(catalog.heroes.count) heroes · game data patch \(GameData.bundled.manifest.patch)")
+        Text("\(catalog.heroes.count) heroes · game data patch \(catalog.patchVersion.description)")
             .font(.footnote)
             .foregroundStyle(.secondary)
             .frame(maxWidth: .infinity)
-    }
-
-    @ViewBuilder
-    private var emptyState: some View {
-        if catalog.isRefreshing {
-            ProgressView("Loading heroes…")
-                .frame(maxWidth: .infinity, maxHeight: .infinity)
-        } else {
-            ContentUnavailableView {
-                Label("No heroes yet", systemImage: "person.3")
-            } description: {
-                Text(catalog.lastError ?? "Hero data hasn't been downloaded yet.")
-            } actions: {
-                Button("Download") { Task { await catalog.refresh(force: true) } }
-            }
-        }
     }
 
     private func isVisible(_ hero: Hero) -> Bool {

@@ -1,7 +1,6 @@
 import Foundation
 
-/// A hero, loaded from OpenDota constants at runtime (never hard-coded),
-/// so new heroes and balance patches arrive without an app update.
+/// A hero, from the game data bundled with the app (never hard-coded in Swift).
 public struct Hero: Sendable, Hashable, Codable, Identifiable {
     public let id: Int
     /// Internal name, e.g. `npc_dota_hero_antimage`.

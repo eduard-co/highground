@@ -1,0 +1,18 @@
+{
+  "constantsVersion": "10.10.0",
+  "files": [
+    "heroes.json",
+    "items.json",
+    "abilities.json",
+    "hero_abilities.json",
+    "aghs_desc.json",
+    "ability_ids.json",
+    "patchnotes.json"
+  ],
+  "formatVersion": 3,
+  "imageCount": 686,
+  "patch": "7.42",
+  "patchID": 61,
+  "updatedAt": "2026-12-24T17:29:36Z",
+  "version": "7.42a"
+}

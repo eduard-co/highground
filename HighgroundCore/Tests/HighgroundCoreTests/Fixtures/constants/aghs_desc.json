@@ -1,0 +1,38 @@
+[
+  {
+    "has_scepter": true,
+    "has_shard": true,
+    "hero_id": 1,
+    "hero_name": "npc_dota_hero_antimage",
+    "scepter_desc": "After casting Blink, your next Mana Break within 5s burns an additional 20% max mana and prevents the target from regenerating or gaining mana for a short duration. This debuff is undispellable.",
+    "scepter_new_skill": false,
+    "scepter_skill_name": "Blink",
+    "shard_desc": "Creates a blinked fragment of Anti-Mage next to the enemy caster upon reflecting their unit-targeted spell while active.",
+    "shard_new_skill": false,
+    "shard_skill_name": "Counterspell"
+  },
+  {
+    "has_scepter": true,
+    "has_shard": true,
+    "hero_id": 2,
+    "hero_name": "npc_dota_hero_axe",
+    "scepter_desc": "Counter Helix now applies a stacking debuff to enemies hit by it that causes them to deal less total attack damage to Axe. Counter Helix no longer has a cooldown and its counter advances when Axe attacks.",
+    "scepter_new_skill": false,
+    "scepter_skill_name": "Counter Helix",
+    "shard_desc": "Multiple instances of Battle Hunger can stack on a single target.",
+    "shard_new_skill": false,
+    "shard_skill_name": "Battle Hunger"
+  },
+  {
+    "has_scepter": false,
+    "has_shard": true,
+    "hero_id": 111,
+    "hero_name": "npc_dota_hero_oracle",
+    "scepter_desc": "",
+    "scepter_new_skill": false,
+    "scepter_skill_name": "",
+    "shard_desc": "Brings forth rain to the target area. Enemies standing in the area receive damage and have reduced Heal Amplification. Allies in the area heal and have increased incoming Heal Amplification.",
+    "shard_new_skill": true,
+    "shard_skill_name": "Rain of Destiny"
+  }
+]

@@ -274,7 +274,7 @@ private struct FlowLayout: Layout {
 
 #Preview {
     NavigationStack {
-        HeroDetailView(hero: GameData.bundled.hero(id: 1)!)
+        HeroDetailView(hero: GameData.current.hero(id: 1)!)
     }
     .previewEnvironment()
 }

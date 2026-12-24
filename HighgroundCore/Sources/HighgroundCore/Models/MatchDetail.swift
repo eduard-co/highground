@@ -2,7 +2,7 @@ import Foundation
 
 /// A full match from `GET /matches/{id}`: both teams and every player.
 /// Holds raw ids (hero, items, game mode, patch). Names are looked up through
-/// `GameData` and the hero catalog when shown.
+/// `GameData` when shown.
 public struct MatchDetail: Sendable, Hashable, Codable, Identifiable {
     public let id: Int64
     /// `nil` while OpenDota doesn't know the result yet.

@@ -1,0 +1,61 @@
+{
+  "7_42": {
+    "general": [
+      "Global Mechanics",
+      "<span class=\\\"Subtitle\\\">Hero Stats</span>"
+    ],
+    "heroes": {
+      "misc": [
+        "Basic Items"
+      ]
+    },
+    "items": {
+      "ogre_axe": [
+        "a"
+      ]
+    }
+  },
+  "7_42a": {
+    "general": [
+      "Global Mechanics",
+      "Vector-targeted abilities that are reflected will now reflect in the opposite direction of the initial cast (Walrus Kick, Nightmare, and Rebound. Dead Shot already did this)"
+    ],
+    "heroes": {
+      "abaddon": {
+        "abaddon_aphotic_shield": [
+          "Cooldown increased from 12/10/8/6s to 13/11/9/7s"
+        ],
+        "abaddon_withering_mist": [
+          "Max Health Restoration Reduction decreased from 40% + 1% per level to 35% + 1% per level"
+        ],
+        "talents": [
+          "Level 10 Talent Curse of Avernus DPS decreased from +25 to +20"
+        ]
+      },
+      "antimage": {
+        "antimage_blink": "one line",
+        "talents": [
+          "t"
+        ]
+      },
+      "misc": [
+        "Eggstremism Fuse Duration increased from 2s to 2.5s",
+        "Now Lone Druid drops Everlasting items (Divine Rapier, Gem of True Sight) before his spirit is stored with the Spirit Bear"
+      ]
+    },
+    "items": {
+      "bloodslinger": [
+        "Sling Grenade Health Cost increased from 75 to 100"
+      ],
+      "horn_of_battle": [
+        "Now correctly states that it summons Super Creeps when used, and Mega Creeps when all enemy barracks are destroyed"
+      ],
+      "safety_bubble": [
+        "Bubbled Up damage taken by barrier on illusions now is amplified by the illusion's incoming damage taken percentage"
+      ],
+      "skadi": [
+        "All Attributes bonus decreased from +35 to +32"
+      ]
+    }
+  }
+}

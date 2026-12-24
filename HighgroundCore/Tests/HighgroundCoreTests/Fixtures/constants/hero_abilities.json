@@ -1,0 +1,135 @@
+{
+  "npc_dota_hero_antimage": {
+    "abilities": [
+      "antimage_mana_break",
+      "antimage_blink",
+      "antimage_counterspell",
+      "generic_hidden",
+      "antimage_persectur",
+      "antimage_mana_void"
+    ],
+    "facets": [
+      {
+        "color": "Purple",
+        "deprecated": "true",
+        "description": "Spells countered by Counterspell will immediately burn a percentage of its mana cost from the enemy and deal damage based on the burned mana cost.",
+        "gradient_id": 1,
+        "icon": "ricochet",
+        "id": 0,
+        "name": "antimage_magebanes_mirror",
+        "title": "Magebane's Mirror"
+      },
+      {
+        "color": "Blue",
+        "deprecated": "true",
+        "description": "Anti-Mage gains damage when his enemies are at low mana.",
+        "gradient_id": 3,
+        "icon": "mana",
+        "id": 1,
+        "name": "antimage_mana_thirst",
+        "title": "Mana Thirst"
+      }
+    ],
+    "talents": [
+      {
+        "level": 1,
+        "name": "special_bonus_unique_antimage_counterspell_reflect_duration"
+      },
+      {
+        "level": 1,
+        "name": "special_bonus_unique_antimage_mana_break_damage"
+      },
+      {
+        "level": 2,
+        "name": "special_bonus_unique_antimage_5"
+      },
+      {
+        "level": 2,
+        "name": "special_bonus_unique_antimage_4"
+      },
+      {
+        "level": 3,
+        "name": "special_bonus_unique_antimage_3"
+      },
+      {
+        "level": 3,
+        "name": "special_bonus_unique_antimage_8"
+      },
+      {
+        "level": 4,
+        "name": "special_bonus_unique_antimage"
+      },
+      {
+        "level": 4,
+        "name": "special_bonus_unique_antimage_2"
+      }
+    ]
+  },
+  "npc_dota_hero_axe": {
+    "abilities": [
+      "axe_berserkers_call",
+      "axe_battle_hunger",
+      "axe_counter_helix",
+      "generic_hidden",
+      "generic_hidden",
+      "axe_culling_blade",
+      "axe_one_man_army"
+    ],
+    "facets": [
+      {
+        "color": "Red",
+        "deprecated": "true",
+        "description": "",
+        "gradient_id": 0,
+        "icon": "strength",
+        "id": 0,
+        "name": "axe_one_man_army",
+        "title": ""
+      },
+      {
+        "color": "Red",
+        "deprecated": "true",
+        "description": "Berserker's Call gives attacking enemies more attack speed and Axe more armor for the duration.",
+        "gradient_id": 2,
+        "icon": "armor",
+        "id": 1,
+        "name": "axe_call_out",
+        "title": "Call Out"
+      }
+    ],
+    "talents": [
+      {
+        "level": 1,
+        "name": "special_bonus_unique_axe_culling_blade_speed_duration"
+      },
+      {
+        "level": 1,
+        "name": "special_bonus_unique_axe_8"
+      },
+      {
+        "level": 2,
+        "name": "special_bonus_unique_axe"
+      },
+      {
+        "level": 2,
+        "name": "special_bonus_unique_axe_7"
+      },
+      {
+        "level": 3,
+        "name": "special_bonus_strength_15"
+      },
+      {
+        "level": 3,
+        "name": "special_bonus_unique_axe_4"
+      },
+      {
+        "level": 4,
+        "name": "special_bonus_unique_axe_2"
+      },
+      {
+        "level": 4,
+        "name": "special_bonus_unique_axe_5"
+      }
+    ]
+  }
+}

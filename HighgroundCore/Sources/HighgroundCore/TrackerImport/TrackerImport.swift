@@ -71,7 +71,7 @@ public struct TrackedMatch: Sendable, Hashable, Codable, Identifiable {
         let isTurbo = tracker == .turbo
         return PlayerMatch(
             accountID: accountID, matchID: matchID, startTime: startTime, duration: duration,
-            patchID: GameData.bundled.patch(at: startTime)?.id,
+            patchID: GameData.current.patch(at: startTime)?.id,
             gameModeID: isTurbo ? 23 : 22, lobbyTypeID: isTurbo ? 0 : 7,
             heroID: heroID, playerSlot: isRadiant == false ? 128 : 0, didWin: didWin,
             kills: kills, deaths: deaths, assists: assists,
@@ -137,7 +137,7 @@ public struct TrackerImport: Sendable, Hashable {
     }
 
     private static let heroIDsByName: [String: Int] = Dictionary(
-        GameData.bundled.heroes.values.map { ($0.localizedName.lowercased(), $0.id) },
+        GameData.current.heroes.values.map { ($0.localizedName.lowercased(), $0.id) },
         uniquingKeysWith: { first, _ in first }
     )
 

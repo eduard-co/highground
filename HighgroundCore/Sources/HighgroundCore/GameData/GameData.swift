@@ -1,18 +1,29 @@
 import Foundation
 
-/// An immutable snapshot of the game data screens and calculations look
-/// things up in: heroes, items, game modes, lobby types and patches.
+/// The game data of one patch, immutable: heroes, items, abilities, hero kits
+/// and patch notes, plus the game modes, lobby types and patch list every
+/// patch shares.
 ///
 /// The data is trimmed OpenDota constants JSON bundled in this package
-/// (`Resources/GameData`), refreshed by hand each patch with
-/// `scripts/update-game-data.sh`. It is loaded into memory once; nothing here
-/// fetches. Unknown ids return `nil`, and callers show a placeholder such as
-/// "Item #123". Images for heroes and items are bundled too (`GameAssets`).
+/// (`Resources/GameData`), one folder per patch, added by hand each patch with
+/// `scripts/update-game-data.sh`. Nothing here fetches. Use `GameData.current`
+/// for the newest patch and `GameData.snapshot(for:)` for a match's own patch
+/// (`GameDataLibrary`). Unknown ids return `nil`, and callers show a
+/// placeholder such as "Item #123". Images for heroes and items are bundled
+/// too, shared by all patches (`GameAssets`).
 public struct GameData: Sendable {
     public let manifest: Manifest
     public let heroes: [Int: Hero]
     public let items: [Int: Item]
     public let itemsByKey: [String: Item]
+    /// By key, talents included.
+    public let abilities: [String: Ability]
+    /// Matches list skill builds as ability ids.
+    public let abilityKeysByID: [Int: String]
+    /// By hero id.
+    public let heroKits: [Int: HeroKit]
+    /// The main patch's notes and its letters' so far, oldest first.
+    public let patchNotes: [PatchNotes]
     public let gameModes: [Int: GameModeInfo]
     public let lobbyTypes: [Int: LobbyTypeInfo]
     /// Sorted by release date, oldest first.
@@ -22,6 +33,10 @@ public struct GameData: Sendable {
         manifest: Manifest,
         heroes: [Hero] = [],
         items: [Item],
+        abilities: [Ability] = [],
+        abilityKeysByID: [Int: String] = [:],
+        heroKits: [HeroKit] = [],
+        patchNotes: [PatchNotes] = [],
         gameModes: [GameModeInfo],
         lobbyTypes: [LobbyTypeInfo],
         patches: [Patch]
@@ -30,6 +45,10 @@ public struct GameData: Sendable {
         self.heroes = Dictionary(heroes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.items = Dictionary(items.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.itemsByKey = Dictionary(items.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
+        self.abilities = Dictionary(abilities.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
+        self.abilityKeysByID = abilityKeysByID
+        self.heroKits = Dictionary(heroKits.map { ($0.heroID, $0) }, uniquingKeysWith: { first, _ in first })
+        self.patchNotes = patchNotes.sorted { $0.version < $1.version }
         self.gameModes = Dictionary(gameModes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.lobbyTypes = Dictionary(lobbyTypes.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         self.patches = patches.sorted { $0.releasedAt < $1.releasedAt }
@@ -37,13 +56,16 @@ public struct GameData: Sendable {
 
     /// Which patch and constants release the bundled files were taken from.
     public struct Manifest: Sendable, Hashable, Codable {
+        /// With the letter, e.g. "7.42a".
+        public let version: PatchVersion
+        /// The main patch, e.g. "7.42".
         public let patch: String
         public let patchID: Int
         public let constantsVersion: String
         public let updatedAt: Date
         /// Bumped by the update script when trimming or file layout changes.
         public let formatVersion: Int
-        /// Images bundled with this data (missing in format 1).
+        /// How many of this patch's images are bundled.
         public let imageCount: Int?
         public let files: [String]
     }
@@ -58,6 +80,12 @@ public struct GameData: Sendable {
     }
 
     public func item(key: String) -> Item? { itemsByKey[key] }
+
+    public func ability(key: String) -> Ability? { abilities[key] }
+
+    public func ability(id: Int) -> Ability? { abilityKeysByID[id].flatMap { abilities[$0] } }
+
+    public func heroKit(heroID: Int) -> HeroKit? { heroKits[heroID] }
 
     public func gameMode(id: Int) -> GameModeInfo? { gameModes[id] }
 
@@ -135,37 +163,26 @@ func displayName(fromKey key: String, prefix: String) -> String {
 
 public enum GameDataError: Error, Equatable {
     case missingFile(String)
+    /// `patches.json` lists nothing.
+    case noPatches
 }
 
 extension GameData {
-    /// The game data bundled with this package, decoded once on first use.
-    public static let bundled: GameData = {
-        do {
-            return try GameData(bundle: .module, subdirectory: "GameData")
-        } catch {
-            // The files ship with the package and are covered by tests, so a
-            // failure here is a packaging bug, not a runtime condition.
-            fatalError("Bundled game data could not be loaded: \(error)")
-        }
-    }()
-
-    /// Loads the files listed in `manifest.json` from a bundle folder.
-    public init(bundle: Bundle, subdirectory: String) throws {
-        func file(_ name: String) throws -> Data {
-            let base = (name as NSString).deletingPathExtension
-            guard let url = bundle.url(forResource: base, withExtension: "json", subdirectory: subdirectory) else {
-                throw GameDataError.missingFile(name)
-            }
-            return try Data(contentsOf: url)
-        }
+    /// Reads one patch's folder, plus the files all patches share.
+    init(shared: GameDataFiles, patch: GameDataFiles) throws {
         try self.init(
-            manifest: file("manifest.json"),
-            heroes: file("heroes.json"),
-            items: file("items.json"),
-            gameModes: file("game_mode.json"),
-            lobbyTypes: file("lobby_type.json"),
-            patches: file("patch.json"),
-            names: file("gameModeNames.json")
+            manifest: patch.data("manifest.json"),
+            heroes: patch.data("heroes.json"),
+            items: patch.data("items.json"),
+            abilities: patch.data("abilities.json"),
+            abilityIDs: patch.data("ability_ids.json"),
+            heroAbilities: patch.data("hero_abilities.json"),
+            aghanims: patch.data("aghs_desc.json"),
+            patchNotes: patch.data("patchnotes.json"),
+            gameModes: shared.data("game_mode.json"),
+            lobbyTypes: shared.data("lobby_type.json"),
+            patches: shared.data("patch.json"),
+            names: shared.data("gameModeNames.json")
         )
     }
 
@@ -175,35 +192,86 @@ extension GameData {
         manifest: Data,
         heroes: Data? = nil,
         items: Data,
+        abilities: Data? = nil,
+        abilityIDs: Data? = nil,
+        heroAbilities: Data? = nil,
+        aghanims: Data? = nil,
+        patchNotes: Data? = nil,
         gameModes: Data,
         lobbyTypes: Data,
         patches: Data,
         names: Data? = nil
     ) throws {
+        let decoder = Self.decoder()
+        let names = try names.map { try decoder.decode([String: String].self, from: $0) } ?? [:]
+        let heroes = try heroes.map { try decoder.decode([String: HeroDTO].self, from: $0).values.map(\.hero) } ?? []
+        let items = try decoder.decode([String: ItemDTO].self, from: items)
+            .compactMap { key, dto in dto.item(key: key) }
+        let abilities = try abilities.map { try decoder.decode([String: AbilityDTO].self, from: $0) }?
+            .map { key, dto in dto.ability(key: key) } ?? []
+        let abilityIDs = try abilityIDs.map { try decoder.decode([String: String].self, from: $0) } ?? [:]
+        let kits = try heroAbilities.map { try decoder.decode([String: HeroAbilitiesDTO].self, from: $0) } ?? [:]
+        let aghanims = try aghanims.map { try decoder.decode([AghanimDTO].self, from: $0) } ?? []
+        let notes = try patchNotes.map { try decoder.decode([String: PatchNotesDTO].self, from: $0) } ?? [:]
+        let gameModes = try decoder.decode([String: ModeDTO].self, from: gameModes).values
+            .map { GameModeInfo(id: $0.id, key: $0.name, name: names[$0.name], isBalanced: $0.balanced ?? true) }
+        let lobbyTypes = try decoder.decode([String: ModeDTO].self, from: lobbyTypes).values
+            .map { LobbyTypeInfo(id: $0.id, key: $0.name, name: names[$0.name], isBalanced: $0.balanced ?? true) }
+        self.init(
+            manifest: try decoder.decode(Manifest.self, from: manifest),
+            heroes: heroes,
+            items: items,
+            abilities: abilities,
+            abilityKeysByID: Self.abilityKeysByID(abilityIDs),
+            heroKits: Self.heroKits(kits, aghanims: aghanims, heroes: heroes, abilities: abilities),
+            patchNotes: notes.compactMap { key, dto in
+                PatchVersion(key).map { PatchNotes(version: $0, general: dto.general, items: dto.items, heroes: dto.heroes) }
+            },
+            gameModes: gameModes,
+            lobbyTypes: lobbyTypes,
+            patches: try Self.decodePatches(patches, with: decoder)
+        )
+    }
+
+    static func decoder() -> JSONDecoder {
         let decoder = JSONDecoder()
         decoder.dateDecodingStrategy = .custom { decoder in
             let string = try decoder.singleValueContainer().decode(String.self)
             if let date = Self.parseDate(string) { return date }
             throw DecodingError.dataCorrupted(.init(codingPath: decoder.codingPath, debugDescription: "Bad date \(string)"))
         }
-        let names = try names.map { try JSONDecoder().decode([String: String].self, from: $0) } ?? [:]
-        let heroes = try heroes.map { try decoder.decode([String: HeroDTO].self, from: $0).values.map(\.hero) } ?? []
-        let items = try decoder.decode([String: ItemDTO].self, from: items)
-            .compactMap { key, dto in dto.item(key: key) }
-        let gameModes = try decoder.decode([String: ModeDTO].self, from: gameModes).values
-            .map { GameModeInfo(id: $0.id, key: $0.name, name: names[$0.name], isBalanced: $0.balanced ?? true) }
-        let lobbyTypes = try decoder.decode([String: ModeDTO].self, from: lobbyTypes).values
-            .map { LobbyTypeInfo(id: $0.id, key: $0.name, name: names[$0.name], isBalanced: $0.balanced ?? true) }
-        let patches = try decoder.decode([Patch.DTO].self, from: patches)
+        return decoder
+    }
+
+    static func decodePatches(_ data: Data, with decoder: JSONDecoder) throws -> [Patch] {
+        try decoder.decode([Patch.DTO].self, from: data)
             .map { Patch(id: $0.id, name: $0.name, releasedAt: $0.date) }
-        self.init(
-            manifest: try decoder.decode(Manifest.self, from: manifest),
-            heroes: heroes,
-            items: items,
-            gameModes: gameModes,
-            lobbyTypes: lobbyTypes,
-            patches: patches
-        )
+    }
+
+    /// `{"5003": "antimage_mana_break"}`. One entry lists two ids ("3060,1617").
+    private static func abilityKeysByID(_ names: [String: String]) -> [Int: String] {
+        var keys: [Int: String] = [:]
+        for (ids, name) in names {
+            for id in ids.split(separator: ",").compactMap({ Int($0) }) { keys[id] = name }
+        }
+        return keys
+    }
+
+    private static func heroKits(
+        _ kits: [String: HeroAbilitiesDTO], aghanims: [AghanimDTO], heroes: [Hero], abilities: [Ability]
+    ) -> [HeroKit] {
+        let abilityNames = Dictionary(abilities.map { ($0.key, $0.name) }, uniquingKeysWith: { first, _ in first })
+        let aghanims = Dictionary(aghanims.map { ($0.hero_id, $0) }, uniquingKeysWith: { first, _ in first })
+        return heroes.compactMap { hero in
+            guard let kit = kits[hero.name] else { return nil }
+            return HeroKit(
+                heroID: hero.id,
+                abilityKeys: kit.abilities,
+                talents: kit.talents.map { HeroKit.Talent(key: $0.name, name: abilityNames[$0.name] ?? nil, tier: $0.tier) },
+                scepter: aghanims[hero.id]?.scepter,
+                shard: aghanims[hero.id]?.shard
+            )
+        }
     }
 
     /// OpenDota dates come with and without fractional seconds.
@@ -211,43 +279,5 @@ extension GameData {
         if let date = try? Date(string, strategy: .iso8601) { return date }
         let fractional = Date.ISO8601FormatStyle(includingFractionalSeconds: true)
         return try? fractional.parse(string)
-    }
-}
-
-// MARK: - Wire format (dotaconstants)
-
-struct ItemDTO: Decodable {
-    let id: Int?
-    let dname: String?
-    let cost: Int?
-    let qual: String?
-    let img: String?
-    let components: [String]?
-
-    func item(key: String) -> Item? {
-        guard let id else { return nil }
-        return Item(
-            id: id,
-            key: key,
-            name: dname ?? displayName(fromKey: key, prefix: "item_"),
-            cost: cost ?? 0,
-            quality: qual.flatMap(Item.Quality.init(rawValue:)),
-            components: components ?? [],
-            imagePath: img
-        )
-    }
-}
-
-struct ModeDTO: Decodable {
-    let id: Int
-    let name: String
-    let balanced: Bool?
-}
-
-extension Patch {
-    struct DTO: Decodable {
-        let id: Int
-        let name: String
-        let date: Date
     }
 }

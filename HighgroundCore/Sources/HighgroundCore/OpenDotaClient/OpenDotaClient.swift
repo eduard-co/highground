@@ -81,16 +81,6 @@ public struct OpenDotaClient: Sendable {
         return dto != nil
     }
 
-    /// `GET /constants/heroes`, keyed by hero id.
-    public func heroes() async throws -> [Int: Hero] {
-        let dtos: [String: HeroDTO] = try await get("constants/heroes")
-        var heroes: [Int: Hero] = [:]
-        for dto in dtos.values {
-            heroes[dto.id] = dto.hero
-        }
-        return heroes
-    }
-
     private func get<T: Decodable>(_ path: String) async throws -> T {
         try await send(path, method: "GET")
     }

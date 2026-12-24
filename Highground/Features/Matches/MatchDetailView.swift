@@ -7,11 +7,9 @@ struct MatchDetailView: View {
     @State private var model: MatchDetailModel?
     @Environment(\.matchRepository) private var repository
     private let matchID: Int64
-    private let gameData: GameData
 
-    init(matchID: Int64, gameData: GameData = .bundled) {
+    init(matchID: Int64) {
         self.matchID = matchID
-        self.gameData = gameData
     }
 
     var body: some View {
@@ -57,6 +55,8 @@ struct MatchDetailView: View {
 
     private func scoreboard(_ match: MatchDetail, model: MatchDetailModel) -> some View {
         let me = match.player(accountID: model.accountID)
+        // Heroes and items as they were in the match's own patch.
+        let gameData = GameData.snapshot(for: match).data
         return List {
             Section {
                 MatchHeader(match: match, myTeam: me?.team, gameData: gameData)
@@ -260,15 +260,14 @@ private struct PlayerRow: View {
     let player: MatchPlayer
     let isMe: Bool
     let gameData: GameData
-    @Environment(HeroCatalog.self) private var heroCatalog
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
             HStack(alignment: .center, spacing: 10) {
-                HeroPortrait(hero: heroCatalog.hero(id: player.heroID), width: 56)
+                HeroPortrait(hero: gameData.hero(id: player.heroID), width: 56)
                 VStack(alignment: .leading, spacing: 2) {
                     HStack(spacing: 6) {
-                        HeroName(hero: heroCatalog.hero(id: player.heroID), heroID: player.heroID)
+                        HeroName(hero: gameData.hero(id: player.heroID), heroID: player.heroID)
                         if let level = player.level {
                             Text("Lv \(level)")
                                 .font(.caption.weight(.medium))

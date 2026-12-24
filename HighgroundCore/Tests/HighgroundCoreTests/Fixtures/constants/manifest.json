@@ -9,5 +9,6 @@
   "patch": "7.42",
   "patchID": 61,
   "updatedAt": "2026-12-13T19:23:26Z",
-  "formatVersion": 1
+  "formatVersion": 3,
+  "version": "7.42a"
 }
