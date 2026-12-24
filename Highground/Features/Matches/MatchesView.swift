@@ -58,7 +58,7 @@ struct MatchesView: View {
                 Section {
                     PlayerHeader(player: player)
                 }
-                .matchRowBackground()
+                .listRowBackground(Theme.rowBackground)
             }
             if let refreshError = model.refreshError {
                 Section {
@@ -66,7 +66,7 @@ struct MatchesView: View {
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
-                .matchRowBackground()
+                .listRowBackground(Theme.rowBackground)
             }
             Section {
                 ForEach(model.visibleMatches) { match in
@@ -87,35 +87,11 @@ struct MatchesView: View {
                         .frame(maxWidth: .infinity)
                 }
             }
-            .matchRowBackground()
+            .listRowBackground(Theme.rowBackground)
         }
-        .matchListStyle()
+        .edgeAlignedListStyle()
         .scrollContentBackground(.hidden)
         .refreshable { await model.load() }
-    }
-}
-
-private extension View {
-    /// Lines the rows up with the "Matches" title. The iPhone and iPad default
-    /// puts rows in cards, which insets them twice; the Mac default already
-    /// lines up.
-    @ViewBuilder
-    func matchListStyle() -> some View {
-        #if os(macOS)
-        self
-        #else
-        listStyle(.plain)
-        #endif
-    }
-
-    /// Lets the stone background show through plain rows.
-    @ViewBuilder
-    func matchRowBackground() -> some View {
-        #if os(macOS)
-        self
-        #else
-        listRowBackground(Color.clear)
-        #endif
     }
 }
 

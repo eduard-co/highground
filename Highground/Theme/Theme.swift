@@ -8,6 +8,14 @@ enum Theme {
     static let gold = Color(red: 0.83, green: 0.66, blue: 0.29)
     static let deepRed = Color(red: 0.55, green: 0.10, blue: 0.10)
 
+    /// Row background for `edgeAlignedListStyle()`: clear on iPhone and iPad so
+    /// the stone shows through, the system default on Mac.
+    #if os(macOS)
+    static let rowBackground: Color? = nil
+    #else
+    static let rowBackground: Color? = .clear
+    #endif
+
     // Radiant / Dire, also used as win / loss.
     static let radiant = Color(red: 0.36, green: 0.69, blue: 0.29)
     static let dire = Color(red: 0.76, green: 0.20, blue: 0.16)
@@ -17,6 +25,22 @@ enum Theme {
     static let agility = Color(red: 0.36, green: 0.78, blue: 0.36)
     static let intelligence = Color(red: 0.33, green: 0.62, blue: 0.95)
     static let universal = Color(red: 0.74, green: 0.56, blue: 0.95)
+}
+
+extension View {
+    /// Lines list rows up with the navigation bar. The iPhone and iPad default
+    /// puts rows in cards, which insets them twice and leaves wide gaps between
+    /// sections; the Mac default already lines up. Give the rows
+    /// `Theme.rowBackground`.
+    @ViewBuilder
+    func edgeAlignedListStyle() -> some View {
+        #if os(macOS)
+        self
+        #else
+        listStyle(.plain)
+            .listSectionSpacing(.compact)
+        #endif
+    }
 }
 
 extension Hero.Attribute {

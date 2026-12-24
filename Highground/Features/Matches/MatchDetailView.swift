@@ -60,24 +60,28 @@ struct MatchDetailView: View {
         return List {
             Section {
                 MatchHeader(match: match, myTeam: me?.team, gameData: gameData)
+                    .listRowSeparator(.hidden)
             }
+            .listRowBackground(Theme.rowBackground)
             ParseSection(
                 isParsed: match.isParsed,
                 request: model.parseRequest,
                 parse: model.requestParse
             )
+            .listRowBackground(Theme.rowBackground)
             ForEach(MatchDetail.Team.allCases, id: \.self) { team in
                 Section {
                     ForEach(match.players(on: team)) { player in
                         let isMe = player.slot == me?.slot
                         PlayerRow(player: player, isMe: isMe, gameData: gameData)
-                            .listRowBackground(isMe ? Theme.gold.opacity(0.14) : nil)
+                            .listRowBackground(isMe ? Theme.gold.opacity(0.14) : Theme.rowBackground)
                     }
                 } header: {
                     TeamHeader(team: team, match: match)
                 }
             }
         }
+        .edgeAlignedListStyle()
         .scrollContentBackground(.hidden)
         .refreshable { await model.load() }
     }
@@ -191,6 +195,7 @@ private struct ParseSection: View {
                 Spacer()
                 action
             }
+            .listRowSeparator(.hidden)
         } footer: {
             Text(footer)
         }
