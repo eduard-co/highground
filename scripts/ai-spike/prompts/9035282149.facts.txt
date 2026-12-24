@@ -1,0 +1,18 @@
+Match data:
+- Hero: Warlock
+- Mode: Turbo
+- Result: Loss in 25:38
+- Kills/deaths/assists: 1/7/13
+- Gold per minute: 790 (this player's median on this hero: 830, 27 games)
+- Deaths: 7 (this player's median on this hero: 8, 27 games)
+- Assists: 13 (this player's median on this hero: 13, 27 games)
+- Last hits: 75 (this player's median on this hero: 43, 27 games)
+- Hero damage: 17,871 (this player's median on this hero: 17,722, 27 games)
+- Building damage: 1,258 (this player's median on this hero: 4,314, 24 games)
+- Deaths to Ogre Magi: 9:25, 11:10, 13:00, 17:12, 23:33, 25:17; 7 deaths in total
+- Enemy Ogre Magi finished with 27 kills and 46,561 net worth
+- Wards placed: 7 Observer, 8 Sentry
+- Kill participation 45%
+- Items bought: Arcane Boots 5:37 → Force Staff 9:29 → Ghost Scepter 12:28 → Glimmer Cape 15:30 → Aghanim’s Scepter 20:05 → Aether Lens 21:39
+
+Review this match.

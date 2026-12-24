@@ -1,0 +1,25 @@
+Match data:
+- Hero: Witch Doctor, position 5 support
+- Mode: Ranked
+- Result: Loss in 30:54
+- Kills/deaths/assists: 2/10/10
+- Gold per minute: 262 (this player's median on this hero: 323, 19 games)
+- Deaths: 10 (this player's median on this hero: 7, 19 games)
+- Assists: 10 (this player's median on this hero: 20, 19 games)
+- Last hits: 44 (this player's median on this hero: 39, 19 games)
+- Hero damage: 11,600 (this player's median on this hero: 17,700, 19 games)
+- Lane: with Slark against Sniper and Dazzle, lost by 1,238 net worth at 10:00
+- Deaths: 10:33 Sniper; 14:32, 17:13, 18:36, 24:06, 27:26 Broodmother; 20:47, 29:17 Phantom Assassin; 23:01 Spirit Breaker; 25:39 Dazzle
+- Enemy Broodmother finished 29/5/5
+- Dead for 6:10, 20% of the game
+- Observer Wards placed: 3, the last at 9:33; all were removed within 90 seconds
+- Team kills 28, enemy kills 48
+- Kill participation 43%
+- Items bought: Magic Stick −1:29 → Magic Wand 1:11 → Arcane Boots 10:17 → Force Staff 20:35 → Glimmer Cape 27:33
+
+What the analysis found, most important first. Base the review on these:
+- PROBLEM: All 10 deaths came after 10:00, 5 of them to Broodmother.
+- PROBLEM: Stopped placing Observer Wards after 9:33.
+- PROBLEM: First defensive item was Force Staff at 20:35, after 4 deaths; Glimmer Cape came at 27:33.
+
+Review this match.
