@@ -10,76 +10,10 @@ struct HeroDetailView: View {
 
     var body: some View {
         List {
-            Section {
-                header
-                    .listRowInsets(EdgeInsets())
-                    .listRowBackground(Color.clear)
-            }
-
-            if !hero.roles.isEmpty {
-                Section("Roles") {
-                    FlowLayout(spacing: 6) {
-                        ForEach(hero.roles, id: \.self) { role in
-                            Text(role)
-                                .font(.subheadline)
-                                .padding(.horizontal, 10)
-                                .padding(.vertical, 4)
-                                .background(color.opacity(0.18), in: .capsule)
-                                .overlay(Capsule().strokeBorder(color.opacity(0.4)))
-                        }
-                    }
-                    .padding(.vertical, 4)
-                }
-            }
-
-            Section {
-                AttributeRow(attribute: .strength, base: stats.strength, gain: stats.strengthGain, isPrimary: isPrimary(.strength))
-                AttributeRow(attribute: .agility, base: stats.agility, gain: stats.agilityGain, isPrimary: isPrimary(.agility))
-                AttributeRow(attribute: .intelligence, base: stats.intelligence, gain: stats.intelligenceGain, isPrimary: isPrimary(.intelligence))
-            } header: {
-                Text("Attributes")
-            } footer: {
-                Text(hero.primaryAttribute == .universal
-                     ? "Universal heroes gain damage from all three attributes."
-                     : "Base value at level 1, then gain per level.")
-            }
-
-            Section {
-                StatRow("Health", stats.health)
-                StatRow("Health regen", stats.healthRegen, digits: 1)
-                StatRow("Mana", stats.mana)
-                StatRow("Mana regen", stats.manaRegen, digits: 1)
-                StatRow("Armor", stats.armor, digits: 1)
-                StatRow("Magic resistance", stats.magicResist, suffix: "%")
-            } header: {
-                Text("Defence")
-            } footer: {
-                Text("Base values before attribute bonuses, as OpenDota lists them.")
-            }
-
-            Section("Attack") {
-                LabeledContent("Damage", value: damage)
-                StatRow("Attack range", stats.attackRange)
-                StatRow("Attack rate", stats.attackRate, digits: 2, suffix: " s")
-                StatRow("Attack point", stats.attackPoint, digits: 2, suffix: " s")
-                if hero.attackType == .ranged {
-                    StatRow("Projectile speed", stats.projectileSpeed)
-                }
-            }
-
-            Section("Mobility and vision") {
-                StatRow("Move speed", stats.moveSpeed)
-                StatRow("Turn rate", stats.turnRate, digits: 2)
-                LabeledContent("Vision (day / night)", value: vision)
-            }
-
-            if !hero.aliases.isEmpty {
-                Section("Also known as") {
-                    Text(hero.aliases.joined(separator: ", "))
-                        .foregroundStyle(.secondary)
-                }
-            }
+            sections
+                .listRowBackground(Theme.rowBackground)
         }
+        .edgeAlignedListStyle()
         .scrollContentBackground(.hidden)
         .background(Theme.stone.ignoresSafeArea())
         .navigationTitle(hero.localizedName)
@@ -87,6 +21,88 @@ struct HeroDetailView: View {
         .navigationBarTitleDisplayMode(.inline)
         #endif
     }
+
+    @ViewBuilder
+    private var sections: some View {
+        Section {
+            header
+                .listRowInsets(Self.headerInsets)
+                .listRowSeparator(.hidden)
+                .listRowBackground(Color.clear)
+        }
+
+        if !hero.roles.isEmpty {
+            Section("Roles") {
+                FlowLayout(spacing: 6) {
+                    ForEach(hero.roles, id: \.self) { role in
+                        Text(role)
+                            .font(.subheadline)
+                            .padding(.horizontal, 10)
+                            .padding(.vertical, 4)
+                            .background(color.opacity(0.18), in: .capsule)
+                            .overlay(Capsule().strokeBorder(color.opacity(0.4)))
+                    }
+                }
+                .padding(.vertical, 4)
+            }
+        }
+
+        Section {
+            AttributeRow(attribute: .strength, base: stats.strength, gain: stats.strengthGain, isPrimary: isPrimary(.strength))
+            AttributeRow(attribute: .agility, base: stats.agility, gain: stats.agilityGain, isPrimary: isPrimary(.agility))
+            AttributeRow(attribute: .intelligence, base: stats.intelligence, gain: stats.intelligenceGain, isPrimary: isPrimary(.intelligence))
+        } header: {
+            Text("Attributes")
+        } footer: {
+            Text(hero.primaryAttribute == .universal
+                 ? "Universal heroes gain damage from all three attributes."
+                 : "Base value at level 1, then gain per level.")
+        }
+
+        Section {
+            StatRow("Health", stats.health)
+            StatRow("Health regen", stats.healthRegen, digits: 1)
+            StatRow("Mana", stats.mana)
+            StatRow("Mana regen", stats.manaRegen, digits: 1)
+            StatRow("Armor", stats.armor, digits: 1)
+            StatRow("Magic resistance", stats.magicResist, suffix: "%")
+        } header: {
+            Text("Defence")
+        } footer: {
+            Text("Base values before attribute bonuses, as OpenDota lists them.")
+        }
+
+        Section("Attack") {
+            LabeledContent("Damage", value: damage)
+            StatRow("Attack range", stats.attackRange)
+            StatRow("Attack rate", stats.attackRate, digits: 2, suffix: " s")
+            StatRow("Attack point", stats.attackPoint, digits: 2, suffix: " s")
+            if hero.attackType == .ranged {
+                StatRow("Projectile speed", stats.projectileSpeed)
+            }
+        }
+
+        Section("Mobility and vision") {
+            StatRow("Move speed", stats.moveSpeed)
+            StatRow("Turn rate", stats.turnRate, digits: 2)
+            LabeledContent("Vision (day / night)", value: vision)
+        }
+
+        if !hero.aliases.isEmpty {
+            Section("Also known as") {
+                Text(hero.aliases.joined(separator: ", "))
+                    .foregroundStyle(.secondary)
+            }
+        }
+    }
+
+    /// On iPhone and iPad the portrait keeps the standard row insets, so it
+    /// lines up with the rows below; on Mac it fills the row.
+    #if os(macOS)
+    private static let headerInsets: EdgeInsets? = EdgeInsets()
+    #else
+    private static let headerInsets: EdgeInsets? = nil
+    #endif
 
     private var stats: Hero.Stats { hero.stats }
 
