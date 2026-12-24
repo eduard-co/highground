@@ -1,0 +1,18 @@
+Match data:
+- Hero: Muerta
+- Mode: Turbo
+- Result: Win in 21:33
+- Kills/deaths/assists: 8/3/4
+- Gold per minute: 1,684 (this player's median on this hero: 1,318, 30 games)
+- Deaths: 3 (this player's median on this hero: 8, 30 games)
+- Assists: 4 (this player's median on this hero: 8, 30 games)
+- Last hits: 189 (this player's median on this hero: 171, 30 games)
+- Hero damage: 32,286 (this player's median on this hero: 36,872, 30 games)
+- Building damage: 10,720 (this player's median on this hero: 5,312, 26 games)
+- Deaths: 8:54, 11:22, 16:14, all to Shadow Fiend
+- Last hits at 10:00: 50; lane efficiency 152%
+- Kill participation 46%
+- Wards placed: 0
+- Items bought: Power Treads 4:30 → Maelstrom 8:13 → Mjollnir 10:39 → Hurricane Pike 14:42 → Black King Bar 15:34 → Daedalus 16:29 → Satanic 19:31 → Aghanim’s Scepter 20:44
+
+Review this match.

@@ -1,0 +1,44 @@
+{
+  "required" : [
+    "summary",
+    "strengths",
+    "mistakes",
+    "actionItems"
+  ],
+  "x-order" : [
+    "summary",
+    "strengths",
+    "mistakes",
+    "actionItems"
+  ],
+  "additionalProperties" : false,
+  "properties" : {
+    "actionItems" : {
+      "type" : "array",
+      "description" : "Exactly 3: specific things to do next match, each fixing one of the mistakes",
+      "items" : {
+        "type" : "string"
+      }
+    },
+    "mistakes" : {
+      "items" : {
+        "type" : "string"
+      },
+      "type" : "array",
+      "description" : "Exactly 2: what to fix, each backed by a number or time from the data"
+    },
+    "strengths" : {
+      "type" : "array",
+      "description" : "Exactly 2: what went well, each backed by a number from the data",
+      "items" : {
+        "type" : "string"
+      }
+    },
+    "summary" : {
+      "type" : "string",
+      "description" : "One or two sentences on what decided the match for this player"
+    }
+  },
+  "type" : "object",
+  "title" : "CoachReview"
+}

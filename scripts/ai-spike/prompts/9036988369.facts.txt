@@ -1,0 +1,17 @@
+Match data:
+- Hero: Riki
+- Mode: Turbo
+- Result: Loss in 22:48
+- Kills/deaths/assists: 3/10/1
+- Gold per minute: 792 (this player's median on this hero: 876, 8 games)
+- Deaths: 10 (this player's median on this hero: 6, 8 games)
+- Assists: 1 (this player's median on this hero: 10, 8 games)
+- Last hits: 101 (this player's median on this hero: 96, 8 games)
+- Hero damage: 13,565 (this player's median on this hero: 13,788, 8 games)
+- Building damage: 369 (this player's median on this hero: 3,154, 7 games)
+- Deaths: 1:11, 3:15, 5:25, 7:22, 9:24, 17:10, 22:26 all to Axe; two more to Silencer; 10 in total, 6 before 10:00
+- Last hits at 10:00: 32 (enemy Axe had 44)
+- Kill participation 17%
+- Items bought: Power Treads 6:49 → Diffusal Blade 10:52 → Phylactery 14:23 → Yasha 15:32 → Manta Style 16:49 → Skull Basher 21:13 → Eaglesong 21:41
+
+Review this match.

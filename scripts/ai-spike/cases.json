@@ -1,0 +1,137 @@
+[
+ {
+  "id": "9035681840",
+  "title": "Vengeful Spirit turbo loss",
+  "facts": [
+   "Hero: Vengeful Spirit",
+   "Mode: Turbo",
+   "Result: Loss in 26:47",
+   "Kills/deaths/assists: 6/10/9",
+   "Gold per minute: 1,085 (this player's median on this hero: 1,076, 36 games)",
+   "Deaths: 10 (this player's median on this hero: 8, 36 games)",
+   "Assists: 9 (this player's median on this hero: 10, 36 games)",
+   "Last hits: 127 (this player's median on this hero: 126, 36 games)",
+   "Hero damage: 24,534 (this player's median on this hero: 24,105, 36 games)",
+   "Building damage: 4,562 (this player's median on this hero: 5,920, 31 games)",
+   "Deaths: 3:48 Ogre Magi, 5:39 Lifestealer, 10:22 Enchantress, 12:32 Ogre Magi, 13:54 Enchantress, 15:04 Enchantress, 16:52 Sniper, 21:02 Viper, 25:10 Ogre Magi, 26:40 Sniper",
+   "Team kills 25, enemy kills 44",
+   "Kill participation 60%",
+   "Items bought: Power Treads 3:58 → Dragon Lance 8:08 → Aghanim’s Scepter 12:14 → Butterfly 18:00 → Daedalus 19:20 → Hydra’s Breath 22:42 → Satanic 26:30"
+  ],
+  "findings": [
+   "PROBLEM: Died 10 times; usual for this player on this hero is 8. Five of the deaths came between 10:00 and 17:00.",
+   "PROBLEM: Never bought Black King Bar. Every item after 12:14 was a damage item.",
+   "GOOD: Farm was normal for this player, so farm was not the problem."
+  ],
+  "reference": "Buy Black King Bar by 14:00 and use Nether Swap to pull an ally out of danger, not only to save yourself."
+ },
+ {
+  "id": "9036988369",
+  "title": "Riki turbo loss",
+  "facts": [
+   "Hero: Riki",
+   "Mode: Turbo",
+   "Result: Loss in 22:48",
+   "Kills/deaths/assists: 3/10/1",
+   "Gold per minute: 792 (this player's median on this hero: 876, 8 games)",
+   "Deaths: 10 (this player's median on this hero: 6, 8 games)",
+   "Assists: 1 (this player's median on this hero: 10, 8 games)",
+   "Last hits: 101 (this player's median on this hero: 96, 8 games)",
+   "Hero damage: 13,565 (this player's median on this hero: 13,788, 8 games)",
+   "Building damage: 369 (this player's median on this hero: 3,154, 7 games)",
+   "Deaths: 1:11, 3:15, 5:25, 7:22, 9:24, 17:10, 22:26 all to Axe; two more to Silencer; 10 in total, 6 before 10:00",
+   "Last hits at 10:00: 32 (enemy Axe had 44)",
+   "Kill participation 17%",
+   "Items bought: Power Treads 6:49 → Diffusal Blade 10:52 → Phylactery 14:23 → Yasha 15:32 → Manta Style 16:49 → Skull Basher 21:13 → Eaglesong 21:41"
+  ],
+  "findings": [
+   "PROBLEM: Axe killed the player 7 times, 5 of them in lane before 10:00. The player kept returning to the same losing lane.",
+   "PROBLEM: Kill participation was only 17%.",
+   "PROBLEM: Power Treads were late at 6:49."
+  ],
+  "reference": "After two early deaths to Axe, leave the lane and farm elsewhere, and buy Power Treads before 5:00."
+ },
+ {
+  "id": "9033934486",
+  "title": "Muerta turbo win",
+  "facts": [
+   "Hero: Muerta",
+   "Mode: Turbo",
+   "Result: Win in 21:33",
+   "Kills/deaths/assists: 8/3/4",
+   "Gold per minute: 1,684 (this player's median on this hero: 1,318, 30 games)",
+   "Deaths: 3 (this player's median on this hero: 8, 30 games)",
+   "Assists: 4 (this player's median on this hero: 8, 30 games)",
+   "Last hits: 189 (this player's median on this hero: 171, 30 games)",
+   "Hero damage: 32,286 (this player's median on this hero: 36,872, 30 games)",
+   "Building damage: 10,720 (this player's median on this hero: 5,312, 26 games)",
+   "Deaths: 8:54, 11:22, 16:14, all to Shadow Fiend",
+   "Last hits at 10:00: 50; lane efficiency 152%",
+   "Kill participation 46%",
+   "Wards placed: 0",
+   "Items bought: Power Treads 4:30 → Maelstrom 8:13 → Mjollnir 10:39 → Hurricane Pike 14:42 → Black King Bar 15:34 → Daedalus 16:29 → Satanic 19:31 → Aghanim’s Scepter 20:44"
+  ],
+  "findings": [
+   "GOOD: Excellent game: gold per minute and building damage far above this player's usual, and only 3 deaths.",
+   "GOOD: Mjollnir at 10:39 and Black King Bar at 15:34 were early.",
+   "PROBLEM: All 3 deaths were to Shadow Fiend."
+  ],
+  "reference": "Repeat this item order, and keep out of Shadow Fiend’s Requiem range before 17:00."
+ },
+ {
+  "id": "9035282149",
+  "title": "Warlock turbo loss",
+  "facts": [
+   "Hero: Warlock",
+   "Mode: Turbo",
+   "Result: Loss in 25:38",
+   "Kills/deaths/assists: 1/7/13",
+   "Gold per minute: 790 (this player's median on this hero: 830, 27 games)",
+   "Deaths: 7 (this player's median on this hero: 8, 27 games)",
+   "Assists: 13 (this player's median on this hero: 13, 27 games)",
+   "Last hits: 75 (this player's median on this hero: 43, 27 games)",
+   "Hero damage: 17,871 (this player's median on this hero: 17,722, 27 games)",
+   "Building damage: 1,258 (this player's median on this hero: 4,314, 24 games)",
+   "Deaths to Ogre Magi: 9:25, 11:10, 13:00, 17:12, 23:33, 25:17; 7 deaths in total",
+   "Enemy Ogre Magi finished with 27 kills and 46,561 net worth",
+   "Wards placed: 7 Observer, 8 Sentry",
+   "Kill participation 45%",
+   "Items bought: Arcane Boots 5:37 → Force Staff 9:29 → Ghost Scepter 12:28 → Glimmer Cape 15:30 → Aghanim’s Scepter 20:05 → Aether Lens 21:39"
+  ],
+  "findings": [
+   "PROBLEM: Ogre Magi killed the player 6 of 7 times.",
+   "PROBLEM: Ghost Scepter was the wrong item: it increases magic damage taken, and Ogre Magi deals mainly magic damage.",
+   "GOOD: Warding was good."
+  ],
+  "reference": "Target Ogre Magi first with Fatal Bonds and Upheaval, and skip Ghost Scepter against his magic damage."
+ },
+ {
+  "id": "9121449580",
+  "title": "Witch Doctor ranked loss",
+  "facts": [
+   "Hero: Witch Doctor, position 5 support",
+   "Mode: Ranked",
+   "Result: Loss in 30:54",
+   "Kills/deaths/assists: 2/10/10",
+   "Gold per minute: 262 (this player's median on this hero: 323, 19 games)",
+   "Deaths: 10 (this player's median on this hero: 7, 19 games)",
+   "Assists: 10 (this player's median on this hero: 20, 19 games)",
+   "Last hits: 44 (this player's median on this hero: 39, 19 games)",
+   "Hero damage: 11,600 (this player's median on this hero: 17,700, 19 games)",
+   "Lane: with Slark against Sniper and Dazzle, lost by 1,238 net worth at 10:00",
+   "Deaths: 10:33 Sniper; 14:32, 17:13, 18:36, 24:06, 27:26 Broodmother; 20:47, 29:17 Phantom Assassin; 23:01 Spirit Breaker; 25:39 Dazzle",
+   "Enemy Broodmother finished 29/5/5",
+   "Dead for 6:10, 20% of the game",
+   "Observer Wards placed: 3, the last at 9:33; all were removed within 90 seconds",
+   "Team kills 28, enemy kills 48",
+   "Kill participation 43%",
+   "Items bought: Magic Stick −1:29 → Magic Wand 1:11 → Arcane Boots 10:17 → Force Staff 20:35 → Glimmer Cape 27:33"
+  ],
+  "findings": [
+   "PROBLEM: All 10 deaths came after 10:00, 5 of them to Broodmother.",
+   "PROBLEM: Stopped placing Observer Wards after 9:33.",
+   "PROBLEM: First defensive item was Force Staff at 20:35, after 4 deaths; Glimmer Cape came at 27:33."
+  ],
+  "reference": "Against Broodmother, stay near your team and buy Glimmer Cape before Force Staff: you were caught alone repeatedly. Keep placing Observers even after they get removed; you stopped at 9:33."
+ }
+]

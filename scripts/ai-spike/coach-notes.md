@@ -1,0 +1,10 @@
+- Cores (positions 1 to 3) win by farming, surviving and hitting buildings. Supports (positions 4 and 5) win by staying alive to cast their spells twice in a fight, placing wards and saving allies. Judge each by their own job.
+- Many deaths to the same enemy means the plan against that enemy failed. Say what that enemy does and what stops it.
+- Defensive items are bought against the damage and disables actually taken. Mainly magic damage or many stuns: magic resistance or debuff immunity. Mainly basic attacks: armor, evasion, attack immunity or distance. An item that protects from one type can be useless or harmful against the other.
+- For a core, the third or fourth big item is normally the latest point for a needed defensive item. More damage does not help a player who dies before using it.
+- For a support, cheap defensive items come before expensive upgrades.
+- Two early deaths in lane to the same enemy is the signal to change something: stand back, ask for help, or farm elsewhere.
+- Deaths outside team fights usually mean being caught alone. Deaths in fights usually mean showing first or lacking a defensive item.
+- Vision matters most when behind. Wards that are quickly removed should be placed in different spots, not given up on.
+- Turbo gives about double gold and experience, so items come much earlier than in Ranked. Compare times only within the same mode.
+- A good game deserves a short review: what to repeat, and one thing to tighten.

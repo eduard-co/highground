@@ -1,0 +1,211 @@
+# Match data
+## The match
+- You played Witch Doctor. Ranked All Pick. Loss in 30:54.
+- Kills: your team 28, enemy team 48.
+
+## Your numbers, with your own median on this hero in 19 other ranked games
+- Kills: 2 (median 7)
+- Deaths: 10 (median 7)
+- Assists: 10 (median 20)
+- Gold per minute: 262 (median 323)
+- Last hits: 44 (median 39)
+- Hero damage: 11,613 (median 17,700)
+- Building damage: 0 (median 900)
+- Healing: 2,800 (median 11,800)
+- Share of your team's kills you were in: 52%
+- Time spent dead: 6:10
+
+## Your team
+- Witch Doctor (you): 2/10/10, net worth 7,505, hero damage 11,613. Items: Arcane Boots 10:17, Force Staff 20:35, Glimmer Cape 27:33
+- Hoodwink: 4/13/12, net worth 6,039, hero damage 10,395. Items: Essence Distiller 16:12, Arcane Boots 18:53
+- Wraith King: 8/7/12, net worth 14,739, hero damage 30,512. Items: Phase Boots 6:24, Radiance 18:50, Aghanim's Shard 20:45, Armlet of Mordiggian 23:11, Sabatons of Mordiggian 28:03
+- Slark: 4/6/4, net worth 9,345, hero damage 8,445. Items: Diffusal Blade 12:17, Power Treads 14:30, Shadow Blade 25:51
+- Bloodseeker: 5/12/7, net worth 8,126, hero damage 13,564. Items: Phase Boots 10:23, Maelstrom 20:27, Yasha 27:27
+
+## Enemy team
+- Sniper: 5/4/8, net worth 15,952, hero damage 15,750. Items: Hand of Midas 6:04, Power Treads 9:26, Moon Shard 17:18, Crystalys 21:22, Daedalus 28:15
+- Broodmother: 29/5/5, net worth 21,022, hero damage 55,787. Items: Power Treads 8:57, Yasha 11:30, Manta Style 17:03, Oblivion Staff 21:34, Orchid Malevolence 21:34, Bloodthorn 24:54, Black King Bar 28:43
+- Dazzle: 3/5/12, net worth 8,789, hero damage 8,536. Items: Arcane Boots 9:55, Force Staff 20:54, Mekansm 28:18, Guardian Greaves 28:35
+- Spirit Breaker: 3/8/20, net worth 8,850, hero damage 14,385. Items: Phase Boots 10:53, Drum of Endurance 17:49, Kaya 24:26, Blade Mail 28:37
+- Phantom Assassin: 7/6/2, net worth 15,541, hero damage 12,300. Items: Perseverance 6:09, Battle Fury 13:27, Power Treads 16:48, Skull Basher 20:04, Desolator 26:07
+
+## Lane, at 10:00
+- Slark (ally): 24 last hits, net worth 2805
+- Witch Doctor (you): 14 last hits, net worth 2328
+- Sniper (enemy): 42 last hits, net worth 4174
+- Dazzle (enemy): 7 last hits, net worth 2083
+- Team gold lead over time: 5:00 -847, 10:00 -2,217, 15:00 -4,420, 20:00 -10,095, 25:00 -13,310, 30:00 -17,944
+
+## Your deaths
+- 10:33 killed by Sniper, outside any team fight; finished items owned: Arcane Boots
+- 14:32 killed by Broodmother, during a team fight; finished items owned: Arcane Boots
+- 17:13 killed by Broodmother, outside any team fight; finished items owned: Arcane Boots
+- 18:36 killed by Broodmother, during a team fight; finished items owned: Arcane Boots
+- 20:47 killed by Phantom Assassin, during a team fight; finished items owned: Arcane Boots, Force Staff
+- 23:01 killed by Spirit Breaker, during a team fight; finished items owned: Arcane Boots, Force Staff
+- 24:06 killed by Broodmother, outside any team fight; finished items owned: Arcane Boots, Force Staff
+- 25:39 killed by Dazzle, during a team fight; finished items owned: Arcane Boots, Force Staff
+- 27:26 killed by Broodmother, during a team fight; finished items owned: Arcane Boots, Force Staff
+- 29:17 killed by Phantom Assassin, during a team fight; finished items owned: Arcane Boots, Force Staff, Glimmer Cape
+- Team fights recorded: 8; you dealt damage in 6
+
+## Damage you took
+- By type: Physical 74%, Magical 25%, Item effects 1%
+- Biggest sources: Basic attacks 9,599 (Physical), Poison Touch 1,595 (Physical), Greater Bash 1,524 (Magical), Spawn Spiderlings 1,189 (Magical), Shrapnel 843 (Magical), Stifling Dagger 542 (Physical), Nether Strike 207 (Magical), Assassinate 112 (Magical)
+- By enemy hero: Broodmother 6,478, Phantom Assassin 2,543, Dazzle 2,495, Sniper 2,366, Spirit Breaker 1,903, Witch Doctor 150
+
+## What you used
+- Ability casts: Voodoo Restoration 46, Paralyzing Cask 30, Maledict 22, Death Ward 8, High Five 1
+- Item uses: Force Staff 6, Arcane Boots 5, Glimmer Cape 1
+- Observer Wards placed: 0:29 (lasted 1:27), 7:56 (lasted 0:30), 9:33 (lasted 0:07); Sentry Wards placed: 6
+
+# Your hero
+Witch Doctor (ranged, Support, Nuker, Disabler)
+  - Paralyzing Cask (Magical damage, blocked by Black King Bar): Launches a cask of paralyzing powder that ricochets between enemy units, stunning and damaging those it hits. Damage increases each bounce.
+  - Voodoo Restoration (Magical damage, works through Black King Bar): Witch Doctor focuses his magic to heal nearby allied units, costing Witch Doctor mana every second Voodoo Restoration is active.
+  - Maledict (Magical damage, blocked by Black King Bar): Curses all enemy Heroes and player-controlled targets in a small area, causing them to take a set amount of damage each second, as well as bursts of damage every 4 seconds based on how much health they have lost since the curse began.
+  - Voodoo Switcheroo: Turns Witch Doctor into a Death Ward briefly with reduced attack speed. He is hidden during this time.
+  - Gris-Gris: Witch Doctor gets a Gris-Gris, an item that cannot be dropped or placed in the backpack. When the owner dies, 100% of the gold lost from death is added to the item, and will be refunded when the item is consumed. The value of the Gris-Gris is increased by 1 every 3s. Right-click to consume and permanently remove the item.
+  - Death Ward (Pure damage, works through Black King Bar): CHANNELED - Summons a deadly ward to attack enemy heroes within its attack range. Lasts a maximum of 8 seconds. Death Ward has 50% bonus accuracy.
+
+# Enemy heroes
+Sniper (ranged, Carry, Nuker)
+  - Shrapnel (Magical damage, blocked by Black King Bar): Consumes a charge to launch a ball of shrapnel that showers the target area in explosive pellets. Enemies are subject to damage and slowed movement. Reveals the targeted area. Shrapnel charges restore every 35 seconds.
+  - Headshot (Physical damage, blocked by Black King Bar): Sniper increases his accuracy, giving him a chance to deal 20 extra damage and knock back his enemies. Knockback distance increases based on how close the enemy is to Sniper. Headshots briefly slow enemy movement and attack speed by -100%.
+  - Take Aim: Passively increases Sniper's attack range by 160. On cast, Sniper gains increased vision, Headshot chance, and attack range. Slows you by 65% for the duration and restricts your vision to a frontal cone.
+  - Concussive Grenade (Magical damage, blocked by Black King Bar): Launches a grenade at the target area, dealing damage to enemies and knocking them and Sniper back. Enemies affected are disarmed and have their movement slowed after the knockback.
+  - Keen Scope: Sniper’s attacks deal bonus damage for every 100 units of distance Sniper is from the target.
+  - Assassinate (Magical damage, blocked by Black King Bar): Sniper locks onto a target enemy unit and, after a short aiming duration, fires a devastating shot that deals Sniper's attack damage with bonus Item Potency and bonus damage at long range and mini-stuns the target. Whenever Sniper kills an enemy hero, Assassinate is refreshed.
+Broodmother (melee, Carry, Pusher, Escape, Nuker)
+  - Insatiable Hunger (Physical damage): A violent lust for vital fluids increases Broodmother's attack damage and gives her and her Spiderlings a vampiric attack.
+  - Spin Web: Spins a large web that grants Broodmother a passive movement speed increase and increases her Turn Rate, while in its vicinity, as well as giving free movement. Spin Web can be cast from anywhere as long as the new web touches an existing web. Webs never expire, and can be manually destroyed. When the maximum limit of webs is exceeded, the oldest web disappears.
+  - Incapacitating Bite (blocked by Black King Bar): Broodmother's venom cripples enemy units, causing her attacks to slow and giving the affected unit a chance to miss its attacks and extra damage from attacks.
+  - Spider's Milk: Whenever Broodmother or a nearby unit under her control kills an enemy, Broodmother and her units close to the victim receive a buff for 3s that heals them for a percentage of the victim's health every 0.5 seconds. Healing from creeps is reduced by 40%.
+  - Spawn Spiderlings (Magical damage, blocked by Black King Bar): Broodmother injects her young into an enemy unit, dealing damage and slowing them for 4 seconds. The spiderlings will hatch if the target is killed while under this influence.
+Dazzle (ranged, Support, Nuker, Disabler)
+  - Poison Touch (Physical damage, blocked by Black King Bar): Releases a cone of poison that strikes multiple enemy units. Deals damage over time and slows the targets. Anytime the targets get attacked by Dazzle, the debuff duration is refreshed and slow is increased.
+  - Shallow Grave (works through Black King Bar): An ally blessed with Shallow Grave, no matter how close to death, cannot die while under its protection. Healing on that ally is also amplified for the duration based on the hero's HP.
+  - Shadow Wave (Physical damage, works through Black King Bar): Sends out a bolt of power that arcs between allies, healing them while damaging any enemy units standing nearby. Dazzle is always healed by Shadow Wave.
+  - Through the Realm: Only active during Nothl Projection. Dazzle pulls his body through the Nothl Realm to his spirit. Nothl Projection ends upon return. Cannot be cast if Dazzle's body is rooted or leashed.
+  - Weave: Dazzle's abilities apply Weave to both allies and enemies they affect, increasing allied armor and reducing enemy armor. Multiple instances of this effect stack.
+  - Nothl Projection: Dazzle departs his body, traveling through the Nothl Realm as an invulnerable spirit that can cast spells, attack, and use items, leaving his body behind in the world with a visible tether. While active, Dazzle's basic abilities are empowered: Poison Touch hexes enemies, Shallow Grave heals upon expiration, and Shadow Wave has reduced cooldown. The effect can be ended early, and Dazzle returns to the body at the end.
+  - End Projection: Ends Dazzle's sojourn in the Nothl Realm and returns his spirit to his body.
+Spirit Breaker (melee, Carry, Initiator, Disabler, Durable, Escape)
+  - Charge of Darkness (blocked by Black King Bar): Spirit Breaker fixes his sight on an enemy unit and starts charging through all objects, starting at 25% of the bonus speed and reaching his max speed after 1.5s. All enemy units passed through and the targeted unit will be hit by a Greater Bash. If the targeted unit dies, Spirit Breaker will change his target to the nearest enemy unit to that location.
+  - Bulldoze: Spirit Breaker gains movement speed and status resistance to ram through enemies. Can be used while charging.
+  - Greater Bash (Magical damage, works through Black King Bar): Gives a chance to stun and knockback an enemy unit on an attack. Deals a percentage of movement speed as damage.
+  - Planar Pocket (blocked by Black King Bar): Barathrum gains magic resistance and distorts reality around the selected hero, making any unit-targeted spells cast by enemy heroes get redirected towards Spirit Breaker. Can be cast on both allied and enemy heroes, but only spells cast by enemies of Spirit Breaker will be redirected.
+  - Empowering Haste: Spirit Breaker gains bonus Movement Speed for a duration whenever he stuns an enemy. Effects from multiple stuns stack and have independent durations. Duration pauses during Charge of Darkness.
+  - Nether Strike (Magical damage, works through Black King Bar): Spirit Breaker slips into the nether realm, reappearing next to his hapless victim. Upon reappearing, a Greater Bash of the current level occurs and deals bonus damage. Knocks back for double the normal distance.
+Phantom Assassin (melee, Carry, Escape)
+  - Stifling Dagger (Physical damage): Throws a dagger slowing the enemy unit's movement speed, dealing 65+25% of Phantom Assassin's attack damage as physical damage and applying attack effects from items and abilities.
+  - Phantom Strike (works through Black King Bar): Teleports to a unit, friendly or enemy, and grants bonus attack speed while attacking if it's an enemy unit.
+  - Blur: Phantom Assassin blurs her body, disjointing incoming projectiles, increasing her movement speed, causing her to be impossible to see until she comes near enemy heroes or towers.
+  - Fan of Knives (Physical damage, works through Black King Bar): Phantom Assassin releases sharp blades around her, dealing a percentage of each victim's max health on impact and applying Break.
+  - Immaterial: Phantom Assassin focuses inward, increasing her ability to evade enemy attacks. Stacks diminishingly with other sources of Evasion.
+  - Coup de Grace (works through Black King Bar): Phantom Assassin refines her combat abilities, acquiring a chance of gaining Deadly Focus with each attack. When attacking with Deadly Focus, Phantom Assassin will consume the buff and guarantee a critical hit. Stifling Dagger has a bonus chance to cause Deadly Focus.
+
+# Item guide (what people buy in these games; not a recommendation)
+- Abyssal Blade (6150 gold): + 35 Damage, + 30 Strength, + 15 Agility, + 25 Attack Range (Melee Only). Overwhelm: Stuns a target enemy unit for 1.6 seconds. Pierces Debuff Immunity. Bash: Grants melee heroes a 25% chance on hit to stun the target for 1.2 seconds and deal 120 bonus physical damage. Bash chance for ranged heroes is 10%.
+- Aeon Disk (3000 gold): + 250 Health, + 300 Mana, COOLDOWN: 105.0 / 125.0 / 145.0 / 165.0. Combo Breaker: When you take damage and your health falls below 70%, a strong dispel is applied and you gain a 2.5 second buff that provides +75% Status Resistance and causes all damage you deal and are dealt to be reduced to zero. Only triggers on player based damage. Cooldown increases every time it triggers.Dispel Type: Strong Dispel
+- Aether Lens (2100 gold): + 300 Mana, + 2.5 Mana Regeneration, + 200 Cast Range.
+- Aghanim's Blessing (5800 gold): . Ability Upgrade: Upgrades the ultimate, and some abilities, of all heroes.
+- Aghanim's Scepter (4200 gold): + 10 All Attributes, + 175 Health, + 175 Mana. Ability Upgrade: Upgrades the ultimate, and some abilities, of all heroes.
+- Aghanim's Shard (1400 gold): . Ability Upgrade: Upgrades an existing ability or adds a new ability to your hero.
+- Arcane Boots (1500 gold): + 50 Movement Speed, + 0.25 Mana Regeneration, + 150 Mana. Replenish: Restores 150 mana to all nearby allies. Radius: 1200 Basilius Aura: Grants 1 mana regeneration to allies. Radius: 1200
+- Armlet of Mordiggian (2500 gold): + 15 Damage, + 25 Attack Speed, + 6 Armor, + 5 Health Regeneration. Unholy Strength: When active, Unholy Strength grants +35 damage, +25 Strength and +4 armor, but drains 45 health per second. You cannot die from the health drain when Unholy Strength is activated, nor from the strength loss when Unholy Strength is deactivated.
+- Assault Cuirass (5125 gold): + 30 Attack Speed, + 10 Armor. Assault Aura: Grants 30 attack speed and 5 armor to nearby allied units and structures, and decreases nearby enemy unit and structure armor by -5. Radius: 1200
+- Battle Fury (3900 gold): + 50 Damage, + 7.5 Health Regeneration, + 2.75 Mana Regeneration. Chop Tree: Destroy a target tree. Quell: Increases attack damage against non-hero units by 10 for melee heroes, and 5 for ranged. Cleave: Deals 60% of attack damage as physical damage in a cone up to 650 around the target. Deals 40% against creeps. (Melee Only)
+- Black King Bar (4050 gold): + 10 Strength, + 24 Damage. Avatar: Applies a basic dispel. Grants 60% magic resistance and immunity to reflected and pure damage. For the duration of the effect, any negative effect from enemy spells has no effect. Duration: 9s Dispel Type: Basic Dispel
+- Blade Mail (2350 gold): + 15 Damage, + 7 Armor. Damage Return: For 5.5 seconds, return all incoming damage, increasing the percentage by 85%. Damage Return: Everytime you are attacked, you return 10 damage plus 15% of the attack damage dealt to you.
+- Blink Dagger (2250 gold): . Blink: Teleport to a target point up to 1200 units away. Blink Dagger cannot be used for 3 seconds after taking damage from an enemy hero or Roshan.
+- Bloodstone (4700 gold): + 625 Health, + 450 Mana, + 15 Intelligence, + 20% Spell Lifesteal. Bloodpact: Increases Bloodstone's Spell Lifesteal to 70%. Lasts 5 seconds. Spell Weakness Aura: Enemy units take 8% increased damage from spells. Radius: 1200
+- Bloodthorn (6250 gold): + 25 Intelligence, + 70 Attack Speed, + 4 Mana Regeneration, + 20 Damage. Soul Rend: Silences a target for 5 seconds. At the end of the silence, an additional 60% of all damage taken during the silence will be dealt to the target as magical damage. All attacks on the silenced target will deal additional damage equal to 50 if the attacker is a hero, and 20, if the attacker is a creep. Provides True Strike for your attacks and attacks from your controlled units against the silenced target.
+- Boots of Bearing (4225 gold): + 8 Strength, + 65 Movement Speed, + 18 Health Regeneration. Endurance: Gives +50 attack speed and +15% movement speed to nearby allies for 6 seconds. For the first 1.5 seconds allies are immune to slows. Radius: 1200 Swiftness Aura: Grants 15 movement speed and 2.5 health regeneration to allies. Radius: 1200
+- Boots of Travel (2500 gold): + 90 Movement Speed, TOWN PORTAL SCROLL COOLDOWN: 40. Town Portal Scroll: Upgrades your Town Portal Scroll, allowing it to target units, reduces cooldown and does not consume a charge on usage.
+- Boots of Travel 2 (4500 gold): + 110 Movement Speed, TOWN PORTAL SCROLL COOLDOWN: 40, TOWN PORTAL SCROLL CHANNEL TIME: 2. Town Portal Scroll: Upgrades your Town Portal Scroll, allowing it to target units and heroes, reduces cooldown, channel time and does not consume a charge on usage.
+- Butterfly (5000 gold): + 30 Agility, + 30% Evasion, + 30 Attack Speed, + 30 Damage.
+- Consecrated Wraps (2600 gold): + 12% Magic Resistance, + 5 All Attributes, + 250 Health. Hallowed: Gain a charge every 4s, up to a maximum of 3 charges. Upon gaining a charge, your movement speed is increased by 15% for 5s. Whenever you take damage from a player-controlled source or Roshan, consume all charges to gain an all damage barrier for 5s that absorbs 120 damage per charge (360 max).
+- Crimson Guard (3725 gold): + 250 Health, + 9 Health Regeneration, + 5 Armor. Guard: For 7 seconds, grant nearby allied heroes and buildings a 100% chance to block damage equal to 70 plus 2% of the caster's max health value from each incoming attack. Radius: 1200 Damage Block: Grants a 60% chance to block 75 damage from incoming attacks on melee heroes, and 50 damage on ranged Buckler Aura: Grants 2 armor to allied player units. Radius: 1200
+- Crystalys (2000 gold): + 32 Damage. Critical Strike: Grants each attack a 30% chance to deal 160% damage.
+- Daedalus (5200 gold): + 88 Damage. Critical Strike: Grants each attack a 30% chance to deal 225% damage.
+- Dagon (3000 gold): + 6 / 7 / 8 / 9 / 10 All Attributes, + 200 / 210 / 220 / 230 / 240 Health, + 350 / 375 / 400 / 425 / 450 Mana, + 60 / 90 / 120 / 150 / 180 Cast Range. Energy Burst: Emits a powerful burst of magical damage upon a targeted enemy unit. Upgradable. Damage: 400 Mana Cost: 120
+- Desolator (3500 gold): + 55 Damage. Corruption: Your attacks reduce the target's armor by -6 for 7 seconds. Soul Stealer: Desolator gains +2 damage every time an enemy hero dies while affected by Corruption, to a maximum of 30.
+- Diffusal Blade (2500 gold): + 15 Agility, + 10 Intelligence. Inhibit: Targets an enemy, slowing it for 4 seconds. Manabreak: Each attack burns 40 mana from the target, and deals 1 physical damage per burned mana.
+- Diffusal Blade (3850 gold): + 25 / 35 Agility, + 10 / 15 Intelligence.
+- Disperser (6100 gold): + 40 Agility, + 10 Intelligence. Suppress: Dispels both the wearer and the target. Enemy targets are slowed for 4 seconds. Allied targets gain bonus movespeed and 40% slow resistance for 4 seconds. Caster is always granted the ally benefit on cast. Both movement speed reduction and increase start at 100% and gradually decrease to 0% over the course of the buff duration. Dispel Type: Basic Dispel Manabreak: Each attack burns 40 mana from the target, and deals 1 physical damage per burned mana.
+- Dragon Lance (2000 gold): + 15 Agility, + 10 Strength, + 130 Attack Range (Ranged Only), + 25 Attack Range (Melee Only).
+- Drum of Endurance (1625 gold): + 8 Strength. Endurance: Gives +35 attack speed and +13% movement speed to nearby allies for 6 seconds. Radius: 1200 Swiftness Aura: Grants 15 movement speed and 2.5 health regeneration to allies. Radius: 1200
+- Echo Sabre (2700 gold): + 20 Damage, + 15 Strength, + 1.75 Mana Regeneration. Echo Strike: Causes melee attacks to attack twice in quick succession. The double attacks apply a 100% movement slow for 0.8 seconds on the first strike.
+- Essence Distiller (1775 gold): + 1.5 Mana Regeneration, + 3 All Attributes, + 6 Armor, + 150 Mana. Soul Release: Provides 40 health regeneration when cast on allies. Can be ground targeted to lie dormant for up to 15s and attach to the first enemy that comes within 450 radius. When on enemies, deals 25 damage per second and provides True Sight over them and shares their vision with the wearer's team. Lasts 8 seconds. Gains charges every time an enemy hero dies within 1500 units.
+- Eternal Shroud (3900 gold): + 20% Magic Resistance, + 10 Strength, + 250 Health. Shroud: Restores mana equal to 25% of incoming enemy spell damage before reductions. Eternal Endurance: For every 300 spell damage that equipped hero receives, it gains a stack of Endurance for 5s up to a maximum of 6 charges. Each charge increases Eternal Shroud's magic resistance by 3.5% .
+- Ethereal Blade (5200 gold): + 25 All Attributes. Ether Blast: Converts the target unit to ethereal form, rendering them immune to physical damage, but unable to attack and -30% more vulnerable to magic damage. Enemy targets are also slowed by -80%, and take 1x the sum of all your attributes + 50 as magical damage. Duration: 4 seconds
+- Eul's Scepter of Divinity (2600 gold): + 10 Intelligence, + 2.5 Mana Regeneration, + 20 Movement Speed. Cyclone: Sweeps a target unit up into a cyclone, making them invulnerable for 2.5 seconds. Cyclone can only be cast on enemy units or yourself. Enemy units take 50 magical damage upon landing. Dispel Type: Basic Dispel
+- Eye of Skadi (5900 gold): + 32 All Attributes. Cold Attack: Attacks lower enemy movement by -20% if they are melee and -40% if they are ranged. Attacks also lower enemy attack speed by -25% and Health Restoration by 50%. Lasts for 3 seconds.
+- Force Staff (2200 gold): + 10 Intelligence, + 175 Health. Force: Pushes any target unit 600 units in the direction it is facing.
+- Ghost Scepter (1500 gold): + 5 All Attributes. Ghost Form: You enter ghost form for 4 seconds, becoming immune to physical damage, but are unable to attack and -30% more vulnerable to magic damage.
+- Gleipnir (4650 gold): + 450 Health, + 200 Mana, + 20 Intelligence, + 60 Area of Effect. Eternal Chains: Roots all enemies in the target area for 2s. Radius: 400
+- Glimmer Cape (2150 gold): + 20% Magic Resistance. Glimmer: After a 0.5 second delay, grants invisibility, 20 movement speed and a magic damage barrier that absorbs up to 375 damage to you or a target allied unit for 5 seconds. Can be cast while channeling.
+- Guardian Greaves (4350 gold): + 55 Movement Speed, + 5 Armor, + 150 Mana, + 1.0 Mana Regeneration. Mend: Restores 325 health and 200 mana to nearby allies, and removes most negative effects from the caster. Radius: 1200 Dispel Type: Basic Dispel Guardian Aura: Grants 2.5 health regeneration and 1.5 mana regeneration to allied units. Radius: 1200
+- Hand of Midas (2200 gold): + 40 Attack Speed. Transmute: Kills a non-hero target for 160 gold. Killing a neutral creep additionally grants a madstone bundle. Cannot be used on Ancient creeps.
+- Harpoon (4700 gold): + 25 Damage, + 30 Strength, + 15 Agility, + 25 Attack Range (Melee Only), + 2.5 Mana Regeneration. Draw Forth: When targeting an enemy, fire a harpoon at them, that pulls you and the target closer together, up to 35% of the distance between you and your target. If the caster is melee, the hero and target are always pulled to within melee distance of each other. Targeting a tree always pulls you all the way to that tree. Echo Strike: Causes melee attacks to attack twice in quick succession. The double attacks apply a 100% movement slow for 1 seconds on the first strike. Echo Strike cooldown: 5s
+- Heart of Tarrasque (5300 gold): + 40 Strength, + 1% Max Health Regen. Behemoth's Blood: Your health regeneration is increased by 1.5% of your missing health.
+- Helm of the Overlord (5650 gold): + 21 All Attributes, + 7 Armor, + 7 Health Regeneration. Dominate: Takes control of one neutral target unit and sets its movement speed to 380 and max health to a minimum of 1900. Also provides the unit with +70 base attack damage, +12 health regen, +4 mana regen, +7 armor, and levels up some abilities of the target by 1 level. Dominated units with a max health of greater than 1900 retain their original max health. Grants the caster the gold and experience bounty of the dominated creep. Dominated unit's bounty is set to 250 gold and it can no longer be killed by abilities that instantly kill creeps otherwise. The Helm cannot be used for 3 seconds after the dominated creep takes damage from an enemy hero or Roshan.
+- Holy Locket (2250 gold): + 7 All Attributes, COOLDOWN: 13. Energy Charge: Target an allied unit to increase their incoming Heal Amplification by 15% for 4s and instantly restore 17 health and 15 mana per charge stored. Automatically gains a charge every 10 seconds and whenever a visible enemy within 1200 range uses an ability. Holy Blessing: Amplifies heals you provide by 10%.
+- Hurricane Pike (4550 gold): + 15 Intelligence, + 200 Health, + 20 Agility, + 15 Strength, + 130 Attack Range (Ranged Only). Hurricane Thrust: Pushes you and target enemy 425 units away from each other, and for 5 seconds, allows you to make 5 attacks against the target without range restrictions and with +100 attack speed. Can be cast on self or allies to push the target 600 units in the direction it is facing. Enemy Range: 425
+- Hydra's Breath (5900 gold): + 15 Strength, + 30 Agility, + 25 Damage, + 150 Attack Range (Ranged Only). Miasma: Attacks poison enemies, dealing 2.5% of the target's Max HP as Magical Damage per second for 3 seconds. Polycephaly: Ranged attacks have a 30% chance to fire additional projectiles at up to 3 nearby enemies with 150 extra range and within a 120 degree angle in front of the attacker. The additional projectiles deal 20 + 75% damage of a normal attack and do not trigger on hit effects except for Miasma. The primary attack deals 20 + 100% damage of a normal attack.
+- Kaya (2000 gold): + 16 Intelligence, + 6% Spell Amplification, + 20% Mana Regen Amplification.
+- Kaya and Sange (4000 gold): + 16 Strength, + 16 Intelligence, + 25% Slow Resistance, + 25% Mana Regen Amplification, + 10% Spell Amplification, + 20% Health Restoration, + 25% Mana Cost/Mana Loss Reduction.
+- Khanda (5600 gold): + 450 Health, + 450 Mana, + 8 All Attributes, + 7 Health Regeneration, + 3 Mana Regeneration. Empower Spell: The next Unit Target spell you cast on an enemy deals a separate 250 additional damage, disables their passives, and slows their movement speed by 30% for 4s.
+- Linken's Sphere (4800 gold): + 17 All Attributes, + 6.5 Health Regeneration, + 4.25 Mana Regeneration. Spellblock: Blocks most targeted spells once every 14 seconds. Transfer Spellblock: Temporarily removes Spellblock from the item's owner and transfers it to an allied unit for 14 seconds.
+- Lotus Orb (3850 gold): + 10 Armor, + 6.5 Health Regeneration, + 4.0 Mana Regeneration, + 250 Mana. Echo Shell: Applies a shield to the target unit for 5 seconds which re-casts most targeted spells back to their caster. The shielded unit will still take damage from the spell. Dispel Type: Basic Dispel
+- Maelstrom (2950 gold): + 25 Damage, + 25 Attack Speed. Chain Lightning: Grants a 25% chance on attack to release a bolt of electricity that leaps between 4 targets within a 650 radius, dealing 110 magical damage to each. Lightning proc pierces evasion.
+- Mage Slayer (3100 gold): + 18% Magic Resistance, + 5.5 Health Regeneration, + 2.5 Mana Regeneration, + 12 Damage. Mage Slayer: Places a debuff when you attack enemies, dealing 35 physical damage per second and causing them to do 40% less spell damage for 3 seconds.
+- Manta Style (4550 gold): + 10 Strength, + 26 Agility, + 10 Intelligence, + 15 Attack Speed, + 6% Movement Speed. Mirror Image: Creates 2 images of your hero that last 18 seconds. Melee images deal 33% damage, while Ranged images deal 25%. Illusions take 300% damage and have 35% Item Potency. Dispel Type: Basic Dispel
+- Mask of Madness (1800 gold): + 15 Damage, + 10 Attack Speed, + 22% Lifesteal. Berserk: Gives 100 attack speed, 6% / 12% movement speed (ranged/melee), and 15%/30% slow resistance (ranged/melee), but reduces your armor by 7 and silences you. Lasts 6 seconds. Lifesteal: Heals the attacker for a percentage of physical damage dealt.
+- Mekansm (1775 gold): + 5 Armor. Restore: Restores 250 health to allied units in a 1200 radius. Mekansm Aura: Grants 2.5 health regeneration to allied units in a 1200 radius.
+- Meteor Hammer (2750 gold): + 6 Strength, + 6 Agility, + 22 Intelligence, + 6% Spell Amplification, + 20% Mana Regen Amplification. Meteor Hammer: CHANNELED - After a 2s channel, summons a meteor after 0.5s that strikes a 400 AoE, stunning enemies for 0.75s and dealing 150 impact damage. Continues to deal 60 damage per second for 6s. Non-building units are also slowed by 15% for 6s. Deals 75% damage to buildings.
+- Mjollnir (5500 gold): + 25 Damage, + 90 Attack Speed. Static Charge: Places a charged shield on a target unit for 12 seconds which has a 20% chance to release a 225 magical damage shocking bolt at a nearby attacker and 4 additional enemies. Chain Lightning: Grants a 25% chance on attack to release a bolt of electricity that leaps between 12 targets within a 650 radius, dealing 180 magical damage to each. Lightning proc pierces evasion.
+- Monkey King Bar (5000 gold): + 55 Damage, + 50 Attack Speed. Pierce: Grants each attack a 80% chance to pierce through evasion and deal 70 bonus magical damage if the attacker is a hero or 30 if the attacker is an illusion.
+- Moon Shard (4000 gold): + 140 Attack Speed, + 400 Bonus Night Vision. Consume: Consume the Moon Shard to permanently gain 60 attack speed and 200 bonus night vision. Max 1 use. Shade Sight: Grants bonus night vision.
+- Nullifier (4350 gold): + 75 Damage, + 10 Armor, MOVEMENT SLOW: 10%, FORCED MOVEMENT REDUCTION: 60%. Nullify: Dispels the target and applies a debuff for 4 seconds. Continuously dispels and slows the target, and the target is less susceptible to forced movement effects applied by their allies. Dispel Type: Basic Dispel
+- Oblivion Staff (1625 gold): + 10 Intelligence, + 35 Attack Speed, + 1.25 Mana Regeneration.
+- Octarine Core (5100 gold): + 450 Health, + 450 Mana, + 20% Cooldown Reduction, + 6 Mana Regeneration.
+- Orchid Malevolence (3275 gold): + 35 Attack Speed, + 20 Damage, + 2.5 Mana Regeneration, + 12 Intelligence. Soul Burn: Silences the target unit for 5 seconds. At the end of the silence, 30% of the damage received while silenced is inflicted as bonus magical damage.
+- Overwhelming Blink (6800 gold): + 25 Strength. Overwhelming Blink: Teleport to a target point up to 1200 units away. After teleportation, all enemies in a 800 AoE take damage equal to 100 + 50% of your strength and an additional 100% over time, and have 35% movement speed slow and 70 attack speed slow for 4.5 seconds. Overwhelming Blink cannot be used for 3 seconds after taking damage from an enemy hero or Roshan.
+- Parasma (5975 gold): + 40 Intelligence, + 40 Attack Speed, + 7 Armor, + 1.5 Mana Regeneration, + 300 Projectile Speed. Witch Blade: Causes your next attack to apply a poison for 4 seconds, slowing by 25% and dealing 0.85x your intelligence as damage every second. This attack has True Strike and can affect buildings. Deals 40% damage to buildings. Magic Corruption: Your attacks reduce the enemy's Magic resistance by 15% for 4 seconds.
+- Perseverance (1400 gold): + 5.5 Health Regeneration, + 2.25 Mana Regeneration.
+- Phase Boots (1450 gold): + 45 Move Speed (Ranged Heroes), + 55 Move Speed (Melee Heroes), + 15 Damage, + 4 Armor. Phase: Gives 20% increased movement speed on melee heroes, and 10% on ranged heroes, and lets you move through units and turn more quickly for 3 seconds.
+- Phylactery (2600 gold): + 6 All Attributes, + 5.5 Health Regeneration, + 2.25 Mana Regeneration. Empower Spell: The next Unit Target spell you cast on an enemy deals a separate 130 bonus damage to the target and slows them by 40% for 2s.
+- Pipe of Insight (3725 gold): + 14 Health Regeneration, + 20% Magic Resistance. Barrier: Gives a magic damage barrier that absorbs 425 damage to all nearby allies. Lasts 8 seconds. Radius: 1200 Insight Aura: Gives allied units 8% magic resistance. Radius: 1200
+- Power Treads (1400 gold): + 45 Move Speed (Ranged Heroes), + 55 Move Speed (Melee Heroes), + 10 Selected Attribute, + 25 Attack Speed. Switch Attribute: Switches between +10 Strength, +10 Agility, or +10 Intelligence.
+- Radiance (4700 gold): + 55 Damage, + 25% Evasion. Burn: When active, scorches enemies for 60 magical damage per second. Illusions deal 35 magical damage per second. Radius: 650
+- Refresher Orb (5000 gold): + 14 Health Regeneration, + 7.0 Mana Regeneration. Reset Cooldowns: Resets the cooldowns of all your abilities. Shares a cooldown with Refresher Shard. This item's cooldown only progresses in your hero's main inventory.
+- Rod of Atos (2250 gold): + 15 Intelligence, + 275 Health. Cripple: Roots the target for 2 seconds.
+- Sabatons of Mordiggian (5950 gold): + 45 Move Speed (Ranged Heroes), + 55 Move Speed (Melee Heroes), + 40 Damage, + 30 Attack Speed, + 10 Armor, + 5 Health Regeneration. Mordiggian's Oath: While active, grants +40 damage, +30 Strength, and +5 armor, and lets you move through units and turn more quickly with 20% increased movement speed on melee heroes and 10% on ranged heroes. Also grants up to 40% slow resistance, scaling down with your current health percentage. Drains 45 health per second.
+- Sange (2000 gold): + 16 Strength, + 25% Slow Resistance, + 16% Health Restoration.
+- Sange and Yasha (4000 gold): + 16 Strength, + 16 Agility, + 16% Status Resistance, + 20 Attack Speed, + 10% Movement Speed, + 20% Health Restoration, + 30% Slow Resistance.
+- Satanic (5050 gold): + 25 Strength, + 25 Damage, + 25% Lifesteal. Unholy Rage: Increases Lifesteal percentage to 175% for 6 seconds. Dispel Type: Basic Dispel Lifesteal: Heals the attacker for a percentage of physical damage dealt.
+- Scythe of Vyse (5200 gold): + 30 Intelligence, + 8.5 Mana Regeneration. Hex: Turns a target unit into a harmless critter for 2.8 seconds. The target has a base movement speed of 140 and will be silenced, muted, and disarmed. Instantly destroys illusions.
+- Shadow Blade (3250 gold): + 25 Damage, + 35 Attack Speed. Shadow Walk: Makes you invisible for 17 seconds, or until you attack or cast a spell. While Shadow Walk is active, you move 16% faster and can move through units. If attacking to end the invisibility, you gain 175 bonus physical damage on that attack.
+- Shiva's Guard (4500 gold): + 17 Armor, + 60 Area of Effect. Arctic Blast: Emits a freezing wave that deals 225 magical damage to enemies and slows their movement by -30% for 4 seconds. Radius: 840 Freezing Aura: Reduces the attack speed of all enemies by -40. Radius: 1200
+- Silver Edge (5700 gold): + 70 Damage, + 35 Attack Speed. Shadow Walk: Makes you invisible for 17 seconds, or until you attack or cast a spell. While invisible, you move 18% faster and can move through units. Attacking to end the invisibility will deal 300 bonus physical damage, disable their passive abilities for 5 seconds, and cap their movement speed to 200.
+- Skull Basher (2875 gold): + 30 Damage, + 10 Strength. Bash: Grants melee heroes a 25% chance on hit to stun the target for 1.2 seconds and deal 100 bonus physical damage. Bash chance for ranged heroes is 10%.
+- Solar Crest (2575 gold): + 7 Armor, + 25 Movement Speed, + 200 Mana, + 200 Health. Shine: When cast on an ally, grants them 5 armor, 60 attack speed, 15% movement speed and a 350 physical damage barrier. Bonus armor, movement and attack speed have 50% effectiveness when cast on self. Duration: 7
+- Soul Booster (3000 gold): + 425 Health, + 425 Mana.
+- Specialist's Array (2550 gold): + 15 Agility, + 20 Damage. Splitshot: Ranged attacks have a 30% chance to fire additional projectiles at up to 2 nearby enemies with 150 extra range and within a 120 degree angle in front of the attacker. The additional projectiles deal 20 + 75% damage of a normal attack and do not trigger on hit effects. The primary attack deals 20 + 100% damage of a normal attack.
+- Spirit Vessel (2725 gold): + 1.75 Mana Regeneration, + 10 All Attributes, + 2 Armor. Soul Release: When used against enemies, it reduces health by 4% of current health per second, and reduces Health Restoration by 70%. Deals 25 damage per second. When used on allies, it provides 40 health regeneration per second. Lasts 8 seconds. Gains charges every time an enemy hero dies within 1500 units or the user dies.
+- Tranquil Boots (900 gold): + 65 Movement Speed, + 14 Health Regeneration. Respite: Whenever you attack a hero or are attacked by any unit, the health regen bonus is reduced to 2 and the movement speed bonus is reduced to 40 for 13 seconds.
+- Vanguard (1700 gold): + 250 Health, + 4.5 Health Regeneration. Damage Block: Grants a 60% chance to block 50 damage from incoming attacks on melee heroes, and 25 damage on ranged.
+- Veil of Discord (1700 gold): + 175 Health, + 10 Intelligence, + 18% Spell Lifesteal. Spell Weakness: Cast a 900 radius blast that causes enemy heroes to take 8% increased damage from spells. Can be cast while channeling. Duration: 16 seconds.
+- Vladmir's Offering (2200 gold): + 2 Armor, + 0.75 Mana Regeneration. Vladmir's Aura: Grants 20% lifesteal, 18% bonus damage, 1 mana regeneration, and 1 armor to nearby allies. Radius: 1200
+- Witch Blade (2775 gold): + 40 Attack Speed, + 12 Intelligence, + 1.5 Mana Regeneration, + 5 Armor, + 300 Projectile Speed. Witch Blade: Causes your next attack to apply a poison for 4 seconds, slowing by 25% and dealing 0.75x your intelligence as damage every second. This attack has True Strike.
+- Yasha (2000 gold): + 16 Agility, + 15 Attack Speed, + 6% Movement Speed.
+- Yasha and Kaya (4000 gold): + 16 Agility, + 16 Intelligence, + 20 Attack Speed, + 25% Mana Regen Amplification, + 10% Movement Speed, + 10% Spell Amplification, + 25% Cast Speed Bonus.
+
+# What the analysis found, most important first
+- PROBLEM: All 10 deaths came after 10:00, 5 of them to Broodmother.
+- PROBLEM: Stopped placing Observer Wards after 9:33.
+- PROBLEM: First defensive item was Force Staff at 20:35, after 4 deaths; Glimmer Cape came at 27:33.
+
+Review this match.

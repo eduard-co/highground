@@ -1,0 +1,17 @@
+Match data:
+- Hero: Vengeful Spirit
+- Mode: Turbo
+- Result: Loss in 26:47
+- Kills/deaths/assists: 6/10/9
+- Gold per minute: 1,085 (this player's median on this hero: 1,076, 36 games)
+- Deaths: 10 (this player's median on this hero: 8, 36 games)
+- Assists: 9 (this player's median on this hero: 10, 36 games)
+- Last hits: 127 (this player's median on this hero: 126, 36 games)
+- Hero damage: 24,534 (this player's median on this hero: 24,105, 36 games)
+- Building damage: 4,562 (this player's median on this hero: 5,920, 31 games)
+- Deaths: 3:48 Ogre Magi, 5:39 Lifestealer, 10:22 Enchantress, 12:32 Ogre Magi, 13:54 Enchantress, 15:04 Enchantress, 16:52 Sniper, 21:02 Viper, 25:10 Ogre Magi, 26:40 Sniper
+- Team kills 25, enemy kills 44
+- Kill participation 60%
+- Items bought: Power Treads 3:58 → Dragon Lance 8:08 → Aghanim’s Scepter 12:14 → Butterfly 18:00 → Daedalus 19:20 → Hydra’s Breath 22:42 → Satanic 26:30
+
+Review this match.

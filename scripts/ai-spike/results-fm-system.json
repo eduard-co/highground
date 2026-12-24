@@ -1,0 +1,467 @@
+[
+ {
+  "id": "9035681840",
+  "title": "Vengeful Spirit turbo loss",
+  "input": "facts",
+  "run": "greedy",
+  "seconds": 187.7803819179535,
+  "review": null,
+  "error": "Error: The session's transcript exceeded the model's context size.\n"
+ },
+ {
+  "id": "9035681840",
+  "title": "Vengeful Spirit turbo loss",
+  "input": "facts",
+  "run": "sample1",
+  "seconds": 4.371414661407471,
+  "review": {
+   "actionItems": [
+    "Avoid dying to Ogre Magi and Lifestealer.",
+    "Focus on securing kills to reach your 60% kill participation.",
+    "Continue buying Daedalus to maintain item progression."
+   ],
+   "summary": "Your inability to secure kills against Ogre Magi and Lifestealer contributed to the loss, despite strong item progression.",
+   "mistakes": [
+    "You died 10 times, more than your median of 8.",
+    "You killed 6 out of 44 enemy kills, significantly below your 60% kill participation."
+   ],
+   "strengths": [
+    "Your hero damage of 24,534 exceeded your median of 24,105.",
+    "You secured 127 last hits, matching your median of 126."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9035681840",
+  "title": "Vengeful Spirit turbo loss",
+  "input": "facts+findings",
+  "run": "greedy",
+  "seconds": 4.867118835449219,
+  "review": {
+   "mistakes": [
+    "Died 10 times, compared to your 8 average.",
+    "Never bought Black King Bar; every item after 12:14 was a damage item."
+   ],
+   "actionItems": [
+    "Buy Black King Bar before 12:14.",
+    "Reduce deaths to below 10.",
+    "Avoid dying between 10:00 and 17:00."
+   ],
+   "strengths": [
+    "Last hits were 127, matching your average of 126.",
+    "Hero damage was 24,534, aligning with your average of 24,105."
+   ],
+   "summary": "The loss was driven by 10 deaths compared to your 8 average, with five occurring between 10:00 and 17:00, and never buying Black King Bar despite relying on damage items."
+  },
+  "error": null
+ },
+ {
+  "id": "9035681840",
+  "title": "Vengeful Spirit turbo loss",
+  "input": "facts+findings",
+  "run": "sample1",
+  "seconds": 5.05705714225769,
+  "review": {
+   "mistakes": [
+    "Died 10 times, five between 10:00 and 17:00.",
+    "Never bought Black King Bar; every item after 12:14 was a damage item."
+   ],
+   "strengths": [
+    "Last hits were 127, matching the median of 126.",
+    "Hero damage was 24,534, aligning with the median of 24,105."
+   ],
+   "summary": "The loss was primarily due to 10 deaths compared to 8 expected, with five occurring between 10:00 and 17:00, and never buying Black King Bar.",
+   "actionItems": [
+    "Buy Black King Bar before 12:14.",
+    "Reduce deaths to 8 or fewer.",
+    "Avoid dying between 10:00 and 17:00."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9036988369",
+  "title": "Riki turbo loss",
+  "input": "facts",
+  "run": "greedy",
+  "seconds": 3.973870038986206,
+  "review": {
+   "strengths": [
+    "101 last hits, exceeding median of 96",
+    "3 kills, above median of 1"
+   ],
+   "mistakes": [
+    "10 deaths, double median of 6",
+    "1 assist, far below median of 10"
+   ],
+   "actionItems": [
+    "Reduce deaths to below 6 before 10:00",
+    "Increase assists to above 10",
+    "Avoid buying Yasha until later in the game"
+   ],
+   "summary": "The match loss was primarily due to high death count and low assist rate, despite decent last hit performance."
+  },
+  "error": null
+ },
+ {
+  "id": "9036988369",
+  "title": "Riki turbo loss",
+  "input": "facts",
+  "run": "sample1",
+  "seconds": 4.714677095413208,
+  "review": {
+   "mistakes": [
+    "10 deaths to Axe between 1:11 and 22:26.",
+    "1 assist in a match where your participation was 17%."
+   ],
+   "summary": "Your 10 deaths and 1 assist in a Turbo match resulted in a loss, despite buying a strong item build.",
+   "actionItems": [
+    "Avoid playing against Axe in the 1:11 to 22:26 timeframe.",
+    "Increase assist contributions in future matches.",
+    "Review the impact of buying Eaglesong at 21:41."
+   ],
+   "strengths": [
+    "Buying Power Treads at 6:49 helped establish early presence.",
+    "Achieving 101 last hits matched your median of 96."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9036988369",
+  "title": "Riki turbo loss",
+  "input": "facts+findings",
+  "run": "greedy",
+  "seconds": 4.877905368804932,
+  "review": {
+   "summary": "The combination of repeated lane losses to Axe and low kill participation led to the loss, despite decent last hit and damage output.",
+   "mistakes": [
+    "Axe killed the player 7 times, 5 in lane before 10:00 (deaths: 1:11, 3:15, 5:25, 7:22, 9:24)",
+    "Power Treads bought at 6:49 (late item)"
+   ],
+   "actionItems": [
+    "Avoid returning to the same losing lane to Axe.",
+    "Buy Power Treads earlier than 6:49.",
+    "Increase kill participation."
+   ],
+   "strengths": [
+    "Last hits: 101 (median: 96)",
+    "Hero damage: 13,565 (median: 13,788)"
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9036988369",
+  "title": "Riki turbo loss",
+  "input": "facts+findings",
+  "run": "sample1",
+  "seconds": 5.161592960357666,
+  "review": {
+   "summary": "The combination of 10 deaths to Axe and low kill participation of 17% resulted in a loss, despite building damage of 369.",
+   "strengths": [
+    "Last hits of 101, which is above the median of 96.",
+    "Hero damage of 13,565, which is below the median of 13,788."
+   ],
+   "mistakes": [
+    "7 deaths to Axe, 5 in lane before 10:00, with 10 deaths in total.",
+    "Kill participation of 17%."
+   ],
+   "actionItems": [
+    "Avoid returning to the same losing lane to Axe.",
+    "Buy Power Treads earlier than 6:49.",
+    "Improve kill participation."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9033934486",
+  "title": "Muerta turbo win",
+  "input": "facts",
+  "run": "greedy",
+  "seconds": 3.8636691570281982,
+  "review": {
+   "actionItems": [
+    "Investigate why you faced 3 Shadow Fiend deaths and address it",
+    "Focus on increasing hero damage output",
+    "Review your item build to ensure optimal scaling"
+   ],
+   "strengths": [
+    "1,684 gold per minute (above median of 1,318)",
+    "10,720 building damage (above median of 5,312)"
+   ],
+   "mistakes": [
+    "3 deaths (all to Shadow Fiend at 8:54, 11:22, 16:14)",
+    "32,286 hero damage (below median of 36,872)"
+   ],
+   "summary": "Your high gold per minute and strong building damage helped secure the win despite facing multiple Shadow Fiend deaths."
+  },
+  "error": null
+ },
+ {
+  "id": "9033934486",
+  "title": "Muerta turbo win",
+  "input": "facts",
+  "run": "sample1",
+  "seconds": 4.890859842300415,
+  "review": {
+   "summary": "Your combination of high gold per minute and strong building damage helped secure the win despite facing multiple Shadow Fiend deaths.",
+   "mistakes": [
+    "Three deaths at 8:54, 11:22, 16:14 all to Shadow Fiend.",
+    "Hero damage of 32,286 below your median of 36,872."
+   ],
+   "actionItems": [
+    "Address the three deaths to Shadow Fiend by adjusting your positioning or item selection.",
+    "Focus on increasing hero damage to meet your median of 36,872.",
+    "Review your item progression to ensure optimal scaling for your damage output."
+   ],
+   "strengths": [
+    "High gold per minute at 1,684, exceeding your median of 1,318.",
+    "Significant building damage of 10,720, surpassing your median of 5,312."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9033934486",
+  "title": "Muerta turbo win",
+  "input": "facts+findings",
+  "run": "greedy",
+  "seconds": 4.372716903686523,
+  "review": {
+   "strengths": [
+    "Gold per minute 1,684 was far above your median of 1,318.",
+    "Building damage 10,720 was far above your median of 5,312."
+   ],
+   "summary": "Your excellent gold per minute and early Mjollnir and Black King Bar secured the win despite only 3 deaths.",
+   "mistakes": [
+    "All 3 deaths occurred at 8:54, 11:22, 16:14 to Shadow Fiend.",
+    "Maelstrom at 10:39 and Hurricane Pike at 14:42 were late."
+   ],
+   "actionItems": [
+    "Buy Mjollnir earlier than 10:39.",
+    "Buy Hurricane Pike earlier than 14:42.",
+    "Avoid dying to Shadow Fiend."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9033934486",
+  "title": "Muerta turbo win",
+  "input": "facts+findings",
+  "run": "sample1",
+  "seconds": 4.888990879058838,
+  "review": {
+   "strengths": [
+    "Gold per minute at 1,684 was far above your usual median of 1,318.",
+    "Building damage at 10,720 was far above your median of 5,312."
+   ],
+   "mistakes": [
+    "All 3 deaths occurred at 8:54, 11:22, 16:14 to Shadow Fiend.",
+    "Early Maelstrom at 8:13 and Hurricane Pike at 14:42 were too late."
+   ],
+   "actionItems": [
+    "Get a kill against Shadow Fiend before 8:54.",
+    "Buy Maelstrom earlier than 8:13.",
+    "Buy Hurricane Pike earlier than 14:42."
+   ],
+   "summary": "Your excellent gold per minute and early Mjollnir and Black King Bar secured the win despite only 3 deaths."
+  },
+  "error": null
+ },
+ {
+  "id": "9035282149",
+  "title": "Warlock turbo loss",
+  "input": "facts",
+  "run": "greedy",
+  "seconds": 4.088154077529907,
+  "review": {
+   "mistakes": [
+    "You dealt 1,258 building damage, far below your median of 4,314.",
+    "You had 7 deaths to Ogre Magi, compared to your median of 8."
+   ],
+   "strengths": [
+    "You secured 13 assists, matching your median for this hero.",
+    "Your last hits stood at 75, well above your median of 43."
+   ],
+   "actionItems": [
+    "Buy Force Staff at 5:37 to improve building damage.",
+    "Avoid deaths to Ogre Magi after 9:25.",
+    "Use Glimmer Cape at 15:30 to reduce damage from Ogre Magi."
+   ],
+   "summary": "Your loss in a turbo match was driven by significantly lower building damage and more deaths to Ogre Magi than expected."
+  },
+  "error": null
+ },
+ {
+  "id": "9035282149",
+  "title": "Warlock turbo loss",
+  "input": "facts",
+  "run": "sample1",
+  "seconds": 5.697382211685181,
+  "review": {
+   "summary": "Your loss in a Turbo match was driven by significantly lower building damage and more deaths to Ogre Magi than expected.",
+   "actionItems": [
+    "Reduce deaths to Ogre Magi by avoiding 9:25, 11:10, 13:00, 17:12, 23:33, 25:17.",
+    "Increase building damage to at least 4,314.",
+    "Review item usage to ensure Aghanim’s Scepter and Aether Lens align with your current game state."
+   ],
+   "mistakes": [
+    "Building damage of 1,258, well below your median of 4,314.",
+    "7 deaths to Ogre Magi, including 9:25, 11:10, 13:00, 17:12, 23:33, 25:17."
+   ],
+   "strengths": [
+    "Last hits of 75, which exceeded your median of 43.",
+    "Hero damage of 17,871, matching your median of 17,722."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9035282149",
+  "title": "Warlock turbo loss",
+  "input": "facts+findings",
+  "run": "greedy",
+  "seconds": 5.136967897415161,
+  "review": {
+   "mistakes": [
+    "Ghost Scepter was used when Ogre Magi dealt mainly magic damage, resulting in six deaths.",
+    "Nine deaths occurred against Ogre Magi at 9:25, 11:10, 13:00, 17:12, 23:33, 25:17."
+   ],
+   "actionItems": [
+    "Replace Ghost Scepter with an item that reduces magic damage taken.",
+    "Reduce deaths against Ogre Magi to fewer than six.",
+    "Review item usage timing to avoid high-risk engagements with Ogre Magi."
+   ],
+   "summary": "The match loss was primarily due to being killed six times by Ogre Magi, with Ghost Scepter increasing damage taken against a magic-damage-focused opponent.",
+   "strengths": [
+    "Seven wards placed helped control the map.",
+    "Thirteen assists contributed to team objectives."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9035282149",
+  "title": "Warlock turbo loss",
+  "input": "facts+findings",
+  "run": "sample1",
+  "seconds": 5.918047904968262,
+  "review": {
+   "actionItems": [
+    "Replace Ghost Scepter with Force Staff to reduce magic damage taken.",
+    "Avoid fights against Ogre Magi at 9:25, 11:10, 13:00, 17:12, 23:33, 25:17.",
+    "Increase gold per minute to exceed the median of 830."
+   ],
+   "summary": "The match loss was primarily due to being killed six times by Ogre Magi, who dealt 46,561 net worth, and the Ghost Scepter's damage increase made you vulnerable to their magic attacks.",
+   "mistakes": [
+    "Ghost Scepter was used when Ogre Magi dealt mainly magic damage, resulting in six deaths.",
+    "Nine deaths occurred against Ogre Magi at 9:25, 11:10, 13:00, 17:12, 23:33, 25:17."
+   ],
+   "strengths": [
+    "Seven wards placed helped control the map.",
+    "Thirteen assists contributed to team objectives."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9121449580",
+  "title": "Witch Doctor ranked loss",
+  "input": "facts",
+  "run": "greedy",
+  "seconds": 4.126017808914185,
+  "review": {
+   "actionItems": [
+    "Replace Force Staff with an item that reduces deaths to Broodmother and Phantom Assassin",
+    "Purchase an item that increases assist output to exceed 20",
+    "Maintain 3 observer wards, with the last placed at 9:33"
+   ],
+   "summary": "Your Witch Doctor's inability to secure kills and the significant net worth loss in the lane contributed to the loss in 30:54.",
+   "strengths": [
+    "Placed 3 observer wards, with the last at 9:33",
+    "Secured 44 last hits, with a median of 39"
+   ],
+   "mistakes": [
+    "Had 10 deaths, with 5 to Broodmother and 4 to Phantom Assassin",
+    "Had 10 assists, with a median of 20"
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9121449580",
+  "title": "Witch Doctor ranked loss",
+  "input": "facts",
+  "run": "sample1",
+  "seconds": 4.533447980880737,
+  "review": {
+   "actionItems": [
+    "Replace deaths with 10 assists, this player's median on this hero: 20, 19 games",
+    "Increase gold per minute to 323, this player's median on this hero: 323, 19 games",
+    "Place 3 observer wards, the last at 9:33, all were removed within 90 seconds"
+   ],
+   "mistakes": [
+    "10 deaths, this player's median on this hero: 7, 19 games",
+    "262 gold per minute, this player's median on this hero: 323, 19 games"
+   ],
+   "strengths": [
+    "10 assists, this player's median on this hero: 20, 19 games",
+    "44 last hits, this player's median on this hero: 39, 19 games"
+   ],
+   "summary": "The loss in 30:54 was decided by 10 deaths and 28 team kills against 48 enemy kills."
+  },
+  "error": null
+ },
+ {
+  "id": "9121449580",
+  "title": "Witch Doctor ranked loss",
+  "input": "facts+findings",
+  "run": "greedy",
+  "seconds": 5.459184169769287,
+  "review": {
+   "actionItems": [
+    "Buy Force Staff before 10:00 to prevent Broodmother deaths.",
+    "Place Observer Wards before 9:33 to cover more ground.",
+    "Buy Glimmer Cape before 27:33 to secure late-game safety."
+   ],
+   "strengths": [
+    "Last hits: 44 (median: 39) - you secured more engagements.",
+    "Assist: 10 (median: 20) - you contributed to more kills."
+   ],
+   "summary": "The loss was decided by 5 deaths to Broodmother and stopping Observer Wards after 9:33.",
+   "mistakes": [
+    "Deaths: 10 (median: 7) - you died 3 more times than expected.",
+    "First defensive item: Force Staff at 20:35, Glimmer Cape at 27:33 - you waited too long for protection."
+   ]
+  },
+  "error": null
+ },
+ {
+  "id": "9121449580",
+  "title": "Witch Doctor ranked loss",
+  "input": "facts+findings",
+  "run": "sample1",
+  "seconds": 4.45008111000061,
+  "review": {
+   "actionItems": [
+    "Place an Observer Ward at 10:00.",
+    "Buy Force Staff before 10:35.",
+    "Buy Glimmer Cape at 27:33."
+   ],
+   "summary": "The match loss in 30:54 was primarily due to 5 deaths to Broodmother and stopping Observer Wards after 9:33.",
+   "strengths": [
+    "Last hits at 44, exceeding your median of 39.",
+    "Team kills of 28, more than half of your participation of 43%."
+   ],
+   "mistakes": [
+    "10 deaths after 10:00, 5 to Broodmother.",
+    "Stopped placing Observer Wards at 9:33."
+   ]
+  },
+  "error": null
+ }
+]
