@@ -58,6 +58,7 @@ struct MatchesView: View {
                 Section {
                     PlayerHeader(player: player)
                 }
+                .matchRowBackground()
             }
             if let refreshError = model.refreshError {
                 Section {
@@ -65,17 +66,56 @@ struct MatchesView: View {
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
+                .matchRowBackground()
             }
-            Section("Matches") {
-                ForEach(model.matches) { match in
+            Section {
+                ForEach(model.visibleMatches) { match in
                     NavigationLink(value: match) {
                         MatchRow(match: match, hero: heroCatalog.hero(id: match.heroID))
                     }
                 }
+                if model.hasMoreMatches {
+                    Button("Load More") { model.showMoreMatches() }
+                        .frame(maxWidth: .infinity)
+                        .listRowSeparator(.hidden, edges: .bottom)
+                }
+            } header: {
+                Text("Matches")
+            } footer: {
+                if model.hasMoreMatches {
+                    Text("Showing \(model.visibleMatches.count) of \(model.matches.count) matches")
+                        .frame(maxWidth: .infinity)
+                }
             }
+            .matchRowBackground()
         }
+        .matchListStyle()
         .scrollContentBackground(.hidden)
         .refreshable { await model.load() }
+    }
+}
+
+private extension View {
+    /// Lines the rows up with the "Matches" title. The iPhone and iPad default
+    /// puts rows in cards, which insets them twice; the Mac default already
+    /// lines up.
+    @ViewBuilder
+    func matchListStyle() -> some View {
+        #if os(macOS)
+        self
+        #else
+        listStyle(.plain)
+        #endif
+    }
+
+    /// Lets the stone background show through plain rows.
+    @ViewBuilder
+    func matchRowBackground() -> some View {
+        #if os(macOS)
+        self
+        #else
+        listRowBackground(Color.clear)
+        #endif
     }
 }
 

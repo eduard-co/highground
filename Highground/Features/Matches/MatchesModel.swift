@@ -18,6 +18,13 @@ final class MatchesModel {
     private(set) var player: Player?
     /// Every stored match of the account, newest first.
     private(set) var matches: [Match] = []
+    /// How many matches the list shows at first, and adds per "Load More".
+    static let pageSize = 20
+    private var visibleLimit = pageSize
+    /// The newest matches, up to where the user has loaded.
+    var visibleMatches: ArraySlice<Match> { matches.prefix(visibleLimit) }
+    var hasMoreMatches: Bool { matches.count > visibleLimit }
+
     /// Set when the last refresh failed but stored matches are shown.
     private(set) var refreshError: String?
 
@@ -28,6 +35,13 @@ final class MatchesModel {
         self.repository = repository
         self.accountID = accountID
         self.state = accountID == nil ? .noAccount : .loading
+    }
+
+    /// Shows the next page of stored matches. They are already on the device,
+    /// so this needs no network.
+    func showMoreMatches() {
+        guard hasMoreMatches else { return }
+        visibleLimit += Self.pageSize
     }
 
     func load() async {

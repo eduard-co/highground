@@ -123,7 +123,8 @@ a sidebar.
 - **Match history:** every match is saved the first time it's downloaded,
   so OpenDota isn't asked again, and kept forever from the day the app is
   installed. Saved matches open with no internet, and the match list keeps
-  growing past OpenDota's last 20. Your own ratings, notes, MMR and conduct
+  growing past OpenDota's last 20 (it shows 20 at a time, with a Load More
+  button). Your own ratings, notes, MMR and conduct
   records have a place too (no screens to enter them yet). **Built, but only
   on the device for now:** syncing it through your own iCloud, so iPhone,
   iPad and Mac share one history, is ready to switch on once the iCloud

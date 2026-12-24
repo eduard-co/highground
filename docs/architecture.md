@@ -30,7 +30,8 @@ Highground (app target)            SwiftUI views, theming, SwiftData, Foundation
 
 `MatchesModel` (app) asks `OpenDotaClient` (core) for the player profile and
 the last 20 matches, and the Matches tab lists them. Hero details come from
-the hero database below.
+the hero database below. The list shows the newest 20 stored matches; "Load
+More" adds 20 at a time from the device, with no network call.
 
 Tapping a match opens `MatchDetailView`. `MatchDetailModel` fetches
 `GET /matches/{id}` through `OpenDotaClient.match(id:)`, decoded into
