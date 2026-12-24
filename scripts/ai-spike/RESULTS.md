@@ -160,3 +160,45 @@ First (most predictable) run of each, with findings given.
 - Next: Place Observer Wards before 9:33
 - Next: Get defensive items before 10:00
 - Next: Avoid 5 deaths to Broodmother
+
+# Round 2: the same matches with much more context
+
+Eduard asked whether more context would give better advice. **Partly. It adds real Dota knowledge, but the model still does not reliably find the main problem by itself, and it makes more mistakes.** The stats engine is still needed.
+
+## What was added
+
+- The full match from OpenDota: both teams, item timings, lane, what the player owned at each death, damage taken by type and source. Downloaded for this test only; the tracker data is unchanged.
+- What the player's and enemies' abilities do, and what 96 commonly bought items do (OpenDota constants).
+- About 11,500 tokens per match, inside the cloud model's 32K. Too big for the on-device model.
+- A stricter instruction text, so round 1 and round 2 differ in more than context.
+
+Three versions, two runs each: data alone; data + `coach-notes.md` (one general page, hand-written, same for all matches); data + the match's key problems from round 1.
+
+## What came out
+
+| Match and main lesson | Data alone | + general notes | + key problems |
+|---|---|---|---|
+| Witch Doctor: no answer to Broodmother | Found, and suggested Ghost Scepter against her physical damage (2 of 2) | Found (2 of 2) | Force Staff and Glimmer Cape (as given) |
+| Vengeful Spirit: no Black King Bar | Missed (0 of 2) | Missed (0 of 2) | Yes (2 of 2) |
+| Warlock: Ghost Scepter made Ogre Magi's damage worse | Missed (0 of 2) | Missed (0 of 2) | Yes (2 of 2) |
+| Riki: kept going back to Axe's lane | Named Axe, not the lane (0 of 2) | Same (0 of 2), although the notes say to change something after two early deaths | Yes (2 of 2 as a mistake, 1 of 2 as an action) |
+| Muerta win: repeat it, watch Shadow Fiend | Shadow Fiend, yes | Yes | Yes |
+
+New kinds of error:
+
+- **Counting.** Without the key problems it said Axe killed him 6 times (it was 7) and Ogre Magi 5 times (it was 6), in all 8 of those runs. The deaths were listed, but no totals were given. Our code should always supply totals.
+- **Impossible purchases.** Black King Bar (4,050 gold) before 7:22 for Riki, whose whole net worth at 10:00 was 4,652; Aeon Disk (3,000) before 5:25 or 5:39.
+- **Mixed-up abilities.** Bloodseeker's Blood Rite credited to Shadow Fiend; Ghost Scepter said to block Sniper's Assassinate, which is magical.
+- **Nonsense comparisons.** "You beat your median gold per minute by 1,684" (1,684 was the total). This also happened once with the key problems given.
+
+## What this means for Coach
+
+- Code finds the problems, does all counting, and checks which items were affordable at that time.
+- Give the model item and ability facts, but only for the few that matter in that match. The Witch Doctor result shows they help.
+- One general page of notes made little difference. Hand-written upkeep should go into rules in code, not a longer prompt.
+- Item and ability descriptions are not in the app's bundled data yet; `scripts/update-game-data.sh` would need to add them.
+- A smaller, filtered context has not been tested. Test it when the stats engine can produce it.
+
+## Running round 2 again
+
+`python3 -I build-prompts-round2.py <OpenDota matches folder> <OpenDota constants folder>`, then by hand in Terminal: `/bin/zsh run-cloud.sh prompts-round2`. All 30 answers are in `results-pcc-round2/`.
